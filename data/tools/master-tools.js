@@ -1,5 +1,154 @@
 export const masterToolsData = [
 {
+
+  "id": "pax",
+  "name": "Pax",
+  "slug": "pax",
+  "description": "Pydantic's official terminal coding agent: a plugin-first coding agent TUI on the Pydantic AI Harness where every part is a plugin.",
+  "category": "AI Agent Frameworks",
+  "subcategory": "Terminal Coding Agents",
+  "website": "https://pydantic.dev/docs/ai/pax/",
+  "github": "https://github.com/pydantic/pydantic-ai",
+  "logo": "https://www.google.com/s2/favicons?domain=pydantic.dev&sz=128",
+  "image": null,
+  "pricing": "Free",
+  "openSource": true,
+  "platform": [
+    "CLI",
+    "Terminal"
+  ],
+  "useCases": [
+    "Run a plugin-first coding agent in the terminal on the Pydantic AI Harness",
+    "Run your own Pydantic AI agent with the --agent flag",
+    "Trace agent runs with Logfire and extend every part through plugins"
+  ],
+  "features": [
+    "Plugin-first coding agent TUI: coder, sandboxes, MCP and Logfire tracing are all plugins",
+    "--agent runs your own Pydantic AI agent",
+    "Built on the Pydantic AI Harness",
+    "Installs with uvx pydantic-ai-pax",
+    "Free and open source (MIT)"
+  ],
+  "alternatives": [],
+  "tags": [
+    "AI Coding Agents",
+    "Developer",
+    "Open Source"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-11-29",
+  "releaseDate": "2026-11-25",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-11",
+  "launchDate": "2026-11-25",
+  "launchYear": "2026",
+  "launchMonth": "2026-11",
+  "lastSyncedDate": "2026-11-29"
+
+},
+{
+
+  "id": "remora",
+  "name": "Remora",
+  "slug": "remora",
+  "description": "Long-term memory layer for AI agents on PostgreSQL and pgvector: ingests conversations, deduplicates facts, and recalls ranked context in under 15ms.",
+  "category": "AI Agent Frameworks",
+  "subcategory": "Agent Memory Infrastructure",
+  "website": "https://labnode.space",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=labnode.space&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": false,
+  "platform": [
+    "API",
+    "Web"
+  ],
+  "useCases": [
+    "Give AI agents persistent long-term memory across conversations",
+    "Recall ranked, deduplicated facts from past agent work in under 15ms",
+    "Track token usage and cost per run across agent pipelines"
+  ],
+  "features": [
+    "Continuous memory infrastructure on PostgreSQL and pgvector",
+    "Ingests conversations and deduplicates facts automatically",
+    "Sub-15ms ranked recall",
+    "Python and TypeScript SDKs",
+    "Bring your own key",
+    "Free Starter tier, Pro at $19/mo"
+  ],
+  "alternatives": [],
+  "tags": [
+    "AI Agent Frameworks",
+    "Developer",
+    "Productivity"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-11-29",
+  "releaseDate": "2026-11-25",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-11",
+  "launchDate": "2026-11-25",
+  "launchYear": "2026",
+  "launchMonth": "2026-11",
+  "lastSyncedDate": "2026-11-29"
+
+},
+{
+
+  "id": "contral",
+  "name": "Contral",
+  "slug": "contral",
+  "description": "AI coding agent layer that verifies every turn against your request, auto-corrects mistakes, and explains changes with teaching cards.",
+  "category": "AI Agent Frameworks",
+  "subcategory": "AI Coding Tools",
+  "website": "https://contral.ai",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=contral.ai&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": false,
+  "platform": [
+    "Desktop",
+    "VS Code"
+  ],
+  "useCases": [
+    "Verify every coding-agent turn against the original request before it lands",
+    "Auto-correct agent mistakes with smaller models instead of re-running the full agent",
+    "Learn from your agent's changes with teaching cards that explain the code"
+  ],
+  "features": [
+    "Works with Claude Code, Codex, Cursor, Gemini CLI, Copilot CLI and OpenCode",
+    "Verifies every turn against the request and auto-corrects with smaller models",
+    "Teaching cards explain each change so you learn while the agent works",
+    "One-click undo of any turn",
+    "Build, Learn and Defense modes",
+    "VS Code extension and desktop IDE"
+  ],
+  "alternatives": [],
+  "tags": [
+    "AI Coding Agents",
+    "Developer",
+    "Productivity"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-11-29",
+  "releaseDate": "2026-11-27",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-11",
+  "launchDate": "2026-11-27",
+  "launchYear": "2026",
+  "launchMonth": "2026-11",
+  "lastSyncedDate": "2026-11-29"
+
+},
+{
   "id": "strict",
   "name": "Strict",
   "slug": "strict",

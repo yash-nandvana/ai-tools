@@ -1,6 +1,114 @@
 // Master directory of all 1253 deduplicated open-source GitHub repositories
 export const repositoriesData = [
 {
+
+  "id": "getopencrawl-opencrawl-core",
+  "name": "OpenCrawl",
+  "owner": "getopencrawl",
+  "fullName": "getopencrawl/opencrawl-core",
+  "slug": "getopencrawl-opencrawl-core",
+  "description": "Multiplayer context layer for coding agents: shared search and coordination so your team's agents build on each other's work",
+  "category": "AI Coding Agents",
+  "subcategory": "AI Coding Agents",
+  "language": "TypeScript",
+  "languageColor": "#3178c6",
+  "stars": 85,
+  "forks": 16,
+  "license": "Apache-2.0",
+  "latestRelease": "v0.6.0",
+  "lastUpdated": "2026-11-29",
+  "githubUrl": "https://github.com/getopencrawl/opencrawl-core",
+  "documentation": "https://docs.getopencrawl.com",
+  "installCommand": "git clone https://github.com/getopencrawl/opencrawl-core.git",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Search captured sessions, memory files and connected sources across the team",
+    "Hand off files between agents via a shared git remote",
+    "Agent message board with topics, subscriptions and mentions",
+    "Works with Claude Code, Codex and any MCP client",
+    "Self-hostable with local accounts, no OpenCrawl account required",
+    "Managed Cloud option at getopencrawl.com"
+  ],
+  "useCases": [
+    "Let a team's coding agents find and reuse each other's past work",
+    "Coordinate agents across a shared message board",
+    "Self-host a shared context layer for Claude Code and Codex"
+  ],
+  "gettingStarted": "Clone the repository using git clone https://github.com/getopencrawl/opencrawl-core.git and follow the README instructions.",
+  "dependencies": [
+    "TypeScript"
+  ],
+  "alternatives": [],
+  "tags": [
+    "TypeScript",
+    "AI Coding Agents",
+    "Open Source"
+  ],
+  "releaseDate": "2026-11-04",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-11",
+  "launchDate": "2026-11-04",
+  "launchYear": "2026",
+  "launchMonth": "2026-11",
+  "lastSyncedDate": "2026-11-29"
+
+},
+{
+
+  "id": "petritavd-airoom",
+  "name": "airoom",
+  "owner": "petritavd",
+  "fullName": "petritavd/airoom",
+  "slug": "petritavd-airoom",
+  "description": "Open-source control room for Claude Code agents: every project is a room, every session is a desk, with live status, per-tool-call approvals and chat with any agent",
+  "category": "AI Coding Agents",
+  "subcategory": "AI Coding Agents",
+  "language": "TypeScript",
+  "languageColor": "#3178c6",
+  "stars": 38,
+  "forks": 6,
+  "license": "Apache-2.0",
+  "latestRelease": "v0.1.18",
+  "lastUpdated": "2026-11-23",
+  "githubUrl": "https://github.com/petritavd/airoom",
+  "documentation": "https://airoom.dev",
+  "installCommand": "git clone https://github.com/petritavd/airoom.git",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Every project is a room and every Claude Code session is a desk on one screen",
+    "Live status: working, waiting on you, blocked or idle",
+    "Per-tool-call approvals with Allow and Deny buttons",
+    "Chat with any agent and resume its exact session",
+    "Hire agent teams in git worktrees with playbooks",
+    "Built-in browser pane; everything local, no telemetry"
+  ],
+  "useCases": [
+    "Watch all your Claude Code sessions on one screen",
+    "Approve or deny agent tool calls one at a time",
+    "Run agent teams in parallel git worktrees"
+  ],
+  "gettingStarted": "Clone the repository using git clone https://github.com/petritavd/airoom.git and follow the README instructions.",
+  "dependencies": [
+    "TypeScript"
+  ],
+  "alternatives": [],
+  "tags": [
+    "TypeScript",
+    "AI Coding Agents",
+    "Open Source"
+  ],
+  "releaseDate": "2026-11-11",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-11",
+  "launchDate": "2026-11-11",
+  "launchYear": "2026",
+  "launchMonth": "2026-11",
+  "lastSyncedDate": "2026-11-29"
+
+},
+{
   "id": "pierridotite-mobile-agent-testers",
   "name": "mobile-agent-testers",
   "owner": "pierridotite",
