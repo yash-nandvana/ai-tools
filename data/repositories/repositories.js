@@ -2,6 +2,115 @@
 export const repositoriesData = [
 {
 
+  "id": "forguse-ref-to-pptx-skill",
+  "name": "ref-to-pptx-skill",
+  "owner": "forguse",
+  "fullName": "forguse/ref-to-pptx-skill",
+  "slug": "forguse-ref-to-pptx-skill",
+  "description": "Agent skill that breaks down a visual reference and builds an editable PowerPoint from it: upload a reference PDF, PPTX or screenshot plus your outline, preview as HTML, then export a checked, editable PPTX.",
+  "category": "AI Coding Assistants, CLI Agents & LLM Tools",
+  "subcategory": "AI Coding Assistants, CLI Agents & LLM Tools",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "stars": 346,
+  "forks": 52,
+  "license": "MIT",
+  "latestRelease": null,
+  "lastUpdated": "2026-11-30",
+  "githubUrl": "https://github.com/forguse/ref-to-pptx-skill",
+  "documentation": "https://github.com/forguse/ref-to-pptx-skill",
+  "installCommand": "git clone https://github.com/forguse/ref-to-pptx-skill.git",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Breaks a visual reference down into an editable slide design",
+    "HTML preview of every slide before exporting the PPTX",
+    "Exports a checked, editable PowerPoint file",
+    "Works with Codex and other Agent Skills clients",
+    "Install by dropping the skill folder into ~/.agents/skills/",
+    "Free and open source (MIT)"
+  ],
+  "useCases": [
+    "Turn an outline plus a reference deck into a finished presentation",
+    "Match slide layout and type sizes to a reference PDF or screenshot",
+    "Preview slides as HTML before committing to the PPTX export"
+  ],
+  "gettingStarted": "Clone the repository using git clone https://github.com/forguse/ref-to-pptx-skill.git, copy the skill directory into ~/.agents/skills/ (Codex) or .agents/skills/ (project), upload a reference file and outline, and follow the README instructions.",
+  "dependencies": [
+    "Python"
+  ],
+  "alternatives": [],
+  "tags": [
+    "Python",
+    "AI Coding Assistants, CLI Agents & LLM Tools",
+    "Open Source"
+  ],
+  "releaseDate": "2026-11-28",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-11",
+  "launchDate": "2026-11-28",
+  "launchYear": "2026",
+  "launchMonth": "2026-11",
+  "lastSyncedDate": "2026-11-30"
+
+},
+{
+
+  "id": "nwflower-reims-go",
+  "name": "Reims-Go",
+  "owner": "Nwflower",
+  "fullName": "Nwflower/Reims-Go",
+  "slug": "nwflower-reims-go",
+  "description": "Portable GPU-accelerated macOS VM launcher for Windows: run macOS virtual machines with graphics acceleration on x86 Windows, with a desktop UI, CLI, plugins and Guest Tools.",
+  "category": "DevOps, Cloud Infra, Containers & Orchestration",
+  "subcategory": "DevOps, Cloud Infra, Containers & Orchestration",
+  "language": "Go",
+  "languageColor": "#00ADD8",
+  "stars": 495,
+  "forks": 37,
+  "license": "Apache-2.0",
+  "latestRelease": "v0.2.8",
+  "lastUpdated": "2026-11-30",
+  "githubUrl": "https://github.com/Nwflower/Reims-Go",
+  "documentation": "https://github.com/Nwflower/Reims-Go",
+  "installCommand": "git clone https://github.com/Nwflower/Reims-Go.git",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "GPU-accelerated macOS virtual machines on x86 Windows (WHPX/QEMU, reims-vgpu)",
+    "Single-file portable exe, no install; desktop UI plus a full CLI",
+    "Real Vulkan 1.3 capability detection with GPU compatibility grading",
+    "Plugin system with hot reload and an install-guide plugin",
+    "Guest Tools with bidirectional clipboard and shared folders",
+    "VM snapshots, per-VM CPU pinning, SSH shortcuts and HiDPI display options",
+    "Free and open source (Apache-2.0)"
+  ],
+  "useCases": [
+    "Run a GPU-accelerated macOS VM on x86 Windows",
+    "Manage macOS VMs from a desktop UI or the reims-go CLI",
+    "Snapshot, clone and share files with a macOS guest"
+  ],
+  "gettingStarted": "Clone the repository using git clone https://github.com/Nwflower/Reims-Go.git and follow the README instructions, or download reims-go-v0.2.8-windows-amd64.exe from the releases page.",
+  "dependencies": [
+    "Go"
+  ],
+  "alternatives": [],
+  "tags": [
+    "Go",
+    "DevOps, Cloud Infra, Containers & Orchestration",
+    "Open Source"
+  ],
+  "releaseDate": "2026-11-28",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-11",
+  "launchDate": "2026-11-28",
+  "launchYear": "2026",
+  "launchMonth": "2026-11",
+  "lastSyncedDate": "2026-11-30"
+
+},
+{
+
   "id": "getopencrawl-opencrawl-core",
   "name": "OpenCrawl",
   "owner": "getopencrawl",

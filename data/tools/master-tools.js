@@ -1,6 +1,159 @@
 export const masterToolsData = [
 {
 
+  "id": "yalqen",
+  "name": "Yalqen",
+  "slug": "yalqen",
+  "description": "Free, open-source Chromium browser for developers — Arc-style vertical tabs and Spaces, a keyboard-first command bar, built-in ad blocking and DevTools, plus an AI panel that drives your own Claude, Codex or Gemini CLI.",
+  "category": "Developer Utilities",
+  "subcategory": "AI utilities and miscellaneous developer tools",
+  "website": "https://yalqen.com",
+  "github": "https://github.com/YSamed/yalqen",
+  "logo": "https://www.google.com/s2/favicons?domain=yalqen.com&sz=128",
+  "image": null,
+  "pricing": "Free",
+  "openSource": true,
+  "platform": [
+    "Desktop",
+    "macOS",
+    "Windows"
+  ],
+  "useCases": [
+    "Keep each project's tabs together in Spaces with vertical tabs",
+    "Test pages with Chromium DevTools, device previews and throttled loading",
+    "Work with Claude, Codex or Gemini beside the page in the AI panel"
+  ],
+  "features": [
+    "Arc-style vertical tabs, Spaces and a keyboard-first command bar",
+    "Built-in ad and tracker blocking, HTTPS-only browsing and secure DNS",
+    "Chromium DevTools with phone-size previews and slow-connection simulation",
+    "AI side panel for Claude, Codex and Gemini with shared open tabs",
+    "Sessions, pinned tabs, split view and a memory saver",
+    "Free and open source (MIT), no account required"
+  ],
+  "alternatives": [],
+  "tags": [
+    "Developer Utilities",
+    "Developer",
+    "Open Source"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-11-30",
+  "releaseDate": "2026-11-29",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-11",
+  "launchDate": "2026-11-29",
+  "launchYear": "2026",
+  "launchMonth": "2026-11",
+  "lastSyncedDate": "2026-11-30"
+
+},
+{
+
+  "id": "fleetlayer",
+  "name": "Fleetlayer",
+  "slug": "fleetlayer",
+  "description": "Open-source control layer that connects Claude Code and Codex sessions across your laptop, home server and VPS — agents message each other, share a signed-in browser and files, with approvals, an audit log and per-agent access rules.",
+  "category": "AI Agent Frameworks",
+  "subcategory": "AI agent frameworks and orchestration",
+  "website": "https://fleetlayer.ai",
+  "github": "https://github.com/fleetlayer/fleetlayer",
+  "logo": "https://www.google.com/s2/favicons?domain=fleetlayer.ai&sz=128",
+  "image": null,
+  "pricing": "Free",
+  "openSource": true,
+  "platform": [
+    "CLI",
+    "Linux",
+    "macOS"
+  ],
+  "useCases": [
+    "Run Claude Code and Codex agents across several machines under one set of rules",
+    "Let agents on different machines message each other and share files",
+    "Give agents your signed-in browser without handing over your laptop"
+  ],
+  "features": [
+    "Connects Claude Code and Codex sessions across laptop, home server and VPS",
+    "Agents message each other across machines and accounts",
+    "Shared signed-in browser via Playwright MCP",
+    "Approvals, per-agent access rules and a tamper-evident audit log",
+    "Webhooks route CI failures to the agent that pushed",
+    "Dashboard, CLI and self-hosted control plane",
+    "Free and open source (Apache-2.0)"
+  ],
+  "alternatives": [],
+  "tags": [
+    "AI Agent Frameworks",
+    "Developer",
+    "Open Source"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-11-30",
+  "releaseDate": "2026-11-28",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-11",
+  "launchDate": "2026-11-28",
+  "launchYear": "2026",
+  "launchMonth": "2026-11",
+  "lastSyncedDate": "2026-11-30"
+
+},
+{
+
+  "id": "skillland",
+  "name": "Skillland",
+  "slug": "skillland",
+  "description": "Scores popular agent skills (SKILL.md) for Claude Code, Codex and Cursor against open checks quoted from official docs — with a free in-browser SKILL.md validator, a GitHub Action and an npm CLI.",
+  "category": "AI Agent Frameworks",
+  "subcategory": "AI agent frameworks and orchestration",
+  "website": "https://skillland.io",
+  "github": "https://github.com/skillland-io/skills",
+  "logo": "https://www.google.com/s2/favicons?domain=skillland.io&sz=128",
+  "image": null,
+  "pricing": "Free",
+  "openSource": true,
+  "platform": [
+    "Web",
+    "CLI"
+  ],
+  "useCases": [
+    "Score a SKILL.md against official-docs rules before shipping it",
+    "Discover and install popular agent skills for Claude Code, Codex or Cursor",
+    "Validate skills in CI with the GitHub Action"
+  ],
+  "features": [
+    "Scores popular agent skills against open checks quoted from official docs",
+    "Free in-browser SKILL.md validator",
+    "Validator, fixer and builder skills for Claude Code, Codex and Cursor",
+    "GitHub Action and npm CLI for CI checks",
+    "Install any skill with npx skills add",
+    "Free and open source (MIT)"
+  ],
+  "alternatives": [],
+  "tags": [
+    "AI Agent Frameworks",
+    "Developer",
+    "Open Source"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-11-30",
+  "releaseDate": "2026-11-28",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-11",
+  "launchDate": "2026-11-28",
+  "launchYear": "2026",
+  "launchMonth": "2026-11",
+  "lastSyncedDate": "2026-11-30"
+
+},
+{
+
   "id": "pax",
   "name": "Pax",
   "slug": "pax",
