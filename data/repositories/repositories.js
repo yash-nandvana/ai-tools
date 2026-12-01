@@ -2,6 +2,116 @@
 export const repositoriesData = [
 {
 
+  "id": "finiteloop-truss",
+  "name": "Truss",
+  "owner": "finiteloop",
+  "fullName": "finiteloop/truss",
+  "slug": "finiteloop-truss",
+  "description": "Programming language designed for agent-written software — contracts with formally verified behaviors, providers that prove conformance, and a compiler that proves its translation preserves observable behavior.",
+  "category": "AI Coding Agents",
+  "subcategory": "AI Coding Agents",
+  "language": "Rust",
+  "languageColor": "#dea584",
+  "stars": 265,
+  "forks": 21,
+  "license": "Apache-2.0",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-01",
+  "githubUrl": "https://github.com/finiteloop/truss",
+  "documentation": "https://github.com/finiteloop/truss",
+  "installCommand": "git clone https://github.com/finiteloop/truss.git",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Contracts specify data structures and functions with formally verified behaviors",
+    "Providers prove conformance, with evidence shipped alongside the implementation",
+    "Compiler proves its translation preserves the program's observable behavior",
+    "Separate-compilation rule keeps guarantees intact when linking conforming implementations",
+    "Prototype from Bret Taylor — explicitly 'just a prototype' to start a conversation",
+    "Free and open source (Apache-2.0)"
+  ],
+  "useCases": [
+    "Explore formally verified software written by AI agents",
+    "Write contracts that guarantee behavior, memory access and state changes",
+    "Generate conformance proofs with truss proof update"
+  ],
+  "gettingStarted": "Clone the repository using git clone https://github.com/finiteloop/truss.git and follow the getting-started chapter in docs/language/01-getting-started.md.",
+  "dependencies": [
+    "Rust"
+  ],
+  "alternatives": [],
+  "tags": [
+    "Rust",
+    "AI Coding Agents",
+    "Open Source"
+  ],
+  "releaseDate": "2026-11-30",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-11",
+  "launchDate": "2026-11-30",
+  "launchYear": "2026",
+  "launchMonth": "2026-11",
+  "lastSyncedDate": "2026-12-01"
+
+
+},
+{
+
+  "id": "andylizf-open-daytona",
+  "name": "open-daytona",
+  "owner": "andylizf",
+  "fullName": "andylizf/open-daytona",
+  "slug": "andylizf-open-daytona",
+  "description": "Self-hosted sandboxes for agent RL on Slurm clusters — rootless gVisor, no Docker, no root, driven by the unmodified Daytona Python SDK; a sandbox is ready 4.0s after create in their 1,536-episode replay.",
+  "category": "DevOps, Cloud Infra, Containers & Orchestration",
+  "subcategory": "DevOps, Cloud Infra, Containers & Orchestration",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "stars": 121,
+  "forks": 9,
+  "license": "Apache-2.0",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-01",
+  "githubUrl": "https://github.com/andylizf/open-daytona",
+  "documentation": "https://zhifei.li/open-daytona/",
+  "installCommand": "git clone https://github.com/andylizf/open-daytona.git",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "gVisor sandboxes with no privileges — no root, no Docker, no setuid helper",
+    "Pools of Slurm pilot jobs turn cluster CPU nodes into a sandbox service",
+    "Unmodified Daytona Python SDK (0.x and 2.x) works as the client",
+    "Median command round trip 0.070s and sandbox ready in 4.0s in their 1,536-episode replay",
+    "Agent-native repo with AGENTS.md and per-task skills for deployment and SDK use",
+    "Free and open source (Apache-2.0)"
+  ],
+  "useCases": [
+    "Run isolated Linux sandboxes for agent RL inside ordinary Slurm jobs",
+    "Deploy a sandbox pool with your coding agent following the repo's skills",
+    "Connect an RL harness via the unmodified Daytona SDK"
+  ],
+  "gettingStarted": "Clone the repository using git clone https://github.com/andylizf/open-daytona.git, then ask your coding agent to deploy a pool following skills/deploy-pool/SKILL.md and point your harness at it with skills/connect-sdk/SKILL.md.",
+  "dependencies": [
+    "Python"
+  ],
+  "alternatives": [],
+  "tags": [
+    "Python",
+    "DevOps, Cloud Infra, Containers & Orchestration",
+    "Open Source"
+  ],
+  "releaseDate": "2026-11-29",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-11",
+  "launchDate": "2026-11-29",
+  "launchYear": "2026",
+  "launchMonth": "2026-11",
+  "lastSyncedDate": "2026-12-01"
+
+
+},
+{
+
   "id": "forguse-ref-to-pptx-skill",
   "name": "ref-to-pptx-skill",
   "owner": "forguse",
