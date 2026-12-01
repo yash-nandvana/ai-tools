@@ -1,6 +1,158 @@
 export const masterToolsData = [
 {
 
+  "id": "episode",
+  "name": "Episode",
+  "slug": "episode",
+  "description": "AI web platform for marketers — turn a URL, Figma file, design export or prompt into on-brand landing pages and matching ads, then test variants on real visitors and name a winner at 95% confidence.",
+  "category": "Developer Utilities",
+  "subcategory": "AI utilities and miscellaneous developer tools",
+  "website": "https://useepisode.com",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=useepisode.com&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": false,
+  "platform": [
+    "Web"
+  ],
+  "useCases": [
+    "Build on-brand landing pages and matching ads from a URL, Figma file or prompt",
+    "Run A/B/C tests on real visitors and promote the winner at 95% confidence",
+    "Draft pages and articles from Claude, ChatGPT or Cursor via MCP and publish to your CMS"
+  ],
+  "features": [
+    "URL, Figma file, design export or prompt becomes on-brand landing pages and matching ads",
+    "A/B/C testing on real visitors with a winner named only at 95% confidence",
+    "Brand kit applies your colors, fonts and voice to every page, ad and article",
+    "MCP server for Claude, ChatGPT and Cursor — drafts wait for approval before going live",
+    "Real-time visit analytics and search visibility across Google and AI search",
+    "Free plan with 2,500 credits, unlimited pages and the full AI agent, no card needed"
+  ],
+  "alternatives": [],
+  "tags": [
+    "Developer Utilities",
+    "Developer",
+    "Freemium"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-01",
+  "releaseDate": "2026-11-30",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-11",
+  "launchDate": "2026-11-30",
+  "launchYear": "2026",
+  "launchMonth": "2026-11",
+  "lastSyncedDate": "2026-12-01"
+
+
+},
+{
+
+  "id": "superserve",
+  "name": "Superserve",
+  "slug": "superserve",
+  "description": "Virtual machines for long-running AI agents — Firecracker microVM sandboxes with persistent storage and programmable networking that agents can pause, resume and fork.",
+  "category": "DevOps & Cloud Infrastructure",
+  "subcategory": "AI agent sandboxes and cloud infrastructure",
+  "website": "https://www.superserve.ai",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=superserve.ai&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": false,
+  "platform": [
+    "CLI",
+    "Web"
+  ],
+  "useCases": [
+    "Give long-running agents a machine that remembers state across days and weeks",
+    "Pause, resume or fork a sandbox from a snapshot to explore another path",
+    "Run agent sandboxes in your own VPC with a credentials broker that keeps API keys off the machine"
+  ],
+  "features": [
+    "Firecracker microVM per agent with its own kernel and persistent storage",
+    "Pause, resume and fork sandboxes from snapshots",
+    "0.41s median create-to-first-command in their 100-sandbox benchmark",
+    "Credentials broker adds API keys to requests outside the machine",
+    "Deploy sandboxes in your own VPC or a customer's VPC",
+    "Free trial with no card; plans from $20/month with $20 of usage included"
+  ],
+  "alternatives": [],
+  "tags": [
+    "DevOps & Cloud Infrastructure",
+    "Developer",
+    "Freemium"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-01",
+  "releaseDate": "2026-11-30",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-11",
+  "launchDate": "2026-11-30",
+  "launchYear": "2026",
+  "launchMonth": "2026-11",
+  "lastSyncedDate": "2026-12-01"
+
+
+},
+{
+
+  "id": "velocity-cms",
+  "name": "Velocity CMS",
+  "slug": "velocity-cms",
+  "description": "Open-source CMS for Astro — edit your site right on the page with a visual builder, content types, forms and a built-in CRM; content lives in SQLite and edits go live in about a second with no rebuild.",
+  "category": "Developer Utilities",
+  "subcategory": "AI utilities and miscellaneous developer tools",
+  "website": "https://deployvelocity.com",
+  "github": "https://github.com/Velocity-Astro/velocity-cms",
+  "logo": "https://www.google.com/s2/favicons?domain=deployvelocity.com&sz=128",
+  "image": null,
+  "pricing": "Free",
+  "openSource": true,
+  "platform": [
+    "Web",
+    "CLI"
+  ],
+  "useCases": [
+    "Let clients edit their Astro site directly on the page",
+    "Start new sites from the Astro 7 starter kit with agent rules for Claude Code, Codex and Cursor",
+    "Capture form fills into the built-in CRM"
+  ],
+  "features": [
+    "Visual on-page editing on your own components",
+    "Forms and a CRM built in, with contacts, pipeline and deals",
+    "MCP server for AI agents",
+    "70 components, strict CSP, i18n and agent rules in the starter kit",
+    "Content in SQLite — edits go live in about a second with no rebuild",
+    "Free and open source (MIT)"
+  ],
+  "alternatives": [],
+  "tags": [
+    "Developer Utilities",
+    "Developer",
+    "Open Source"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-01",
+  "releaseDate": "2026-11-30",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-11",
+  "launchDate": "2026-11-30",
+  "launchYear": "2026",
+  "launchMonth": "2026-11",
+  "lastSyncedDate": "2026-12-01"
+
+
+},
+{
+
   "id": "yalqen",
   "name": "Yalqen",
   "slug": "yalqen",
