@@ -1,6 +1,106 @@
 export const masterToolsData = [
 {
 
+  "id": "phanera",
+  "name": "Phanera",
+  "slug": "phanera",
+  "description": "AI usability testing with synthetic user personas: AI personas attempt real tasks on your website in a real browser, then report prioritised usability findings with session replays, screenshots and suggested fixes.",
+  "category": "AI Testing & QA Automation",
+  "subcategory": "AI-powered QA and autonomous testing platforms",
+  "website": "https://www.phanera.com",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=phanera.com&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": false,
+  "platform": [
+    "Web"
+  ],
+  "useCases": [
+    "See how different user personas experience your website before real users do",
+    "Find usability issues with prioritised findings and suggested fixes",
+    "Check whether AI assistants can find, read and use your pages"
+  ],
+  "features": [
+    "AI personas with different motivations attempt real tasks in a real browser",
+    "Session replays with a screenshot and the persona's reasoning at every step",
+    "Prioritised usability findings with supporting evidence and suggested fixes",
+    "AI accessibility report: sitemaps, robots rules, llms.txt, headings and links",
+    "Free for your first 5 usability tests, no card needed"
+  ],
+  "alternatives": [],
+  "tags": [
+    "AI Testing & QA Automation",
+    "Usability Testing",
+    "AI Personas"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-04",
+  "releaseDate": "2026-12-02",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-02",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-04"
+
+},
+{
+
+  "id": "friday",
+  "name": "Friday",
+  "slug": "friday",
+  "description": "Free, open-source desktop app that runs Claude Code, Codex, Cursor and 20+ coding agents as one team on your own machine: a shared task board, agents that message each other, and the Friday IDE with pre-PR self-review.",
+  "category": "AI Coding Assistants & Agents",
+  "subcategory": "AI coding assistants and agents",
+  "website": "https://www.tryfridaywork.com",
+  "github": "https://github.com/splashxmoon/friday-code",
+  "logo": "https://www.google.com/s2/favicons?domain=tryfridaywork.com&sz=128",
+  "image": null,
+  "pricing": "Free",
+  "openSource": true,
+  "platform": [
+    "Desktop",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "useCases": [
+    "Hand a task to a team of coding agents and let them split it, check each other and finish it",
+    "Race two or three agents on the same ask and keep the best result",
+    "Get a self-review with findings on the lines before opening a pull request"
+  ],
+  "features": [
+    "Runs Claude Code, Codex, Cursor and 20+ coding agents on your own machine",
+    "Shared task board with agents that message each other and hand off work",
+    "Friday IDE: editor, terminal and agent chat with pre-PR self-review",
+    "Automatic fallbacks when one agent hits its usage limit",
+    "Each agent works in its own git worktree and branch",
+    "Free and open source (MIT), no account required"
+  ],
+  "alternatives": [],
+  "tags": [
+    "AI Coding Assistants & Agents",
+    "Coding Agents",
+    "Open Source"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-04",
+  "releaseDate": "2026-12-03",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-03",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-04"
+
+},
+{
+
   "id": "yalqen",
   "name": "Yalqen",
   "slug": "yalqen",
