@@ -2,6 +2,113 @@
 export const repositoriesData = [
 {
 
+  "id": "xikhar-pixelcore",
+  "name": "pixelcore",
+  "owner": "xikhar",
+  "fullName": "xikhar/pixelcore",
+  "slug": "xikhar-pixelcore",
+  "description": "An Agent Skill for making pixel art games, animations and stills: a method plus a zero-dependency WebGL2 engine with computed light, palettes and headless tools.",
+  "category": "AI Coding Agents",
+  "subcategory": "AI Coding Agents",
+  "language": "JavaScript",
+  "languageColor": "#f1e05a",
+  "stars": 273,
+  "forks": 22,
+  "license": "MIT",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-05",
+  "githubUrl": "https://github.com/xikhar/pixelcore",
+  "documentation": "https://github.com/xikhar/pixelcore",
+  "installCommand": "npx skills add xikhar/pixelcore",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Teaches an agent one method for any pixel-art frame: planes, shapes, forms, materials, light and motion operators",
+    "Zero-dependency WebGL2 engine (~145 ES modules) that computes the light, so it is never painted in",
+    "Deferred 2D lighting with key/fill lamps, cast and contact shadow, haze, reflection, gloss and bloom, snapped to a deliberate palette",
+    "Headless Node tools for planning from a reference, look rounds, frame capture, MP4/GIF recording and self-tests",
+    "Figure kit, UI kit, audio with synth voices and an app framework for small games",
+    "Installs with npx skills add into Claude Code or any agent skills folder"
+  ],
+  "useCases": [
+    "Have an agent build a pixel-art game screen, loop or poster from a short brief",
+    "Turn a photo, painting or sketch into a lit pixel-art still",
+    "Prototype a small 2D game with a real lighting engine and no sprite sheets"
+  ],
+  "gettingStarted": "Install with npx skills add xikhar/pixelcore, then ask your agent for pixel art in plain words — a still, a loop or a small game — and it plans, blockouts and light-checks the work.",
+  "dependencies": [
+    "Node.js",
+    "Chrome"
+  ],
+  "alternatives": [],
+  "tags": [
+    "JavaScript",
+    "AI Coding Agents",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-04",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-04",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-05"
+
+},
+{
+
+  "id": "shadcn-laravel-starter-kits",
+  "name": "laravel-starter-kits",
+  "owner": "shadcn",
+  "fullName": "shadcn/laravel-starter-kits",
+  "slug": "shadcn-laravel-starter-kits",
+  "description": "Starter kits for Laravel PHP, Laravel Rust and Laravel Go with React, Vue or Svelte front ends, built on the shadcn UI SDK.",
+  "category": "Full-Stack Frameworks",
+  "subcategory": "Full-Stack Frameworks",
+  "language": "TypeScript",
+  "languageColor": "#3178c6",
+  "stars": 108,
+  "forks": 2,
+  "license": "MIT",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-05",
+  "githubUrl": "https://github.com/shadcn/laravel-starter-kits",
+  "documentation": "https://github.com/shadcn/laravel-starter-kits",
+  "installCommand": "npx shadcn add shadcn/laravel-starter-kits/php-react",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Starter kits for Laravel PHP, Laravel Rust and Laravel Go",
+    "React, Vue and Svelte front ends, with components built on the shadcn UI SDK",
+    "One command adds the UI components and theme to a fresh Laravel app",
+    "Rust and Go kits add only the components and theme — no login or settings pages"
+  ],
+  "useCases": [
+    "Start a Laravel PHP, Rust or Go app with a shadcn-styled interface",
+    "Add the shadcn UI SDK theme and components to an existing Laravel starter kit"
+  ],
+  "gettingStarted": "Create an app with laravel new my-app --react, then run npx shadcn add shadcn/laravel-starter-kits/php-react to add the UI SDK components and theme.",
+  "dependencies": [
+    "Laravel",
+    "Node.js"
+  ],
+  "alternatives": [],
+  "tags": [
+    "TypeScript",
+    "Full-Stack Frameworks",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-04",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-04",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-05"
+
+},
+{
+
   "id": "forguse-ref-to-pptx-skill",
   "name": "ref-to-pptx-skill",
   "owner": "forguse",
