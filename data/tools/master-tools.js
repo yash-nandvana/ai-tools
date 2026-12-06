@@ -1,6 +1,221 @@
 export const masterToolsData = [
 {
 
+  "id": "cybedefend-open-source",
+  "name": "CybeDefend Open Source",
+  "slug": "cybedefend-open-source",
+  "description": "Open-source agentic AppSec platform: one /cybedefend command in your coding agent runs open-source scanners plus an AI scanner that proves each flaw with an exploit, with a self-hosted dashboard, policies and MCP server.",
+  "category": "Security & Privacy",
+  "subcategory": "Agentic application security and ASPM",
+  "website": "https://www.cybedefend.com",
+  "github": "https://github.com/CybeDefend/cybedefend",
+  "logo": "https://www.google.com/s2/favicons?domain=cybedefend.com&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": true,
+  "platform": [
+    "Web",
+    "Linux",
+    "macOS",
+    "Windows"
+  ],
+  "useCases": [
+    "Run a full security audit of a repository from one command in your coding agent",
+    "Catch business-logic and access-control flaws that static scanners cannot see",
+    "Block merges on critical findings with a self-hosted policy and audit trail"
+  ],
+  "features": [
+    "One /cybedefend command runs open-source scanners (Opengrep, Trivy, Gitleaks, zizmor and more) plus an AI scanner run by your own coding agent",
+    "Every AI finding is proven with an exploit written as a test — no extra model or API key",
+    "Self-hosted dashboard with one deduplicated findings queue, policies and reports",
+    "21-tool MCP server so your coding agent reads findings, policies and reports",
+    "GitHub and GitLab integrations, CI templates, SARIF import and scan on every push",
+    "Free and open source (AGPL-3.0), no seat limits, no telemetry; cloud hosting for teams"
+  ],
+  "alternatives": [
+    "Snyk",
+    "DefectDojo"
+  ],
+  "tags": [
+    "Security & Privacy",
+    "AI Agents",
+    "Open Source"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-06",
+  "releaseDate": "2026-12-04",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-04",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-06"
+
+},
+{
+
+  "id": "sploithound",
+  "name": "Sploithound",
+  "slug": "sploithound",
+  "description": "Check a GitHub repo before you run it: paste a public repository URL and get a verdict on whether it is a working exploit, a fake, malware or a safe tool, with CVE matching and code evidence — free, no sign-up, nothing executed.",
+  "category": "Security & Privacy",
+  "subcategory": "GitHub exploit verification and malware detection",
+  "website": "https://sploithound.com",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=sploithound.com&sz=128",
+  "image": null,
+  "pricing": "Free",
+  "openSource": false,
+  "platform": [
+    "Web"
+  ],
+  "useCases": [
+    "Check a GitHub exploit PoC for hidden malware before running it",
+    "Verify whether code actually matches the CVE it claims to exploit",
+    "Share a verdict link with your team before anyone runs an unfamiliar repo"
+  ],
+  "features": [
+    "Paste any public GitHub repository URL and get a verdict in about 3 minutes",
+    "Nine verdict classes: working exploit, exploit claim without working code, malware, security tool and more, with calibrated confidence",
+    "Hidden-malware check on exploits, with findings backed by verbatim code quotes and line numbers",
+    "CVE matching against product, weakness, entry point and versions, next to CVSS, EPSS and in-the-wild status",
+    "Prompt-injection text aimed at AI models is flagged and never changes the result",
+    "Built by Vulners on vulnerability intelligence from 230+ sources; 8,600+ repositories checked",
+    "Free, no sign-up; the code is analysed, never executed"
+  ],
+  "alternatives": [],
+  "tags": [
+    "Security & Privacy",
+    "GitHub",
+    "CVE"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-06",
+  "releaseDate": "2026-12-05",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-05",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-06"
+
+},
+{
+
+  "id": "naksa",
+  "name": "Naksa",
+  "slug": "naksa",
+  "description": "Local-first workspace that unifies notes, a 240Hz whiteboard, a knowledge graph and cryptographic PAdES PDF signing with eSign envelopes — free for personal use and self-hostable with Docker.",
+  "category": "Presentations & Documents",
+  "subcategory": "PDF signing, whiteboard and diagram workspace",
+  "website": "https://naksa.ink",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=naksa.ink&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": false,
+  "platform": [
+    "Web",
+    "macOS",
+    "Windows",
+    "iOS",
+    "Android"
+  ],
+  "useCases": [
+    "Sign PDFs cryptographically and send multi-party eSign envelopes without per-envelope fees",
+    "Sketch architecture diagrams on a 240Hz whiteboard with C4 and cloud stencils",
+    "Keep engineering specs, diagrams and signed agreements in one local-first workspace"
+  ],
+  "features": [
+    "PAdES-B cryptographic PDF signatures from an AES-256-GCM vault, with SHA-256 audit certificates",
+    "240Hz whiteboard with pressure-sensitive ink, obstacle-avoiding connectors and 40+ domain shapes",
+    "Bidirectional Mermaid and .drawio import, plus hand-drawn mode",
+    "Notes and books worktree with local-first SQLite CRDT sync and a semantic knowledge graph",
+    "Free forever for personal use: unlimited notes, whiteboards, diagrams and watermark-free PDF signing",
+    "Self-host the full stack with Docker; Business plan at $8 a seat with SSO and tenant isolation"
+  ],
+  "alternatives": [
+    "DocuSign",
+    "Excalidraw"
+  ],
+  "tags": [
+    "Presentations & Documents",
+    "PDF",
+    "Whiteboard"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-06",
+  "releaseDate": "2026-12-04",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-04",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-06"
+
+},
+{
+
+  "id": "otari-by-mozilla-ai",
+  "name": "Otari by Mozilla AI",
+  "slug": "otari-by-mozilla-ai",
+  "description": "Mozilla AI's open-source AI gateway: one OpenAI- and Anthropic-compatible API for every model across 40+ providers, with built-in web search, code execution and MCP, plus virtual keys, budgets, guardrails and usage logs.",
+  "category": "LLM Providers & Model APIs",
+  "subcategory": "AI gateway: one API for every model and tool",
+  "website": "https://otari.ai",
+  "github": "https://github.com/mozilla-ai/otari",
+  "logo": "https://www.google.com/s2/favicons?domain=otari.ai&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": true,
+  "platform": [
+    "Web",
+    "Linux"
+  ],
+  "useCases": [
+    "Point Claude Code, Codex, Pi or OpenCode at one endpoint for any model",
+    "Give open-weight models the web search, fetch and code execution they lack",
+    "Cap agent spending per key and see every request's tokens and cost"
+  ],
+  "features": [
+    "One OpenAI- and Anthropic-compatible endpoint for models from 40+ providers",
+    "Server-side tools included: web search, web fetch and code execution",
+    "Virtual API keys per person, team or agent, with budgets that stop requests at the limit",
+    "Guardrails on every request and automatic fallback between providers",
+    "Activity view with tokens, cost and errors for every request, down to the hour",
+    "Self-host free under Apache-2.0; hosted adds a 4.5% fee on top-ups and nothing on your own provider keys",
+    "Early-access subscriptions: Otari Go $10 a month ($30 usage) and Otari Pro $40 a month ($120 usage)"
+  ],
+  "alternatives": [
+    "OpenRouter",
+    "LiteLLM"
+  ],
+  "tags": [
+    "LLM Providers & Model APIs",
+    "AI Agents",
+    "Open Source"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-06",
+  "releaseDate": "2026-12-04",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-04",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-06"
+
+},
+{
+
   "id": "yalqen",
   "name": "Yalqen",
   "slug": "yalqen",
