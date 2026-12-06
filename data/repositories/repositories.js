@@ -2,6 +2,165 @@
 export const repositoriesData = [
 {
 
+  "id": "wrong-nebula-forma",
+  "name": "forma",
+  "owner": "wrong-nebula",
+  "fullName": "wrong-nebula/forma",
+  "slug": "wrong-nebula-forma",
+  "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server.",
+  "category": "Model Context Protocol (MCP) & Agent Connectors",
+  "subcategory": "Model Context Protocol (MCP) & Agent Connectors",
+  "language": "Rust",
+  "languageColor": "#dea584",
+  "stars": 5495,
+  "forks": 445,
+  "license": "GPL-3.0",
+  "latestRelease": "v0.4.4",
+  "lastUpdated": "2026-12-04",
+  "githubUrl": "https://github.com/wrong-nebula/forma",
+  "documentation": "https://github.com/wrong-nebula/forma",
+  "installCommand": "npm install forma-3d",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Declarative Forma-Pipe language with semantic selectors — no fragile vertex indices",
+    "Fast watertight pure-Rust kernel with strict-by-default manifold CSG booleans",
+    "Zero-GPU studio renderer and dimensioned SVG technical blueprints",
+    "MCP server with a small tool schema built for AI agents",
+    "Import and export for glTF, OBJ, STL, STEP, 3MF, SVG and PNG",
+    "~1.7 MB native binary, about 530x smaller than headless Blender"
+  ],
+  "useCases": [
+    "Let an AI agent model 3D parts with a compact declarative language",
+    "Replace headless Blender scripting with a fast single binary",
+    "Render studio previews and SVG blueprints without a GPU"
+  ],
+  "gettingStarted": "Install with npm install forma-3d, then run npx -y forma-3d eval --strict --out part.glb script.forma to model a part, or start the MCP server with npx -y -p forma-3d forma-3d-mcp.",
+  "dependencies": [
+    "Rust",
+    "Node.js"
+  ],
+  "alternatives": [],
+  "tags": [
+    "Rust",
+    "Model Context Protocol (MCP) & Agent Connectors",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-02",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-02",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-04"
+
+},
+{
+
+  "id": "sherwinvishesh-clara",
+  "name": "clara",
+  "owner": "sherwinvishesh",
+  "fullName": "sherwinvishesh/clara",
+  "slug": "sherwinvishesh-clara",
+  "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+  "category": "AI Coding Agents",
+  "subcategory": "AI Coding Agents",
+  "language": "TypeScript",
+  "languageColor": "#3178c6",
+  "stars": 804,
+  "forks": 152,
+  "license": "Apache-2.0",
+  "latestRelease": "v1.0.0",
+  "lastUpdated": "2026-12-04",
+  "githubUrl": "https://github.com/sherwinvishesh/clara",
+  "documentation": "https://sherwinvishesh.github.io/clara/",
+  "installCommand": "npm install --save-dev clara-ipm",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Board as Markdown files in your repo — no server, database or account",
+    "102 operations behind the CLI, web board, MCP, REST and TypeScript library",
+    "19 MCP tools: agents claim tickets, read context and hand work in for review",
+    "Agents work tickets in their own git worktrees with human approval to done",
+    "A second brain: a wiki of the project that agents keep, linked to every ticket",
+    "Importers for Jira, Linear, GitHub issues, Trello, Beads, Backlog.md and Vibe Kanban"
+  ],
+  "useCases": [
+    "Run a project board where coding agents pick up tickets and hand in work",
+    "Keep agent-written code behind board checks and human approval",
+    "Give every agent the project's memory as a linked second brain"
+  ],
+  "gettingStarted": "Try the scripted demo with npx clara-ipm demo, or install with npm install --save-dev clara-ipm and run npx clara init to create a .clara board in your repo.",
+  "dependencies": [
+    "Node.js"
+  ],
+  "alternatives": [],
+  "tags": [
+    "TypeScript",
+    "AI Coding Agents",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-01",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-01",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-04"
+
+},
+{
+
+  "id": "baidu-unlimited-svg",
+  "name": "Unlimited-SVG",
+  "owner": "baidu",
+  "fullName": "baidu/Unlimited-SVG",
+  "slug": "baidu-unlimited-svg",
+  "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything. A model that redraws any image as an editable SVG.",
+  "category": "Local AI, Model Weights, Quantization & Inference Engines",
+  "subcategory": "Local AI, Model Weights, Quantization & Inference Engines",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "stars": 2598,
+  "forks": 208,
+  "license": "MIT",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-04",
+  "githubUrl": "https://github.com/baidu/Unlimited-SVG",
+  "documentation": "https://github.com/baidu/Unlimited-SVG",
+  "installCommand": "git clone https://github.com/baidu/Unlimited-SVG.git",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Redraws any image as a structured, editable SVG",
+    "Projection of visual worlds into SVG-anything",
+    "Free and open source (MIT)"
+  ],
+  "useCases": [
+    "Turn raster images into editable vector graphics",
+    "Generate SVGs from photos and artwork for design work"
+  ],
+  "gettingStarted": "Clone the repository, create a virtual environment, install the dependencies with pip, and follow the README to run the image-to-SVG model.",
+  "dependencies": [
+    "Python"
+  ],
+  "alternatives": [],
+  "tags": [
+    "Python",
+    "Local AI, Model Weights, Quantization & Inference Engines",
+    "Open Source"
+  ],
+  "releaseDate": "2026-11-25",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-11",
+  "launchDate": "2026-11-25",
+  "launchYear": "2026",
+  "launchMonth": "2026-11",
+  "lastSyncedDate": "2026-12-04"
+
+},
+{
+
   "id": "finiteloop-truss",
   "name": "Truss",
   "owner": "finiteloop",
