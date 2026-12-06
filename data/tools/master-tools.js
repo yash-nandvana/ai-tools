@@ -1,6 +1,159 @@
 export const masterToolsData = [
 {
 
+  "id": "createos-sandbox",
+  "name": "CreateOS Sandbox",
+  "slug": "createos-sandbox",
+  "description": "Firecracker micro-VM sandboxes for AI agents: each sandbox runs its own Linux kernel with private networking, pause that stops vCPU billing, and no egress fees. Self-host the open-source server or run it in CreateOS cloud regions.",
+  "category": "DevOps & Cloud Infrastructure",
+  "subcategory": "Cloud sandboxes and execution environments for AI agents",
+  "website": "https://createos.sh/products/sandbox",
+  "github": "https://github.com/NodeOps-app/createos-sandbox",
+  "logo": "https://www.google.com/s2/favicons?domain=createos.sh&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": true,
+  "platform": [
+    "Web",
+    "Linux"
+  ],
+  "useCases": [
+    "Give each coding agent its own isolated computer to work in",
+    "Run untrusted or AI-generated code safely in a kernel-isolated micro-VM",
+    "Pause a long-running agent session and resume it in place later"
+  ],
+  "features": [
+    "Every sandbox is a Firecracker micro-VM running its own Linux kernel",
+    "Private networking between sandboxes, with outbound rules you control",
+    "Pause stops vCPU billing while state is preserved; no egress fees",
+    "Self-host the open-source server (Apache-2.0) on Linux hosts with KVM",
+    "REST API, SDKs for TypeScript, Go, Python, Rust, C# and Java, CLI and MCP server",
+    "New accounts start with 500 free credits"
+  ],
+  "alternatives": [
+    "E2B",
+    "Daytona"
+  ],
+  "tags": [
+    "DevOps & Cloud Infrastructure",
+    "AI Agents",
+    "Open Source"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-05",
+  "releaseDate": "2026-12-03",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-03",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-05"
+
+},
+{
+
+  "id": "rook-for-agent-assurance",
+  "name": "Rook for Agent Assurance",
+  "slug": "rook-for-agent-assurance",
+  "description": "TestMu AI's Agent Assurance: Rook CLI runs your AI agent for real against scenarios derived from your code or docs, grades what it actually changed in tools, files and APIs, and reports Pass, Fail or Unable to Verify — in your terminal and CI.",
+  "category": "AI Testing & QA Automation",
+  "subcategory": "AI-powered QA and autonomous testing platforms",
+  "website": "https://www.testmuai.com/agent-assurance/",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=testmuai.com&sz=128",
+  "image": null,
+  "pricing": "Paid",
+  "openSource": false,
+  "platform": [
+    "Web",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "useCases": [
+    "Catch AI agent failures and vulnerabilities before they ship",
+    "Gate releases on per-criterion verdicts with recorded evidence",
+    "Test coding, workflow and back-office agents, including multi-agent systems"
+  ],
+  "features": [
+    "Derives functional and adversarial scenarios from your code or docs — no tests to write",
+    "Grades what the run actually changed: tool calls, files and artifacts, not the agent's claims",
+    "Adversarial scenarios by default: prompt injection, instruction override, tool misuse",
+    "Runs in CI with exit codes and JSON reports; anything unverifiable is reported, never folded into the pass rate",
+    "7-day free trial; plans start at $49 a unit a month, or $44 billed annually"
+  ],
+  "alternatives": [],
+  "tags": [
+    "AI Testing & QA Automation",
+    "AI Agents",
+    "Testing"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-05",
+  "releaseDate": "2026-12-03",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-03",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-05"
+
+},
+{
+
+  "id": "zeniscan",
+  "name": "Zeniscan",
+  "slug": "zeniscan",
+  "description": "Accessibility risk scan and AI agent readiness check in 5 minutes: crawls your key pages with a real browser, runs axe-core against WCAG 2.0, 2.1 and 2.2 at A and AA, and returns a plain-English, prioritized fix report.",
+  "category": "Accessibility Testing",
+  "subcategory": "Website accessibility testing and AI agent readiness",
+  "website": "https://www.zeniscan.net",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=zeniscan.net&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": false,
+  "platform": [
+    "Web"
+  ],
+  "useCases": [
+    "Check a website's accessibility risk before launch or a redesign",
+    "See whether ChatGPT and shopping agents can find your site and complete checkout",
+    "Hand a prioritized, plain-English fix list to your developer"
+  ],
+  "features": [
+    "WCAG 2.0, 2.1 and 2.2 checks at Levels A and AA, run with axe-core in a real browser",
+    "AI agent readiness check: can AI assistants find your site and use its buttons and forms",
+    "Plain-English report framed around the ADA (US) or the Equality Act (UK)",
+    "Live inspector: see each issue on your own site with fix steps",
+    "Recurring monitoring and signed scan and remediation records on paid plans",
+    "Free scan with no card required"
+  ],
+  "alternatives": [],
+  "tags": [
+    "Accessibility Testing",
+    "WCAG",
+    "AI Agents"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-05",
+  "releaseDate": "2026-12-04",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-04",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-05"
+
+},
+{
+
   "id": "phanera",
   "name": "Phanera",
   "slug": "phanera",
