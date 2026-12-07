@@ -2,6 +2,212 @@
 export const repositoriesData = [
 {
 
+  "id": "andrewyng-openworker",
+  "name": "OpenWorker",
+  "owner": "andrewyng",
+  "fullName": "andrewyng/openworker",
+  "slug": "andrewyng-openworker",
+  "description": "Open-source desktop AI coworker from Andrew Ng's team: research, write, review code and run tasks across the tools you already use, with approvals, audit trails and sandboxing — plus a Harness SDK to build your own agentic apps.",
+  "category": "AI Agent Frameworks",
+  "subcategory": "AI Agent Frameworks",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "stars": 21478,
+  "forks": 3152,
+  "license": "MIT",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-04",
+  "githubUrl": "https://github.com/andrewyng/openworker",
+  "documentation": "https://openworker.com",
+  "installCommand": "npm install @openworkerai/harness-sdk",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Desktop AI coworker for research, writing, code review and tasks across your tools",
+    "Governed by design: approvals, recorded tool activity and optional sandboxing",
+    "Bring your own model — cloud providers or local models via Ollama",
+    "25+ connectors plus MCP, and delegate from Slack with @OpenWorker",
+    "Schedule recurring work like morning briefs and weekly reports",
+    "Harness SDK (TypeScript and Rust) to build your own agentic desktop and web apps"
+  ],
+  "useCases": [
+    "Turn meeting notes into a brief, an organized folder or a reviewed pull request",
+    "Scan code and dependencies for security risks with re-scanned proposed fixes",
+    "Build your own agentic app on the Harness SDK instead of the agent loop"
+  ],
+  "gettingStarted": "Download the macOS or Windows app from openworker.com, add a model key or point it at Ollama, and ask for something real — or install the Harness SDK with npm install @openworkerai/harness-sdk.",
+  "dependencies": [
+    "Python 3.10+",
+    "Node 20+"
+  ],
+  "alternatives": [
+    "OpenClaw",
+    "Claude Cowork"
+  ],
+  "tags": [
+    "Python",
+    "AI Agent Frameworks",
+    "Open Source"
+  ],
+  "lastSyncedDate": "2026-12-07"
+},
+{
+
+  "id": "openai-mcpfs",
+  "name": "mcpfs",
+  "owner": "openai",
+  "fullName": "openai/mcpfs",
+  "slug": "openai-mcpfs",
+  "description": "OpenAI developer demo that mounts MCP servers as a read-only filesystem: browse tools, resources and skills with plain Unix commands and run each tool from your shell, locally with FUSE or inside a VM over virtio-fs.",
+  "category": "Model Context Protocol (MCP) & Agent Connectors",
+  "subcategory": "Model Context Protocol (MCP) & Agent Connectors",
+  "language": "Rust",
+  "languageColor": "#dea584",
+  "stars": 2611,
+  "forks": 144,
+  "license": "Apache-2.0",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-01",
+  "githubUrl": "https://github.com/openai/mcpfs",
+  "documentation": "https://github.com/openai/mcpfs",
+  "installCommand": "cargo build --workspace --locked --release",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Mounts one or more MCP servers as a read-only filesystem with Linux FUSE",
+    "Serve the same mount to a Linux guest over vhost-user virtio-fs",
+    "Tools become executable shell scripts with --help and JSON input",
+    "Resources and skills appear as ordinary files you can read with Unix tools",
+    "Merged views across servers, with search across tools, resources and skills",
+    "Catalog cached in memory with SHA-256 verified skill files"
+  ],
+  "useCases": [
+    "Call an MCP tool from your shell instead of from an agent client",
+    "Browse an MCP server's tools, resources and skills like a directory tree",
+    "Give a VM guest read-only access to MCP tools over virtio-fs"
+  ],
+  "gettingStarted": "Build with cargo build --workspace --locked --release, then mount a server: target/release/mcpfs-fusefs mount https://developers.openai.com/mcp /tmp/openai-docs.",
+  "dependencies": [
+    "Rust",
+    "Cargo",
+    "FUSE 3"
+  ],
+  "alternatives": [],
+  "tags": [
+    "Rust",
+    "Model Context Protocol (MCP) & Agent Connectors",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-01",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-01",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-07"
+},
+{
+
+  "id": "rindig-icm-architect",
+  "name": "icm-architect",
+  "owner": "RinDig",
+  "fullName": "RinDig/icm-architect",
+  "slug": "rindig-icm-architect",
+  "description": "Agent skill that designs any process, idea or problem into an ICM workspace — numbered folders carry the sequence, plain Markdown carries the state — so one agent reading the right files does the work of a multi-agent framework.",
+  "category": "AI Coding Agents",
+  "subcategory": "AI Coding Agents",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "stars": 7469,
+  "forks": 658,
+  "license": "MIT",
+  "latestRelease": null,
+  "lastUpdated": "2026-10-24",
+  "githubUrl": "https://github.com/RinDig/icm-architect",
+  "documentation": "https://github.com/RinDig/icm-architect",
+  "installCommand": "npx skills add RinDig/icm-architect",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Build mode scaffolds the smallest workspace that carries your process",
+    "Restructure mode audits a folder, classifies every file and proposes a migration map",
+    "Three primitives: sequences, shelves and catalogs, combined into five workspace forms",
+    "Every step ends at a check — a person, a script or a small model",
+    "Walk test validates that an agent with no memory can orient from the files alone",
+    "Open Agent Skills format: works in Codex, Gemini CLI, Claude Code, Cursor, Copilot and more"
+  ],
+  "useCases": [
+    "Turn a messy process into a folder structure an agent can run end to end",
+    "Restructure an existing repo or vault into an interpretable workspace",
+    "Build a knowledge bundle from transcripts and research with quotes checked against sources"
+  ],
+  "gettingStarted": "Copy the icm-architect folder into your agent's skills folder (for example ~/.claude/skills/), then ask your agent to 'ICM this'.",
+  "dependencies": [
+    "Python 3"
+  ],
+  "alternatives": [
+    "superpowers"
+  ],
+  "tags": [
+    "Python",
+    "AI Coding Agents",
+    "Open Source"
+  ],
+  "lastSyncedDate": "2026-12-07"
+},
+{
+
+  "id": "microsoft-freehand",
+  "name": "FreeHand",
+  "owner": "microsoft",
+  "fullName": "microsoft/FreeHand",
+  "slug": "microsoft-freehand",
+  "description": "Microsoft Research's minimal agent harness: a ~200-word runtime prompt, one bash tool and a context the model edits itself — with frontier models it outscored Codex, Claude Code and Gemini CLI at the lowest cost in Microsoft's benchmarks.",
+  "category": "AI Coding Agents",
+  "subcategory": "AI Coding Agents",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "stars": 3732,
+  "forks": 266,
+  "license": "MIT",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-06",
+  "githubUrl": "https://github.com/microsoft/FreeHand",
+  "documentation": "https://github.com/microsoft/FreeHand",
+  "installCommand": "pip install freehand-ai",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "A runtime description of about 200 words and one bash tool — the model decides the rest",
+    "The model manages its own context, with a live meter for context, cost and time",
+    "Highest score and lowest cost in every setting Microsoft ran, across five benchmarks",
+    "Terminal, browser and desktop app interfaces with sessions, resume and per-turn undo",
+    "Exposes the same agent over ACP v1 for editors and other local clients",
+    "Part of Microsoft Research's AgentOpt series, with an accompanying paper"
+  ],
+  "useCases": [
+    "Run a coding agent that makes its own strategy, tooling and memory decisions",
+    "Compare harness designs on benchmarks with a minimal baseline",
+    "Use a frontier model through terminal, web or desktop with cost tracking built in"
+  ],
+  "gettingStarted": "Install with pip install freehand-ai, run freehand login, then run freehand in your project directory.",
+  "dependencies": [
+    "Python 3.10+"
+  ],
+  "alternatives": [
+    "Claude Code",
+    "Codex",
+    "OpenCode"
+  ],
+  "tags": [
+    "Python",
+    "AI Coding Agents",
+    "Open Source"
+  ],
+  "lastSyncedDate": "2026-12-07"
+},
+{
+
   "id": "xikhar-pixelcore",
   "name": "pixelcore",
   "owner": "xikhar",
