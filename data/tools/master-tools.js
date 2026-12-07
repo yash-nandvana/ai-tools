@@ -24,7 +24,7 @@ export const masterToolsData = [
     "Keep token costs down with shared credits across Claude, GPT, Gemini and more"
   ],
   "features": [
-    "11 built-in agents including Claude Code, Codex, Antigravity, Grok Build, Kimi Code, DeepSeek Harness, Qwen Code, Cursor, OpenCode and Pi",
+    "11 built-in agents including Claude Code, Codex, Antigravity, Grok Build, Kimi Code, DeepSeek Harness, Qwen Code, ZCode, CodeBuddy Code, OpenCode and Pi",
     "Mira Bot hands each part of a task to the assistant that fits, with a review inbox for the calls that need you",
     "Shared spaces with live sessions, versioned docs and compounding context",
     "Free on your own computer with your own accounts or API keys, for up to 3 people",
