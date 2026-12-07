@@ -1,6 +1,59 @@
 export const masterToolsData = [
 {
 
+  "id": "mira",
+  "name": "Mira",
+  "slug": "mira",
+  "description": "Multiplayer AI agent workspace: run Claude Code, Codex and nine more coding agents side by side in shared team spaces, with Mira Bot handing each task to the agent that fits — free on your own computer with your own accounts.",
+  "category": "AI Coding Assistants & Agents",
+  "subcategory": "AI coding assistants and agents",
+  "website": "https://mira.pro",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=mira.pro&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": false,
+  "platform": [
+    "Desktop",
+    "Mobile",
+    "Web"
+  ],
+  "useCases": [
+    "Run several frontier coding agents in parallel in one shared workspace",
+    "Hand work to bot teammates and steer the same live session together",
+    "Keep token costs down with shared credits across Claude, GPT, Gemini and more"
+  ],
+  "features": [
+    "11 built-in agents including Claude Code, Codex, Antigravity, Grok Build, Kimi Code, DeepSeek Harness, Qwen Code, Cursor, OpenCode and Pi",
+    "Mira Bot hands each part of a task to the assistant that fits, with a review inbox for the calls that need you",
+    "Shared spaces with live sessions, versioned docs and compounding context",
+    "Free on your own computer with your own accounts or API keys, for up to 3 people",
+    "Live data from 35 platforms on paid plans, with phone and iPad apps in sync",
+    "One token-pack balance across models, from $10 pay-as-you-go"
+  ],
+  "alternatives": [
+    "Orca",
+    "OpenClaw"
+  ],
+  "tags": [
+    "AI Coding Assistants & Agents",
+    "AI Agents",
+    "Multiplayer"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-07",
+  "releaseDate": "2026-12-07",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-07",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-07"
+},
+{
+
   "id": "createos-sandbox",
   "name": "CreateOS Sandbox",
   "slug": "createos-sandbox",
