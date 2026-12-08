@@ -2,6 +2,274 @@
 export const repositoriesData = [
 {
 
+  "id": "niko1221-strata",
+  "name": "Strata",
+  "owner": "Niko1221",
+  "fullName": "Niko1221/Strata",
+  "slug": "niko1221-strata",
+  "description": "Free, open-source local AI app and inference engine: one-click install runs big models like Qwen3.8-Flash-Next and Qwen4-35B on consumer hardware, with chat, coding and image tools and OpenAI- and Anthropic-compatible APIs.",
+  "category": "Local AI, Model Weights, Quantization & Inference Engines",
+  "subcategory": "Local AI, Model Weights, Quantization & Inference Engines",
+  "language": "C++",
+  "languageColor": "#f34b7d",
+  "stars": 56467,
+  "forks": 6542,
+  "license": "MIT",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-08",
+  "githubUrl": "https://github.com/Niko1221/Strata",
+  "documentation": "https://github.com/Niko1221/Strata",
+  "installCommand": "curl -fsSL https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o install.sh && sh install.sh",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "One-click install for Windows, Linux and Mac — no account needed",
+    "Runs 125B-parameter models on a single gaming GPU with 12–24 GB VRAM",
+    "Serves an OpenAI- and Anthropic-compatible API on localhost",
+    "Works with Claude Code, Codex CLI, OpenCode, OpenClaw and more via strata connect",
+    "Chat, code and image tools in one desktop app, with a terminal app and live hardware monitor",
+    "Supports NVIDIA, AMD, Intel and Apple Silicon hardware"
+  ],
+  "useCases": [
+    "Run a 125B-parameter model on one gaming GPU instead of a server",
+    "Chat, code and work with images locally with no account or token costs",
+    "Point Claude Code, Codex or OpenCode at a local model over an OpenAI-compatible API"
+  ],
+  "gettingStarted": "Install the desktop app from the latest release, or run the terminal installer and then `strata launch`; pick a model and start chatting.",
+  "dependencies": [
+    "Windows, Linux or macOS",
+    "NVIDIA, AMD, Intel or Apple Silicon GPU (starts on 6 GB VRAM)"
+  ],
+  "alternatives": [
+    "Magnitude",
+    "Ollama",
+    "LM Studio"
+  ],
+  "tags": [
+    "C++",
+    "Local AI, Model Weights, Quantization & Inference Engines",
+    "Open Source"
+  ],
+  "lastSyncedDate": "2026-12-08"
+},
+{
+
+  "id": "wrong-nebula-sculta",
+  "name": "sculta",
+  "owner": "wrong-nebula",
+  "fullName": "wrong-nebula/sculta",
+  "slug": "wrong-nebula-sculta",
+  "description": "Pure-Rust headless 3D modeling engine built for AI agents: a ~1.7 MB binary that replaces headless Blender's mesh, boolean and preview workflow, with a declarative pipe language, CLI, WASM build and MCP server.",
+  "category": "AI Agent Frameworks",
+  "subcategory": "AI Agent Frameworks",
+  "language": "Rust",
+  "languageColor": "#dea584",
+  "stars": 12916,
+  "forks": 1039,
+  "license": "GPL-3.0",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-08",
+  "githubUrl": "https://github.com/wrong-nebula/sculta",
+  "documentation": "https://github.com/wrong-nebula/sculta",
+  "installCommand": "npm install sculta-3d",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Declarative Sculta-Pipe language with semantic selectors — no fragile vertex indices",
+    "Strict-by-default manifold CSG booleans with watertight mesh guarantees",
+    "Zero-GPU studio renderer (4-view PNG) and dimensioned SVG technical blueprints",
+    "Imports and exports GLB, OBJ, STL, STEP and 3MF",
+    "MCP server with 4 tools (eval, inspect, tx, export) in a ~900-token schema budget",
+    "~1.7 MB native binary and ~0.8 MB WASM — about 530x smaller than headless Blender"
+  ],
+  "useCases": [
+    "Let a coding agent generate 3D models with a small token budget",
+    "Export CAD parts as GLB or STEP from a script instead of bpy",
+    "Render studio previews and blueprints without a GPU"
+  ],
+  "gettingStarted": "Install with npm install sculta-3d, then run npx sculta-3d eval --strict --out part.glb script.sculta — or add the MCP server to your agent client with npx -y -p sculta-3d sculta-mcp.",
+  "dependencies": [
+    "Node.js",
+    "Rust and Cargo (to build from source)"
+  ],
+  "alternatives": [
+    "Blender",
+    "CadQuery"
+  ],
+  "tags": [
+    "Rust",
+    "AI Agent Frameworks",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-02",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-02",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-08"
+},
+{
+
+  "id": "magnitudedev-magnitude",
+  "name": "Magnitude",
+  "owner": "magnitudedev",
+  "fullName": "magnitudedev/magnitude",
+  "slug": "magnitudedev-magnitude",
+  "description": "Open-source inference engine that spreads models across your GPU, RAM and SSD so they run on everyday Macs and PCs, with one-click connect to Pi, OpenCode, Codex, Claude Code and more.",
+  "category": "Local AI, Model Weights, Quantization & Inference Engines",
+  "subcategory": "Local AI, Model Weights, Quantization & Inference Engines",
+  "language": "Rust",
+  "languageColor": "#dea584",
+  "stars": 11962,
+  "forks": 961,
+  "license": "Apache-2.0",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-08",
+  "githubUrl": "https://github.com/magnitudedev/magnitude",
+  "documentation": "https://docs.magnitude.dev",
+  "installCommand": "curl -fsSL https://magnitude.dev/install.sh | sh",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Streams model experts from RAM and SSD, not just GPU VRAM",
+    "Auto-tunes kernels per model on your exact hardware",
+    "Runs any GGUF model from Hugging Face, including fine-tunes",
+    "One-click connect to Pi, OpenCode, Hermes, Codex, Claude Code and more",
+    "OpenAI-compatible API for any other client",
+    "Free and private — nothing leaves your machine, no token costs"
+  ],
+  "useCases": [
+    "Run large open models on a Mac or PC you already own",
+    "Give your coding agent a local model backend",
+    "Serve models over an OpenAI-compatible API"
+  ],
+  "gettingStarted": "Download the installer for your OS from magnitude.dev, or install the CLI with curl -fsSL https://magnitude.dev/install.sh | sh, then connect your agent in one click.",
+  "dependencies": [
+    "macOS, Linux or Windows",
+    "Apple Silicon, NVIDIA, AMD, Intel GPU or CPU-only"
+  ],
+  "alternatives": [
+    "Strata",
+    "Ollama",
+    "LM Studio"
+  ],
+  "tags": [
+    "Rust",
+    "Local AI, Model Weights, Quantization & Inference Engines",
+    "Open Source"
+  ],
+  "lastSyncedDate": "2026-12-08"
+},
+{
+
+  "id": "ibelick-skills",
+  "name": "skills",
+  "owner": "ibelick",
+  "fullName": "ibelick/skills",
+  "slug": "ibelick-skills",
+  "description": "Fourteen agent skills for making things with agents: extract a site's taste into a canvas, turn sessions into reels, film software, frame screenshots in device hardware, audit UI and fix accessibility — from the maker of ui-skills.",
+  "category": "AI Coding Agents",
+  "subcategory": "AI Coding Agents",
+  "language": "Markdown",
+  "languageColor": "#083fa1",
+  "stars": 2546,
+  "forks": 99,
+  "license": "MIT",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-08",
+  "githubUrl": "https://github.com/ibelick/skills",
+  "documentation": "https://www.ui-skills.com/skills/ibelick",
+  "installCommand": "npx skills add ibelick/skills",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "14 focused skills for design and media work with coding agents",
+    "extract-taste rebuilds a site's palette, fonts and type in real code",
+    "session-reels turns past coding-agent sessions into swipeable reels",
+    "filming-software makes product films with camera moves and frame-by-frame rendering",
+    "device-frames frames screenshots, videos and live mockups in device hardware",
+    "baseline-ui, fixing-accessibility, fixing-metadata and fixing-motion-performance audits"
+  ],
+  "useCases": [
+    "Give your coding agent a repeatable design workflow",
+    "Turn past agent sessions into shareable reels",
+    "Audit and fix UI, accessibility, metadata and motion issues"
+  ],
+  "gettingStarted": "Install with npx skills add ibelick/skills, then ask your agent to use a skill — for example extract-taste on a site you like.",
+  "dependencies": [
+    "Node.js",
+    "An agent that supports Agent Skills (Claude Code, Codex, Cursor and more)"
+  ],
+  "alternatives": [
+    "mattpocock/skills"
+  ],
+  "tags": [
+    "Markdown",
+    "AI Coding Agents",
+    "Open Source"
+  ],
+  "releaseDate": "2026-11-30",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-11",
+  "launchDate": "2026-11-30",
+  "launchYear": "2026",
+  "launchMonth": "2026-11",
+  "lastSyncedDate": "2026-12-08"
+},
+{
+
+  "id": "thesysdev-openui",
+  "name": "OpenUI",
+  "owner": "thesysdev",
+  "fullName": "thesysdev/openui",
+  "slug": "thesysdev-openui",
+  "description": "The open standard for generative UI: a compact streaming-first language (OpenUI Lang) plus runtimes for React, Vue, Svelte, Angular, SwiftUI and Jetpack Compose, so models render live interactive UI instead of plain text.",
+  "category": "UI Component Libraries, Design Systems & Generative UI",
+  "subcategory": "UI Component Libraries, Design Systems & Generative UI",
+  "language": "TypeScript",
+  "languageColor": "#3178c6",
+  "stars": 20763,
+  "forks": 1614,
+  "license": "MIT",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-08",
+  "githubUrl": "https://github.com/thesysdev/openui",
+  "documentation": "https://www.openui.com",
+  "installCommand": "npx @openuidev/cli@latest create --name genui-chat-app",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "OpenUI Lang uses up to 67% fewer tokens than JSON for model-generated UI",
+    "Streaming renderer parses and renders model output progressively",
+    "Runtimes for React, Vue, Svelte, Angular, SwiftUI and Jetpack Compose",
+    "Built-in component libraries: charts, forms, tables, layouts and more",
+    "Renders the same output as native interactive messages in Slack, Teams, Discord, Telegram and WhatsApp",
+    "Generates model instructions directly from your component library"
+  ],
+  "useCases": [
+    "Let an AI assistant answer with interactive charts, forms and tables",
+    "Build a chat UI that streams structured UI as the model generates",
+    "Ship the same generative UI to web, mobile and chat platforms"
+  ],
+  "gettingStarted": "Scaffold an app with npx @openuidev/cli@latest create --name genui-chat-app, or add rendering to an existing app with npm install @openuidev/react-lang @openuidev/react-ui.",
+  "dependencies": [
+    "Node.js",
+    "React, Vue, Svelte, Angular, SwiftUI or Jetpack Compose"
+  ],
+  "alternatives": [
+    "assistant-ui",
+    "Vercel AI SDK"
+  ],
+  "tags": [
+    "TypeScript",
+    "UI Component Libraries, Design Systems & Generative UI",
+    "Open Source"
+  ],
+  "lastSyncedDate": "2026-12-08"
+},
+{
+
   "id": "andrewyng-openworker",
   "name": "OpenWorker",
   "owner": "andrewyng",
