@@ -1,6 +1,110 @@
 export const masterToolsData = [
 {
 
+  "id": "evals-by-agnost-ai",
+  "name": "Evals by Agnost AI",
+  "slug": "evals-by-agnost-ai",
+  "description": "Self-maintaining evals for AI agents: Agnost judges every production conversation against plain-English patterns, turns real failures into datasets and experiments, and opens fixes as pull requests.",
+  "category": "AI Evaluation & Observability",
+  "subcategory": "AI evaluation, monitoring and observability",
+  "website": "https://agnost.ai",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=agnost.ai&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": false,
+  "platform": [
+    "Web"
+  ],
+  "useCases": [
+    "Judge every production agent conversation for silent failures",
+    "Turn failed conversations into eval datasets that run on every change",
+    "Gate pull requests with an eval experiment that fails below the pass bar"
+  ],
+  "features": [
+    "Plain-English patterns judged on every whole conversation, with no sampling",
+    "Failed traces become datasets with suggested LLM-judge or deterministic evaluators",
+    "Experiments run in isolated sandboxes on every change and as a GitHub Actions CI check",
+    "Auto Improve turns findings into tested fixes and pull requests",
+    "Free plan covers 100,000 events and 10,000 eval runs a month",
+    "Judge models included on every plan, or bring your own key"
+  ],
+  "alternatives": [
+    "Braintrust",
+    "LangSmith",
+    "Langfuse"
+  ],
+  "tags": [
+    "AI Evaluation & Observability",
+    "AI Agents",
+    "Evals"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-09",
+  "releaseDate": "2026-12-08",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-08",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-09"
+},
+{
+
+  "id": "openpencil",
+  "name": "OpenPencil",
+  "slug": "openpencil",
+  "description": "Open-source, self-hostable Figma-compatible design workspace: opens and saves .fig files natively, animates frames on a Motion timeline, exports React and Vue components, and lets Claude Code, Codex or any MCP client design on the canvas.",
+  "category": "AI UI/UX & Frontend Design",
+  "subcategory": "AI UI, UX and frontend design",
+  "website": "https://openpencil.dev",
+  "github": "https://github.com/open-pencil/open-pencil",
+  "logo": "https://www.google.com/s2/favicons?domain=openpencil.dev&sz=128",
+  "image": null,
+  "pricing": "Free",
+  "openSource": true,
+  "platform": [
+    "Web",
+    "Desktop"
+  ],
+  "useCases": [
+    "Edit Figma .fig files without Figma, locally or self-hosted",
+    "Turn web pages into editable design layers",
+    "Let coding agents design on the canvas through MCP"
+  ],
+  "features": [
+    "Reads and writes native .fig files, with copy-paste both ways with Figma",
+    "FigJam-style boards and Figma Slides decks with speaker notes",
+    "Motion timeline that animates frames and exports CSS, React and Vue",
+    "Markdown specs on the canvas with live components and tokens",
+    "Peer-to-peer live editing with voice, no account needed",
+    "CLI and SDK to lint, diff and export design files in pipelines",
+    "MIT editor with Apache-2.0 self-hosted Cloud"
+  ],
+  "alternatives": [
+    "Penpot"
+  ],
+  "tags": [
+    "AI UI/UX & Frontend Design",
+    "Design",
+    "Open Source"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-09",
+  "releaseDate": "2026-12-07",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-07",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-09"
+},
+{
+
   "id": "mira",
   "name": "Mira",
   "slug": "mira",
