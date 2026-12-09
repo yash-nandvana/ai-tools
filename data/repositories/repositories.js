@@ -2,6 +2,161 @@
 export const repositoriesData = [
 {
 
+  "id": "jackwener-opencli",
+  "name": "OpenCLI",
+  "owner": "jackwener",
+  "fullName": "jackwener/OpenCLI",
+  "slug": "jackwener-opencli",
+  "description": "Open-source browser automation CLI for AI agents: turn any website into a CLI and drive your logged-in Chrome through 170+ deterministic site adapters or raw browser primitives — no cookie export, no built-in LLM cost.",
+  "category": "Browser Automation",
+  "subcategory": "Browser Automation",
+  "language": "JavaScript",
+  "languageColor": "#f1e05a",
+  "stars": 32836,
+  "forks": 3299,
+  "license": "Apache-2.0",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-09",
+  "githubUrl": "https://github.com/jackwener/OpenCLI",
+  "documentation": "https://opencli.info/",
+  "installCommand": "npm install -g @jackwener/opencli",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "170+ built-in site adapters for Reddit, X, Hacker News, Bilibili and more",
+    "Drive your logged-in Chrome with opencli browser primitives: open, click, fill, extract, screenshot",
+    "Zero cookie export — credentials stay inside your local Chrome profile",
+    "Agent skills install with npx skills add jackwener/opencli for Claude Code and Cursor",
+    "Deterministic JSON envelopes with no MCP setup and no built-in LLM token cost",
+    "OpenCLIApp desktop app with a system tray manager for macOS and Windows"
+  ],
+  "useCases": [
+    "Let Claude Code or Cursor operate any website through your logged-in browser",
+    "Automate repetitive web tasks as deterministic CLI commands",
+    "Extract data from sites without exporting cookies or credentials"
+  ],
+  "gettingStarted": "Install with npm install -g @jackwener/opencli, add the Browser Bridge extension, verify with opencli doctor, then run opencli browser open <url>.",
+  "dependencies": [
+    "Node.js >= 20.18.1",
+    "Google Chrome or Chromium"
+  ],
+  "alternatives": [
+    "browser-use",
+    "agent-browser",
+    "Playwright MCP"
+  ],
+  "tags": [
+    "JavaScript",
+    "Browser Automation",
+    "Open Source"
+  ],
+  "lastSyncedDate": "2026-12-09"
+},
+{
+
+  "id": "nvdriver-nvdriver",
+  "name": "nvdriver",
+  "owner": "nvdriver",
+  "fullName": "nvdriver/nvdriver",
+  "slug": "nvdriver-nvdriver",
+  "description": "Clean-room, open-source Rust Linux kernel driver for NVIDIA GPUs: a drop-in replacement for the proprietary driver with CUDA compute, Vulkan and OpenGL 3D, Wayland and X11 display output and nvidia-smi telemetry, without NVIDIA's software restrictions.",
+  "category": "System Utilities",
+  "subcategory": "System Utilities",
+  "language": "Rust",
+  "languageColor": "#dea584",
+  "stars": 7752,
+  "forks": 981,
+  "license": "MIT",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-09",
+  "githubUrl": "https://github.com/nvdriver/nvdriver",
+  "documentation": "https://github.com/nvdriver/nvdriver",
+  "installCommand": "git clone https://github.com/nvdriver/nvdriver.git && cd nvdriver && sh tools/validate_all.sh",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Clean-room #![no_std] Rust core linked into a thin Linux C shim",
+    "Drop-in for the proprietary driver: CUDA, UVM, PyTorch, cuDNN, NCCL and llama.cpp with unmodified userspace",
+    "Vulkan and OpenGL 3D plus KMS/DRM Wayland and X11 display output",
+    "Removes software locks: resizable BAR, unrestricted NVENC sessions, full compute on mining cards, no vGPU licensing timers",
+    "Live nvidia-smi and hwmon telemetry with clocks, power and thermals",
+    "Maxwell through Rubin coverage, with Tesla V100 verified 100% on silicon"
+  ],
+  "useCases": [
+    "Replace the proprietary NVIDIA driver on Linux with an open one",
+    "Run CUDA, PyTorch and llama.cpp workloads with unlocked clocks and BAR",
+    "Drive a Wayland or X11 desktop on NVIDIA hardware with an open driver"
+  ],
+  "gettingStarted": "Clone the repo, check docs/INSTALL.md for your distro, build with sh tools/validate_all.sh, then load nvidia_rs.ko.",
+  "dependencies": [
+    "Linux x86_64 or arm64 with kernel headers",
+    "Rust toolchain with x86_64-unknown-none target",
+    "NVIDIA userspace libraries"
+  ],
+  "alternatives": [
+    "Nouveau",
+    "NVIDIA proprietary driver"
+  ],
+  "tags": [
+    "Rust",
+    "System Utilities",
+    "Open Source"
+  ],
+  "lastSyncedDate": "2026-12-09"
+},
+{
+
+  "id": "awarexone-axguard",
+  "name": "AXguard",
+  "owner": "awarexone",
+  "fullName": "awarexone/AXguard",
+  "slug": "awarexone-axguard",
+  "description": "Open-source AI security tool that scans and fixes vulnerabilities in vibe-coded apps before you ship: a pre-ship security gate with a CLI, agent plugin and MCP server, running fully on your machine.",
+  "category": "SAST & Code Security",
+  "subcategory": "SAST & Code Security",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "stars": 977,
+  "forks": 128,
+  "license": "MIT",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-09",
+  "githubUrl": "https://github.com/awarexone/AXguard",
+  "documentation": "https://github.com/awarexone/AXguard",
+  "installCommand": "git clone https://github.com/awarexone/AXguard.git && cd AXguard && ./install.sh && pip install -e .",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "47 deterministic rules across 16 packs plus 5 dataflow hunters for injection, SQLi, SSTI, SSRF, XSS, secrets, auth, crypto and supply chain",
+    "22-command CLI with zero runtime dependencies and no account",
+    "31 slash commands plus 38 skills for Claude Code, Cursor, OpenCode and Codex",
+    "MCP server with 31 approval-gated tools your agent calls directly",
+    "Triage, verification, attack-path chaining and confidence scoring over every finding",
+    "HTML, JSON and Markdown audit reports plus a CI release gate"
+  ],
+  "useCases": [
+    "Run a security pass over AI-generated code before shipping",
+    "Scan a repo for secrets, injection and auth flaws",
+    "Gate releases in CI on a pre-ship audit"
+  ],
+  "gettingStarted": "Clone the repo, run ./install.sh for the agent plugin, create a venv and pip install -e ., then run axguard audit on any repo.",
+  "dependencies": [
+    "Python 3.10+"
+  ],
+  "alternatives": [
+    "Semgrep",
+    "Gitleaks",
+    "Trivy"
+  ],
+  "tags": [
+    "Python",
+    "SAST & Code Security",
+    "Open Source"
+  ],
+  "lastSyncedDate": "2026-12-09"
+},
+{
+
   "id": "niko1221-strata",
   "name": "Strata",
   "owner": "Niko1221",
