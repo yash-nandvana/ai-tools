@@ -1,6 +1,163 @@
 export const masterToolsData = [
 {
 
+  "id": "rowel",
+  "name": "Rowel",
+  "slug": "rowel",
+  "description": "Local-first secrets manager: passwords, passkeys, cards, IDs, SSH keys, API keys and whole .env files in one encrypted vault on your own devices — no account, no server, no subscription, with optional bring-your-own-cloud sync that only ever moves ciphertext.",
+  "category": "Security & Privacy",
+  "subcategory": "Security & Privacy",
+  "website": "https://rowel.app",
+  "github": "https://github.com/fwdai/rowel",
+  "logo": "https://www.google.com/s2/favicons?domain=rowel.app&sz=128",
+  "image": null,
+  "pricing": "Free",
+  "openSource": true,
+  "platform": [
+    "Desktop",
+    "Mobile"
+  ],
+  "useCases": [
+    "Keep passwords, passkeys, cards and SSH keys in an encrypted vault that never leaves your devices",
+    "Store whole .env files and API keys that AI coding agents can use without ever seeing them",
+    "Sync the vault through your own Google Drive, Dropbox or iCloud — they only ever see ciphertext"
+  ],
+  "features": [
+    "No account, no server, no subscription — the vault is encrypted files on your own disk and works fully offline",
+    "Passwords, passkeys, cards, IDs, SSH keys, API keys, TOTP codes and whole .env files in one vault",
+    "AI agent grants let coding agents use a key without seeing it",
+    "Bring-your-own-cloud sync via Google Drive, Dropbox or iCloud, ciphertext only",
+    "Browser extension with autofill, plus Touch ID, Face ID and Windows Hello unlock",
+    "Import from 1Password, Bitwarden, Apple Passwords and KeePass"
+  ],
+  "alternatives": [
+    "1Password",
+    "Bitwarden",
+    "KeePassXC"
+  ],
+  "tags": [
+    "Security & Privacy",
+    "Password Manager",
+    "Open Source"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-10",
+  "releaseDate": "2026-12-07",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-07",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-10"
+},
+{
+
+  "id": "hivemon",
+  "name": "hivemon",
+  "slug": "hivemon",
+  "description": "Btop-style terminal monitor that watches your machine and your AI agents: every Claude, opencode and docent session shows live with model, state and tokens, next to CPU, GPU, memory and network as interlocking hex hives. Zero config, local only, open source.",
+  "category": "Developer Utilities",
+  "subcategory": "AI utilities and miscellaneous developer tools",
+  "website": "https://hivemon.dev",
+  "github": "https://github.com/mehfuzh/hivemon",
+  "logo": "https://www.google.com/s2/favicons?domain=hivemon.dev&sz=128",
+  "image": null,
+  "pricing": "Free",
+  "openSource": true,
+  "platform": [
+    "CLI",
+    "Terminal"
+  ],
+  "useCases": [
+    "See which coding-agent sessions are working, idle or blocked on you, with live token counts",
+    "Track what your agents cost and what they committed, in the terminal",
+    "Watch CPU, GPU, memory, disk and network health as hex hives while agents run"
+  ],
+  "features": [
+    "One row per live agent session (Claude Code, opencode, docent) with state, model and tokens",
+    "Zero config — discovers agents from the process table and reads Claude transcripts and opencode's local server",
+    "7-day agent-activity hexagon heatmap shows when your agents actually worked",
+    "CPU per core, GPU, memory, disk, network and processes as interlocking hex hives coloured by health",
+    "Local only — listens on 127.0.0.1, history in a local SQLite file, sends nothing anywhere",
+    "Install with Homebrew, npm or the install script on macOS and Linux"
+  ],
+  "alternatives": [
+    "btop",
+    "htop",
+    "Activity Monitor"
+  ],
+  "tags": [
+    "Developer Utilities",
+    "System Monitor",
+    "Open Source"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-10",
+  "releaseDate": "2026-12-07",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-07",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-10"
+},
+{
+
+  "id": "fencer-intel",
+  "name": "Fencer Intel",
+  "slug": "fencer-intel",
+  "description": "Free vulnerability intelligence for developers: merges the CVE List, GitHub advisories, OSV, NVD, CISA KEV, EPSS, Exploit-DB and distro advisories into one entry per vulnerability, so you can see whether a CVE affects your pinned dependencies the moment it drops. Free, no account or API key.",
+  "category": "Security & Privacy",
+  "subcategory": "Security, penetration testing and vulnerability testing",
+  "website": "https://intel.fencer.dev",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=intel.fencer.dev&sz=128",
+  "image": null,
+  "pricing": "Free",
+  "openSource": false,
+  "platform": [
+    "Web"
+  ],
+  "useCases": [
+    "Check whether a newly disclosed CVE affects the exact package versions you pin",
+    "Let your coding agent check a package over MCP before it installs it",
+    "Subscribe to an RSS feed for the packages in your lockfile or SBOM"
+  ],
+  "features": [
+    "One deduplicated entry per vulnerability, enriched with CISA KEV, EPSS scores and public exploits",
+    "Lockfile and SBOM stack checks across your whole project",
+    "MCP server with search, get_vulnerability, list_feed and check_stack tools",
+    "RSS and JSON feeds filtered by ecosystem, vendor or severity",
+    "Free, no account and no API key; JSON API with CORS enabled"
+  ],
+  "alternatives": [
+    "OSV.dev",
+    "Snyk",
+    "GitHub Dependabot"
+  ],
+  "tags": [
+    "Security & Privacy",
+    "Vulnerability Intelligence",
+    "MCP"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-10",
+  "releaseDate": "2026-12-07",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-07",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-10"
+},
+{
+
   "id": "evals-by-agnost-ai",
   "name": "Evals by Agnost AI",
   "slug": "evals-by-agnost-ai",
