@@ -2,6 +2,240 @@
 export const repositoriesData = [
 {
 
+  "id": "tiann-idroid",
+  "name": "iDroid",
+  "owner": "tiann",
+  "fullName": "tiann/iDroid",
+  "slug": "tiann-idroid",
+  "description": "Run unmodified iOS natively on Android, inside an ordinary app: iOS boots to the Home Screen with no flashing, no root and no CPU emulation — a small ikernel program stands in for Apple's XNU kernel while Metal runs on the phone's GPU.",
+  "category": "Development Environments",
+  "subcategory": "Development Environments",
+  "language": "C++",
+  "languageColor": "#f34b7d",
+  "stars": 5247,
+  "forks": 630,
+  "license": "GPL-3.0",
+  "latestRelease": "v0.3",
+  "lastUpdated": "2026-12-11",
+  "githubUrl": "https://github.com/tiann/iDroid",
+  "documentation": "https://idroid.run",
+  "installCommand": "Download the latest iDroid-*.apk from GitHub Releases and install it on an arm64 Android device",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Runs unmodified iOS to the Home Screen natively on arm64 — no flashing, no root, no CPU emulation",
+    "ikernel answers iOS system calls via seccomp, standing in for Apple's XNU kernel",
+    "Hardware-accelerated Metal graphics via Vulkan at up to 120 FPS on supported GPUs",
+    "Full-screen touch, gestures, keys and sound, plus internet access shared from the Android device",
+    "Install .ipa files by sharing them to iDroid; App Store downloads stay encrypted and will not run",
+    "Contains no Apple software — firmware downloads directly from Apple's servers during setup"
+  ],
+  "useCases": [
+    "Run iOS apps on an Android phone without a second device",
+    "Test iOS behaviour on real hardware from an Android device",
+    "Study how iOS system calls map to Linux through the ikernel design"
+  ],
+  "gettingStarted": "Install the latest iDroid APK on an arm64 Android phone with 8 GB RAM and 50 GB free, then follow the first-run guide: it checks the device, lifts the child-process limit and downloads the iOS firmware from Apple.",
+  "dependencies": [
+    "arm64 Android phone with 8 GB RAM",
+    "50 GB free storage (about 39 GB with a local IPSW)",
+    "Linux kernel 5.13 or later (5.10 on some devices)"
+  ],
+  "alternatives": [
+    "UTM",
+    "Waydroid",
+    "Corellium"
+  ],
+  "tags": [
+    "C++",
+    "Development Environments",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-09",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-09",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-11"
+},
+{
+
+  "id": "anomalyco-tear",
+  "name": "tear",
+  "owner": "anomalyco",
+  "fullName": "anomalyco/tear",
+  "slug": "anomalyco-tear",
+  "description": "Deterministic simulation and model-based testing toolkit: drive your real app through thousands of action orderings, catch concurrency and protocol bugs with exact replay, and run native property-based tests in TypeScript, Rust and Swift.",
+  "category": "Test Automation",
+  "subcategory": "Test Automation",
+  "language": "TypeScript",
+  "languageColor": "#3178c6",
+  "stars": 871,
+  "forks": 21,
+  "license": "MIT",
+  "latestRelease": "v0.3.1",
+  "lastUpdated": "2026-12-11",
+  "githubUrl": "https://github.com/anomalyco/tear",
+  "documentation": "https://github.com/anomalyco/tear",
+  "installCommand": "npm install --save-dev @anomaly/tear",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Model-based tests drive the real app through thousands of action orderings, checking invariants after every step — no mocks except outside services",
+    "Concurrency on purpose: run actions simultaneously and choose async orderings so races surface in tests, not production",
+    "Whole systems, deterministically: client and server, browser and backend, or Workers and Durable Objects under one clock and scheduler",
+    "Property-based testing in TypeScript, Rust and Swift sharing one engine, with shrinking to the smallest failing input",
+    "Exact replay: every failure ships a token that reproduces it on any machine until fixed",
+    "Ships an agent skill so coding agents can write tear tests, prove they catch a planted bug and hand back the replay command"
+  ],
+  "useCases": [
+    "Find concurrency, state and protocol bugs in real software before production",
+    "Prove a fix with an exact replay token instead of a flaky reproduction",
+    "Let a coding agent add the first model-based test to a project"
+  ],
+  "gettingStarted": "Install @anomaly/tear, scaffold a test with npx tear init, then run npx tear test with --plant-bug to watch it catch a planted bug.",
+  "dependencies": [
+    "Node.js 18+ or Bun (TypeScript)",
+    "Rust toolchain with Cargo (Rust)",
+    "Swift toolchain (Swift)"
+  ],
+  "alternatives": [
+    "Jepsen",
+    "fast-check",
+    "QuickCheck"
+  ],
+  "tags": [
+    "TypeScript",
+    "Test Automation",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-10",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-10",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-11"
+},
+{
+
+  "id": "marselnenaj-tachyon",
+  "name": "Tachyon",
+  "owner": "marselnenaj",
+  "fullName": "marselnenaj/tachyon",
+  "slug": "marselnenaj-tachyon",
+  "description": "A world geocoder in a single Rust binary: drop-in Photon API, nearly 10x smaller on disk than Photon, sustaining 3,250 req/s on 8 GB RAM with zero OOM kills — every country compiles into one memory-mapped .idx shard.",
+  "category": "Search Engines",
+  "subcategory": "Search Engines",
+  "language": "Rust",
+  "languageColor": "#dea584",
+  "stars": 330,
+  "forks": 26,
+  "license": "MIT",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-11",
+  "githubUrl": "https://github.com/marselnenaj/tachyon",
+  "documentation": "https://github.com/marselnenaj/tachyon",
+  "installCommand": "brew install marselnenaj/tap/tachyon",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Single static binary with no JVM, no OpenSearch and no database beside it — drop-in Photon API",
+    "Whole OpenStreetMap planet nearly 10x smaller on disk than Photon, served from read-only memory-mapped shards",
+    "3,250 req/s on 8 GB RAM and 625 req/s inside a hard 2 GB cap, with overload shedding and Prometheus metrics",
+    "Typo-tolerant search with abbreviations, transliteration, phonetics and Japanese block addresses",
+    "Reverse geocoding, structured lookup and zero-downtime hot-swap of fresh shards",
+    "Prebuilt weekly country shards as OCI artifacts, or build your own from a Photon dump or raw .osm.pbf"
+  ],
+  "useCases": [
+    "Self-host a fast geocoder for your app without running Photon and OpenSearch",
+    "Add typo-tolerant address autocomplete with a tiny memory footprint",
+    "Serve reverse geocoding from a single binary on a small VPS"
+  ],
+  "gettingStarted": "Install with Homebrew or the install script, pull prebuilt country shards, then run tachyon serve --data shards to serve the Photon-compatible API on port 8789.",
+  "dependencies": [
+    "Docker (optional, for the compose quick start)",
+    "Rust 1.75+ (only to build from source)"
+  ],
+  "alternatives": [
+    "Photon",
+    "Nominatim",
+    "Pelias"
+  ],
+  "tags": [
+    "Rust",
+    "Search Engines",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-09",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-09",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-11"
+},
+{
+
+  "id": "antfu-sketch-svg-match",
+  "name": "sketch-svg-match",
+  "owner": "antfu",
+  "fullName": "antfu/sketch-svg-match",
+  "slug": "antfu-sketch-svg-match",
+  "description": "Zero-dependency freehand sketch and visual similarity matching engine for SVG icons: draw a rough shape and find the matching icon in milliseconds, or find visually similar icons across whole Iconify sets — extracted from Icônes.",
+  "category": "Icon Libraries",
+  "subcategory": "Icon Libraries",
+  "language": "TypeScript",
+  "languageColor": "#3178c6",
+  "stars": 191,
+  "forks": 5,
+  "license": "MIT",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-11",
+  "githubUrl": "https://github.com/antfu/sketch-svg-match",
+  "documentation": "https://github.com/antfu/sketch-svg-match",
+  "installCommand": "pnpm add sketch-svg-match",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Zero dependencies and pure ESM — works in browsers, Web Workers and Node.js with no Canvas, DOM or native bindings",
+    "Built-in pure-TypeScript SVG rasterizer with cross-style contour matching for stroked, filled and duotone icons",
+    "Four pluggable descriptors (hybrid, HOG, distance-grid, dhash) with mirror and rotation invariance",
+    "Compact SKM1 binary index: about 170 bytes per icon, ~1 ms deserialization for thousands of icons",
+    "About 2 ms to search 16,000+ icons, with progressive multi-index scoring and Web Worker offloading",
+    "Index Iconify JSON sets directly and serialize indexes at build time for instant loading"
+  ],
+  "useCases": [
+    "Let users sketch an icon and instantly find the closest match in your icon set",
+    "Build a 'find similar icons' picker for a design tool",
+    "Ship a tiny searchable icon index in a web app with no server"
+  ],
+  "gettingStarted": "Install with pnpm add sketch-svg-match, build an index with createIndex from an icon set or Iconify JSON, then call match with freehand strokes or an SVG string.",
+  "dependencies": [
+    "Node.js 18+",
+    "pnpm, npm or Bun"
+  ],
+  "alternatives": [
+    "Icônes",
+    "Iconify",
+    "SF Symbols"
+  ],
+  "tags": [
+    "TypeScript",
+    "Icon Libraries",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-09",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-09",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-11"
+},
+{
+
   "id": "jackwener-opencli",
   "name": "OpenCLI",
   "owner": "jackwener",
