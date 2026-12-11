@@ -2,6 +2,123 @@
 export const repositoriesData = [
 {
 
+  "id": "google-anneal",
+  "name": "Anneal",
+  "owner": "google",
+  "fullName": "google/anneal",
+  "slug": "google-anneal",
+  "description": "Google's formal verifier for Rust programs in Lean 4: extends Rust's compile-time promise to unsafe code by machine-checking specifications against the code and issuing a human-readable receipt of what is proven, assumed or incorrect.",
+  "category": "SAST & Code Security",
+  "subcategory": "SAST & Code Security",
+  "language": "Lean",
+  "languageColor": "#555555",
+  "stars": 2840,
+  "forks": 70,
+  "license": "Apache-2.0",
+  "latestRelease": "0.2.0-alpha.17",
+  "lastUpdated": "2026-12-10",
+  "githubUrl": "https://github.com/google/anneal",
+  "documentation": "https://github.com/google/anneal",
+  "installCommand": "cargo install cargo-anneal",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Formally verifies unsafe Rust against developer-written specifications, beyond memory safety to correctness properties",
+    "Lean 4 kernel checks every proof from first principles, confining trust to a small auditable TCB",
+    "Differential testing and fuzzing against real rustc and Miri to catch semantic divergences",
+    "Bundled cargo-anneal agent skills for Claude Code, Codex and other coding agents",
+    "Human-readable verification receipts: what is proven, what is assumed, what is not correct",
+    "Continuous agent-driven red-teaming mutates trusted guards to verify broken code fails closed"
+  ],
+  "useCases": [
+    "Prove unsafe Rust code is UB-free and obeys its stated specifications",
+    "Verify safety invariants in security-critical Rust with a kernel-checked receipt",
+    "Add machine-checked contracts to Rust codebases with coding-agent skills"
+  ],
+  "gettingStarted": "Install cargo-anneal from crates.io, then run cargo anneal verify on a Rust crate with specifications; see the docs/ guide for the alpha workflow.",
+  "dependencies": [
+    "Rust toolchain (pinned via the omnibus archive)",
+    "Lean 4 toolchain (bundled by cargo-anneal setup)",
+    "Linux x86-64 (alpha profile)"
+  ],
+  "alternatives": [
+    "Miri",
+    "Kani",
+    "Prusti"
+  ],
+  "tags": [
+    "Lean",
+    "SAST & Code Security",
+    "Open Source"
+  ],
+  "releaseDate": "2026-11-24",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-11",
+  "launchDate": "2026-11-24",
+  "launchYear": "2026",
+  "launchMonth": "2026-11",
+  "lastSyncedDate": "2026-12-10"
+},
+{
+
+  "id": "paoloanzn-ane-native",
+  "name": "ane-native",
+  "owner": "paoloanzn",
+  "fullName": "paoloanzn/ane-native",
+  "slug": "paoloanzn-ane-native",
+  "description": "Inference library for the Apple Neural Engine (ANE): run ML inference from C or C++17 by building a compute graph or supplying your own MIL, with Apple's compiler packing weights and returning reusable sessions.",
+  "category": "Local AI, Model Weights, Quantization & Inference Engines",
+  "subcategory": "Local AI, Model Weights, Quantization & Inference Engines",
+  "language": "C++",
+  "languageColor": "#f34b7d",
+  "stars": 238,
+  "forks": 20,
+  "license": "BSD-3-Clause",
+  "latestRelease": "v0.2.0",
+  "lastUpdated": "2026-12-09",
+  "githubUrl": "https://github.com/paoloanzn/ane-native",
+  "documentation": "https://github.com/paoloanzn/ane-native",
+  "installCommand": "git clone https://github.com/paoloanzn/ane-native.git && cd ane-native && CC=/usr/bin/clang CXX=/usr/bin/clang++ cmake -S . -B build/sdk -DCMAKE_BUILD_TYPE=Release && cmake --build build/sdk",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Build inference graphs in C or C++17 (matmul, add, ReLU, tanh, GELU, sigmoid, softmax, transpose, reduce_mean) with no MIL to write",
+    "Or supply your own MIL text and weights for operations the graph builder does not expose",
+    "Uses Apple's compiler; sessions are reusable across inputs without recompiling",
+    "CMake FetchContent integration with SHA-256-verified release archives",
+    "MobileNetV2 image-classification benchmark, hardware-checked on Apple M4"
+  ],
+  "useCases": [
+    "Run ML inference on the Apple Neural Engine from C or C++",
+    "Ship on-device inference on Apple silicon Macs without a Python runtime",
+    "Prototype ANE workloads with the graph builder, then drop to MIL for full control"
+  ],
+  "gettingStarted": "On an Apple silicon Mac with Command Line Tools and CMake 3.21+, build with cmake -S . -B build/sdk and run ./build/sdk/ane_matmul_cpp; or pull a release into your project with the CMake FetchContent snippet.",
+  "dependencies": [
+    "Apple silicon Mac",
+    "Apple Command Line Tools",
+    "CMake >= 3.21"
+  ],
+  "alternatives": [
+    "Core ML",
+    "ONNX Runtime",
+    "TensorFlow Lite"
+  ],
+  "tags": [
+    "C++",
+    "Local AI, Model Weights, Quantization & Inference Engines",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-01",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-01",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-10"
+},
+{
+
   "id": "jackwener-opencli",
   "name": "OpenCLI",
   "owner": "jackwener",
