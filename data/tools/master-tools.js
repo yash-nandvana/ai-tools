@@ -1,6 +1,60 @@
 export const masterToolsData = [
 {
 
+  "id": "recap",
+  "name": "Recap",
+  "slug": "recap",
+  "description": "Open-source session replay that runs in your own Supabase: record replays, tap heatmaps, funnels and retention for websites and React Native apps, then export an AI-ready summary of any session — with no Recap server, no account, and all data in your own database.",
+  "category": "Bug Reporting & Session Replay",
+  "subcategory": "Bug reporting, issue tracking and session replay",
+  "website": "https://www.recap-ux.com",
+  "github": "https://github.com/colourandcode1/recap",
+  "logo": "https://www.google.com/s2/favicons?domain=recap-ux.com&sz=128",
+  "image": null,
+  "pricing": "Free",
+  "openSource": true,
+  "platform": [
+    "Web",
+    "Mobile"
+  ],
+  "useCases": [
+    "See how people really use your website or React Native app with session replays and tap heatmaps",
+    "Paste an AI-ready summary of any session into Claude or ChatGPT to find the friction",
+    "Track funnels and retention without sending user data to a third-party analytics server"
+  ],
+  "features": [
+    "Session replays, tap heatmaps, funnels and retention for web and React Native/Expo apps",
+    "Everything lands in your own Supabase project — no Recap server, no account, no cookies",
+    "Plain-English session summaries you can paste into Claude or ChatGPT",
+    "Static dashboard you host yourself; only the people you add can sign in",
+    "Data auto-deletes after 90 days, so Supabase's free plan is enough",
+    "Live demo runs on sample data with no sign-up; one script tag to install"
+  ],
+  "alternatives": [
+    "Hotjar",
+    "FullStory",
+    "OpenReplay"
+  ],
+  "tags": [
+    "Bug Reporting & Session Replay",
+    "Session Replay",
+    "Supabase",
+    "Open Source"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-11",
+  "releaseDate": "2026-12-10",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-10",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-11"
+},
+{
+
   "id": "rowel",
   "name": "Rowel",
   "slug": "rowel",
