@@ -2,6 +2,66 @@
 export const repositoriesData = [
 {
 
+  "id": "vercel-labs-tui",
+  "name": "tui",
+  "owner": "vercel-labs",
+  "fullName": "vercel-labs/tui",
+  "slug": "vercel-labs-tui",
+  "description": "Fast terminal apps in TypeScript, compiled to native: a library for building TUIs with components, prompts, Markdown, canvas and charts — runs on Node.js 24 or compiles to a single native executable.",
+  "category": "TUI Frameworks",
+  "subcategory": "TUI Frameworks",
+  "language": "TypeScript",
+  "languageColor": "#3178c6",
+  "stars": 361,
+  "forks": 17,
+  "license": "Apache-2.0",
+  "latestRelease": "v0.2.1",
+  "lastUpdated": "2026-12-06",
+  "githubUrl": "https://github.com/vercel-labs/tui",
+  "documentation": "https://tui-sdk.dev",
+  "installCommand": "npm install tui",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "runApp runs an app from a view function that draws the whole screen from your state, handling keys, paste, mouse, Unicode widths and screen diffing",
+    "Components drawn every frame: Listbox, CheckboxGroup, Tabs, Table, Input, Textarea, Dialog and ScrollArea",
+    "tui/prompt: text, select, multiselect, confirm, spinner and progress prompts below the cursor",
+    "createMarkdown and drawLines lay out paragraphs, headings, lists, code, tables and inline styles",
+    "createCanvas, drawShader, createChart and createImage: pixels, braille dots, shaders, charts and images",
+    "Springs, transitions and easings, plus createFilter, findMatch, drawMeter and drawSparkline",
+    "Compiles to one native executable with scriptc; latest release v0.2.1 (2026-12-05)",
+    "Experimental: the API will change before 1.0"
+  ],
+  "useCases": [
+    "Build a fast terminal UI in TypeScript without a native toolchain",
+    "Ship a CLI as a single native executable with scriptc",
+    "Render Markdown, charts and shader art inside a terminal app"
+  ],
+  "gettingStarted": "Install with npm install tui (Node.js 24 or later), add \"type\": \"module\" to package.json, then run node app.ts — or npx scriptc build app.ts -o app for a native executable. Docs at tui-sdk.dev.",
+  "dependencies": [
+    "Node.js 24+",
+    "scriptc"
+  ],
+  "alternatives": [
+    "OpenTUI",
+    "Ink"
+  ],
+  "tags": [
+    "TypeScript",
+    "TUI Frameworks",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-05",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-05",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-06"
+
+},
+{
+
   "id": "seg6-underlay",
   "name": "underlay",
   "owner": "seg6",
