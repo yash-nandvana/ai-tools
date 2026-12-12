@@ -2,6 +2,65 @@
 export const repositoriesData = [
 {
 
+  "id": "seg6-underlay",
+  "name": "underlay",
+  "owner": "seg6",
+  "fullName": "seg6/underlay",
+  "slug": "seg6-underlay",
+  "description": "Arch Linux on an Apple silicon Mac, full screen, as a single Mac app: stock Arch Linux ARM runs in a virtual machine with the whole display, keyboard and trackpad, rendering on the Mac's GPU while macOS keeps running underneath, one keystroke away.",
+  "category": "Development Environments",
+  "subcategory": "Development Environments",
+  "language": "Rust",
+  "languageColor": "#dea584",
+  "stars": 128,
+  "forks": 8,
+  "license": "GPL-3.0",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-12",
+  "githubUrl": "https://github.com/seg6/underlay",
+  "documentation": "https://github.com/seg6/underlay",
+  "installCommand": "Download Underlay.dmg from the latest GitHub release and drag it to Applications",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Stock Arch Linux ARM full screen on Apple silicon — nothing to install besides the app; first launch downloads Arch and builds the disk",
+    "Wayland desktop at the panel's native resolution and 120Hz, with external display support",
+    "Vulkan 1.4 on the Mac's GPU through Venus and KosmicKrisp, and OpenGL 4.6 through Zink",
+    "Every key reaches Linux, including system shortcuts; trackpad passed through as a multitouch touchpad via libinput",
+    "Login prompt in under a second; sparse disk image grows on demand with optional LUKS encryption unlocked via Touch ID",
+    "Shared Mac folders under /mnt/mac, synchronised clipboard, localhost networking, and Touch ID for sudo and polkit"
+  ],
+  "useCases": [
+    "Run a real Arch Linux desktop on your Mac without dual-booting or a second machine",
+    "Develop and test Linux software full screen with native GPU rendering",
+    "Keep macOS drivers, GPU and power management while working in Linux"
+  ],
+  "gettingStarted": "Download Underlay.dmg from the latest GitHub release, drag it to Applications, then follow the first-run window to pick a Linux account and desktop (KDE Plasma, Hyprland, GNOME or console). Requires Apple silicon and macOS 26 or later.",
+  "dependencies": [
+    "Apple silicon Mac",
+    "macOS 26 or later"
+  ],
+  "alternatives": [
+    "UTM",
+    "Parallels Desktop",
+    "VMware Fusion"
+  ],
+  "tags": [
+    "Rust",
+    "Development Environments",
+    "Linux",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-11",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-11",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-12"
+},
+{
+
   "id": "tiann-idroid",
   "name": "iDroid",
   "owner": "tiann",
