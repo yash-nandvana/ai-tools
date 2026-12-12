@@ -1,6 +1,222 @@
 export const masterToolsData = [
 {
 
+  "id": "superintendent",
+  "name": "Superintendent",
+  "slug": "superintendent",
+  "description": "Free, open-source desktop SQL workspace for CSVs and databases: drop in a CSV up to 40GB and query it with SQL, connect Postgres, MySQL, SQLite, ClickHouse and Snowflake, join across sources locally, and chat with Claude Code or Codex inside the app.",
+  "category": "API & Backend Testing",
+  "subcategory": "AI APIs, backend and database development",
+  "website": "https://superintendent.app",
+  "github": "https://github.com/tanin47/superintendent",
+  "logo": "https://www.google.com/s2/favicons?domain=superintendent.app&sz=128",
+  "image": null,
+  "pricing": "Free",
+  "openSource": true,
+  "platform": [
+    "Desktop"
+  ],
+  "useCases": [
+    "Query a huge CSV export with SQL without creating a table in a database first",
+    "Join CSV files with live Postgres, MySQL, ClickHouse or Snowflake results in one local workspace",
+    "Let Claude Code or Codex explore your tables while you watch and check every query it runs"
+  ],
+  "features": [
+    "CSV and Parquet files become tables on drop, with messy column names cleaned and types detected, up to 40GB",
+    "Connects to PostgreSQL, MySQL, SQL Server, SQLite, ClickHouse and Snowflake, and joins across them locally with DuckDB",
+    "Claude Code and Codex built in using your own installation and account; other agents connect over MCP",
+    "Everything runs locally with no account and no credit card; data only leaves the machine if you use an AI agent",
+    "Free and open source under the MIT license, with no paid tier and no limits on tabs, windows or connections",
+    "Runs on Mac, Windows and Linux"
+  ],
+  "alternatives": [
+    "TablePlus",
+    "DBeaver",
+    "DataGrip"
+  ],
+  "tags": [
+    "API & Backend Testing",
+    "SQL Client",
+    "CSV",
+    "Open Source"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-12",
+  "releaseDate": "2026-12-11",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-11",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-12"
+},
+{
+
+  "id": "hronika",
+  "name": "Hronika",
+  "slug": "hronika",
+  "description": "Version control for AI agents: save every inference and tool call as a checkpoint, then undo to the last good step instead of restarting the loop when the context gets messy. Framework-agnostic REST API with TypeScript and Go SDKs.",
+  "category": "AI Agent Frameworks",
+  "subcategory": "AI agent frameworks and orchestration",
+  "website": "https://hronika.io",
+  "github": "https://github.com/jigjoy-ai/hronika",
+  "logo": "https://www.google.com/s2/favicons?domain=hronika.io&sz=128",
+  "image": null,
+  "pricing": "Free",
+  "openSource": true,
+  "platform": [
+    "Web",
+    "API"
+  ],
+  "useCases": [
+    "Rewind an agent loop to the last good checkpoint instead of restarting from scratch",
+    "Debug polluted context by inspecting every saved inference, tool call and result in order",
+    "Add undo and redo to a custom agent loop in any language or framework"
+  ],
+  "features": [
+    "Records inference requests, tool call requests, their results, parameters and agent state as ordered checkpoints",
+    "Undo and redo move a cursor over the checkpoint list; replay uses saved tool results instead of calling APIs again",
+    "TypeScript SDK (npm install hronika, Node.js 20+) and a Go SDK, both open source under the MIT license",
+    "REST API works from any language, including Python, with any model provider",
+    "Free to start on the hosted platform; paid plans were not published at launch",
+    "Note: checkpoints are stored on Hronika's hosted API and v1 is a linear list with undo/redo, not true branching"
+  ],
+  "alternatives": [
+    "LangGraph",
+    "Temporal",
+    "Mem0"
+  ],
+  "tags": [
+    "AI Agent Frameworks",
+    "Agent Checkpointing",
+    "Undo",
+    "Open Source SDK"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-12",
+  "releaseDate": "2026-12-11",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-11",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-12"
+},
+{
+
+  "id": "nitrobase",
+  "name": "Nitrobase",
+  "slug": "nitrobase",
+  "description": "Free self-hosted PaaS panel that turns your own VPS into a backend platform: connect a server over SSH and deploy Supabase, Appwrite, PocketBase, n8n, standalone databases or your own Git repo, with HTTPS, backups, monitoring and updates built in.",
+  "category": "DevOps & Cloud Infrastructure",
+  "subcategory": "AI DevOps, cloud and infrastructure",
+  "website": "https://nitrobase.app",
+  "github": "https://github.com/AydenGroup/nitrobase",
+  "logo": "https://www.google.com/s2/favicons?domain=nitrobase.app&sz=128",
+  "image": null,
+  "pricing": "Free",
+  "openSource": false,
+  "platform": [
+    "Web",
+    "Cloud"
+  ],
+  "useCases": [
+    "Self-host Supabase, Appwrite or PocketBase on a cheap VPS instead of paying hosted-backend bills",
+    "Deploy n8n, analytics or your own Git repository with HTTPS and backups handled for you",
+    "Import an existing hosted Supabase project onto a server you own"
+  ],
+  "features": [
+    "Guided bootstrap over SSH installs Docker and Traefik v3 on any Ubuntu or Debian VPS, showing what will change first",
+    "First-class templates for Supabase, Appwrite, PocketBase, PostgreSQL, MySQL, MariaDB, MongoDB, Valkey, n8n, Plausible and Umami",
+    "From-Git deploys build a Dockerfile, Railpack or static site and redeploy on push",
+    "Instant HTTPS via free sslip.io domains or Let's Encrypt on your own domains, plus Cloudflare Tunnel routing",
+    "Backups, monitoring, rollback, and an MCP server so coding agents can deploy and manage services",
+    "Panel is free — you pay only for the VPS; fair-source FSL-1.1-ALv2 license, converting to Apache 2.0 two years after each release"
+  ],
+  "alternatives": [
+    "Coolify",
+    "Dokploy",
+    "Render"
+  ],
+  "tags": [
+    "DevOps & Cloud Infrastructure",
+    "Self-Hosted PaaS",
+    "Supabase",
+    "Fair Source"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-12",
+  "releaseDate": "2026-12-11",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-11",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-12"
+},
+{
+
+  "id": "frugl",
+  "name": "frugl",
+  "slug": "frugl",
+  "description": "Open-source language and compiler that fits LLM training in the memory you have: set a memory budget and it plans every buffer before the run starts, so you can fine-tune all 1.2 billion weights of Llama 3.2 1B on a 16GB MacBook Air with no cloud GPU.",
+  "category": "Local AI & Inference",
+  "subcategory": "Local AI, open-source models and inference",
+  "website": "https://ambujone.github.io/frugl/",
+  "github": "https://github.com/ambujone/frugl",
+  "logo": "https://www.google.com/s2/favicons?domain=ambujone.github.io&sz=128",
+  "image": null,
+  "pricing": "Free",
+  "openSource": true,
+  "platform": [
+    "Desktop",
+    "CLI",
+    "Web"
+  ],
+  "useCases": [
+    "Fine-tune a small model on the laptop you already own instead of renting a cloud GPU",
+    "Check in the browser whether a Hugging Face model fits your memory before downloading any weights",
+    "Learn what to change when a training step does not fit, instead of crashing mid-run"
+  ],
+  "features": [
+    "Fine-tunes all 1.2 billion weights of Llama 3.2 1B on a fanless 16GB MacBook Air — no LoRA adapters needed",
+    "Compiler plans every tensor buffer of the training step against your memory budget before anything runs",
+    "If a step cannot fit, it reports by how much and what would help, instead of an out-of-memory crash",
+    "Mixed precision and 8-bit optimizer state cut GPT-2 124M training to 3.13 GiB, under half of eager PyTorch",
+    "Runs on Apple silicon (Metal) and Linux (CUDA), with a browser fit-checker for models up to about 8B",
+    "Free and open source, written in Rust; version 0.5.0 and aimed at small models"
+  ],
+  "alternatives": [
+    "Unsloth",
+    "Axolotl",
+    "LLaMA Factory"
+  ],
+  "tags": [
+    "Local AI & Inference",
+    "Fine-Tuning",
+    "Compiler",
+    "Open Source"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-12",
+  "releaseDate": "2026-12-11",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-11",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-12"
+},
+{
+
   "id": "recap",
   "name": "Recap",
   "slug": "recap",
