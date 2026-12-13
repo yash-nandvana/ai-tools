@@ -1,5 +1,58 @@
 export const masterToolsData = [
 {
+  "id": "tabifai",
+  "name": "Tabifai",
+  "slug": "tabifai",
+  "description": "Describe a dataset in one sentence and Tabifai's AI agents find sources, build the web scrapers, fill a reviewable table, and repair the scrapers automatically when a site changes.",
+  "category": "Browser Agents, Scraping & Document Extraction",
+  "subcategory": "AI web scraping and dataset automation",
+  "website": "https://tabifai.com",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=tabifai.com&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": false,
+  "platform": [
+    "Web",
+    "API"
+  ],
+  "useCases": [
+    "Build a lead or price dataset from a plain-English brief without writing scraper code",
+    "Keep a scheduled dataset fresh when target sites change their layout",
+    "Review, approve and merge extracted rows before they reach Postgres, Sheets or a CRM"
+  ],
+  "features": [
+    "Agents pick sources, write and sandbox-test Python, Node.js, Playwright or Puppeteer scrapers",
+    "Self-healing runs: a failed or thin run is diagnosed, repaired and rerun, with a report of what changed",
+    "100+ data providers, models, sandboxes and stealth browsers included in one credit balance, no API keys to bring",
+    "Rows wait for human approval with duplicate merging; approved rows sync to Postgres, spreadsheets, webhooks, API and MCP",
+    "Pricing checked 2026-12-13: free trial $0 (1,000 credits, 2 datasets, 30 rows), Pro $49/month, Business $399/month",
+    "Launched on Product Hunt 2026-12-12"
+  ],
+  "alternatives": [
+    "Apify",
+    "Firecrawl",
+    "Browse AI"
+  ],
+  "tags": [
+    "Browser Agents, Scraping & Document Extraction",
+    "Web Scraping",
+    "AI Agents",
+    "Self-Healing Scrapers"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-13",
+  "releaseDate": "2026-12-12",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-12",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-13"
+},
+{
 
   "id": "cybedefend-open-source",
   "name": "CybeDefend Open Source",

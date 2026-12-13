@@ -1,6 +1,232 @@
 // Master directory of all 1253 deduplicated open-source GitHub repositories
 export const repositoriesData = [
 {
+  "id": "ace-music-ace-music-v1-flash",
+  "name": "ACE-Music-V1-Flash",
+  "owner": "ACE-Music",
+  "fullName": "ACE-Music/ACE-Music-V1-Flash",
+  "slug": "ace-music-ace-music-v1-flash",
+  "description": "Text to whole songs on your own computer, streamed faster than they play: a looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+  "category": "Local AI, Model Weights, Quantization & Inference Engines",
+  "subcategory": "Local AI music generation",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "stars": 1342,
+  "forks": 103,
+  "license": "Apache-2.0",
+  "latestRelease": "v0.1.1",
+  "lastUpdated": "2026-12-13",
+  "githubUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+  "documentation": "https://acemusic.ai",
+  "installCommand": "npx skills add ACE-Music/ACE-Music-V1-Flash",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "A whole song from one prompt: up to 10 minutes of 48 kHz stereo, sung in 30 languages or instrumental",
+    "Streams while it writes; first audio after 4.4s on an RTX 5090 and 10.7s on an M5 Max per the README benchmarks",
+    "Runs on Apple silicon, NVIDIA, AMD, Vulkan or CPU, down to an 8 GB laptop GPU (about 13 GB disk)",
+    "Desktop app, web page, CLI, background HTTP API service and agent skill in one program",
+    "Optional ABC-notation score first, editable before generation; cover mode from a supplied song",
+    "Code is Apache-2.0; model weights are under the ACE Music v1 Flash Community License Agreement"
+  ],
+  "useCases": [
+    "Generate full songs locally without a cloud music service",
+    "Drive music generation from a coding agent via the bundled skill",
+    "Serve song generation over a local HTTP API"
+  ],
+  "gettingStarted": "Download the installer for macOS, Windows or Linux from the GitHub releases, or use the one-line install in the README; first launch downloads models for your GPU. Then run acemusic run with a description, or acemusic examples for 200 built-in prompts.",
+  "dependencies": [
+    "Python",
+    "MLX / PyTorch / vLLM"
+  ],
+  "alternatives": [
+    "ACE-Step",
+    "YuE"
+  ],
+  "tags": [
+    "Python",
+    "Local AI",
+    "Music Generation",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-11",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-11",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-13"
+},
+{
+  "id": "hejingzhouai-geminidock",
+  "name": "geminidock",
+  "owner": "hejingzhouai",
+  "fullName": "hejingzhouai/geminidock",
+  "slug": "hejingzhouai-geminidock",
+  "description": "Turns the macOS Gemini.app task mode into a zero-popup background CLI and MCP subagent that Antigravity, Codex, Claude Code or Cursor can dispatch coding tasks to.",
+  "category": "MCP Servers",
+  "subcategory": "MCP Servers",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "stars": 508,
+  "forks": 67,
+  "license": "MIT",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-13",
+  "githubUrl": "https://github.com/hejingzhouai/geminidock",
+  "documentation": null,
+  "installCommand": "git clone https://github.com/hejingzhouai/geminidock.git",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Drives the locally signed-in Gemini.app via macOS accessibility APIs in the background: no window raising, no mouse or keyboard takeover",
+    "MCP server exposes dispatch, followup and status tools; CLI equivalents via geminidock / gemini-app-run",
+    "Reusable session pool with locking and guards against interrupting running tasks or private chats",
+    "No proxying, packet capture, cookie or token extraction; tasks run in the official client on folders you connected",
+    "Zero third-party Python dependencies; Swift accessibility helper compiled locally with swiftc",
+    "Apple Silicon and macOS 15+ only, and requires a Gemini account with desktop task mode"
+  ],
+  "useCases": [
+    "Offload unit tests, docs and repo research from your main coding agent to Gemini in the background",
+    "Ask follow-ups in the same Gemini task conversation and collect result.md",
+    "Check dispatched task status from your host agent over MCP"
+  ],
+  "gettingStarted": "Clone the repo, run bash install.sh --add-path, then bash scripts/setup-agent.sh --agent all, grant macOS accessibility permission, connect your project parent folder in Gemini.app task settings, and run gemini-app-run prepare-pool plus bash scripts/doctor.sh.",
+  "dependencies": [
+    "macOS 15+",
+    "Apple Silicon",
+    "Python 3.9+",
+    "Gemini.app"
+  ],
+  "alternatives": [],
+  "tags": [
+    "MCP",
+    "Python",
+    "AI Coding Agents",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-12",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-12",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-13"
+},
+{
+  "id": "falknat-voxauth",
+  "name": "VoxAuth",
+  "owner": "Falknat",
+  "fullName": "Falknat/VoxAuth",
+  "slug": "falknat-voxauth",
+  "description": "Self-hosted push 2FA/MFA: confirm logins and sensitive actions on your site, SSH or proxy from your phone with one swipe, with ECDSA-signed answers and no TOTP codes, SMS or cloud.",
+  "category": "Security, Vulnerability Scanners, SAST & Pentesting",
+  "subcategory": "Self-hosted push authentication",
+  "language": "Go",
+  "languageColor": "#00ADD8",
+  "stars": 176,
+  "forks": 0,
+  "license": "MIT",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-13",
+  "githubUrl": "https://github.com/Falknat/VoxAuth",
+  "documentation": null,
+  "installCommand": null,
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Rich approval questions with title, text, up to 20 fields and 1-3 custom buttons, answered with one swipe",
+    "Every answer signed by the device ECDSA P-256 key, verifiable by your site as an audit record",
+    "Apps for Android, iOS, Windows, macOS and Linux; QR pairing with optional PIN, optional biometrics per answer",
+    "Two integration modes: one-file SDKs for PHP, Go, Python and Node.js, or the standalone vauth-server HTTP API",
+    "Linked-items list on the phone (allowed IPs, sessions, API keys) with timers, revoke and extend",
+    "No accounts, analytics or server history; questions live in memory and storage stays yours"
+  ],
+  "useCases": [
+    "Add phishing-resistant push approval to a website login instead of TOTP codes",
+    "Hold SSH or SOCKS5 connections from unknown IPs until the owner swipes allow",
+    "Confirm payments or settings changes with a signed record of who approved"
+  ],
+  "gettingStarted": "Install the app from the GitHub releases, then pick an SDK example in platforms/sdk/examples (PHP, Go, Python or Node.js) for simple mode, or run vauth-server next to your project and call POST /api/pair and POST /api/ask with the project key.",
+  "dependencies": [
+    "Go",
+    "Node.js"
+  ],
+  "alternatives": [
+    "Duo",
+    "Authy"
+  ],
+  "tags": [
+    "Go",
+    "2FA",
+    "Authentication",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-11",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-11",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-13"
+},
+{
+  "id": "portable-markdown-pmd-rs",
+  "name": "pmd-rs",
+  "owner": "portable-markdown",
+  "fullName": "portable-markdown/pmd-rs",
+  "slug": "portable-markdown-pmd-rs",
+  "description": "Reference implementation of Portable Markdown (PMD) in Rust: parser and checker, layout rules, PDF/SVG export, and a compiler from Markdown.",
+  "category": "Markdown Tools",
+  "subcategory": "Markdown Tools",
+  "language": "Rust",
+  "languageColor": "#dea584",
+  "stars": 170,
+  "forks": 6,
+  "license": "MIT",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-13",
+  "githubUrl": "https://github.com/portable-markdown/pmd-rs",
+  "documentation": "https://portablemarkdown.com",
+  "installCommand": "cargo run --release -p pmd-cli -- check <file>",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Crates for parsing/checking, styling, page layout, Markdown compilation, CLI and a WebAssembly web viewer module",
+    "Layout section records exact page layout; check confirms a file and its recorded layout agree",
+    "Exports pages as PDF or SVG, recalculates formula cells, and fills form fields from the CLI",
+    "Compiles CommonMark with pipe tables and footnotes into stricter PMD syntax, noting anything left out",
+    "Embeds local images and the needed Noto Serif / Noto Sans Mono faces; custom style sheets supported",
+    "pmd-parser has no dependencies; pmd-web imports nothing as a WASM module"
+  ],
+  "useCases": [
+    "Publish documents whose layout is recorded and verifiable in the file itself",
+    "Compile existing Markdown notes to PMD and export PDF or SVG",
+    "Embed a PMD viewer on the web via the pmd-web WASM module"
+  ],
+  "gettingStarted": "Clone with submodules (git clone --recurse-submodules), then cargo run --release -p pmd-cli -- <command> <file>: check, json, layout, record, pdf, svg, recalc, fill or compile. Tests run with cargo test.",
+  "dependencies": [
+    "Rust",
+    "Cargo"
+  ],
+  "alternatives": [
+    "Pandoc",
+    "Typst"
+  ],
+  "tags": [
+    "Markdown",
+    "Rust",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-11",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-11",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-13"
+},
+{
 
   "id": "vercel-labs-tui",
   "name": "tui",
