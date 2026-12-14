@@ -1,6 +1,235 @@
 // Master directory of all 1253 deduplicated open-source GitHub repositories
 export const repositoriesData = [
 {
+  "id": "sahenjp-rustxng",
+  "name": "RustXNG",
+  "owner": "sahenjp",
+  "fullName": "sahenjp/RustXNG",
+  "slug": "sahenjp-rustxng",
+  "description": "Self-hosted metasearch and web extraction engine for humans and AI agents in Rust, based on SearXNG: one ranked list from many providers, then pages fetched as structured text over HTTP and MCP.",
+  "category": "Search Engines",
+  "subcategory": "Metasearch and grounding for AI agents",
+  "language": "Rust",
+  "languageColor": "#dea584",
+  "stars": 174,
+  "forks": 8,
+  "license": "AGPL-3.0",
+  "latestRelease": "v0.40.1",
+  "lastUpdated": "2026-12-14",
+  "githubUrl": "https://github.com/sahenjp/RustXNG",
+  "documentation": null,
+  "installCommand": "cargo install --git https://github.com/sahenjp/rustxng.git --tag v0.40.1 --locked",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Metasearch merging many providers into one ranked list, with per-engine status and suspension reporting",
+    "/scrape, /crawl, /map and /extract turn pages into Markdown, links, records and metadata",
+    "Read-only MCP tools (search, read_page, scrape_page) over stdio or Streamable HTTP",
+    "Optional Tantivy-backed local index of your own crawl plus a Wikipedia dump importer",
+    "Privacy by default: loopback binding, no phone-home, robots.txt respected, public-address checks on fetches",
+    "Search profiles: standard (35 keyless providers), clean (local indexes only) and full; single binary or container"
+  ],
+  "useCases": [
+    "Give a coding agent web search and page reading over MCP without a hosted search API",
+    "Run a private metasearch instance whose queries stay under your control",
+    "Extract structured records from pages into an agent workflow"
+  ],
+  "gettingStarted": "Download a release binary for Linux, macOS or Windows, install with Cargo (Rust 1.89+), or run the ghcr.io/sahenjp/rustxng container. Start rustxng --bind 127.0.0.1 --port 29483, check /healthz, then query /search or start the MCP server with rustxng mcp.",
+  "dependencies": [
+    "Rust 1.89+"
+  ],
+  "alternatives": [
+    "SearXNG"
+  ],
+  "tags": [
+    "Rust",
+    "Metasearch",
+    "MCP",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-13",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-13",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-14"
+},
+{
+  "id": "alexhash847-kernix",
+  "name": "kernix",
+  "owner": "AlexHash847",
+  "fullName": "AlexHash847/kernix",
+  "slug": "alexhash847-kernix",
+  "description": "Self-hosted web console for Linux servers: live host overview plus systemd, Docker and kernel-tunable operations that run through a dry-run preview, an Ed25519-signed root agent and a hash-chained audit log.",
+  "category": "DevOps, Cloud Infra, Containers & Orchestration",
+  "subcategory": "Self-hosted Linux server console",
+  "language": "Go",
+  "languageColor": "#00ADD8",
+  "stars": 88,
+  "forks": 0,
+  "license": "Apache-2.0",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-14",
+  "githubUrl": "https://github.com/AlexHash847/kernix",
+  "documentation": null,
+  "installCommand": "git clone https://github.com/AlexHash847/kernix.git && cd kernix && sudo ./deploy/install.sh",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Every privileged change is previewed first (target, before, after, impact, warnings), hash-checked at apply time, and refused if state moved",
+    "Web process never runs a shell; only the root agent executes typed operations from a fixed catalogue",
+    "Live CPU, memory, disk, network, load, uptime and health checks, with metric history from 15 minutes to 7 days",
+    "Start, stop and restart systemd units and Docker containers, read journals and container logs, operate Compose projects",
+    "Hash-chained audit log of every preview, confirmation, failure and rollback, with chain verification",
+    "Multi-server support with pinned-TLS remote agents and one-time enrollment tokens; SQLite storage"
+  ],
+  "useCases": [
+    "Manage a VPS or home server from a browser without keeping a terminal open",
+    "Prove afterwards exactly what changed on a machine and who approved it",
+    "Roll back a unit, container or kernel tunable where a reversal is technically sound"
+  ],
+  "gettingStarted": "On Ubuntu 24.04 / 26.04, clone the repo and run sudo ./deploy/install.sh; it builds, installs units, starts both services and prints the admin password once. Open https://<host>:8080 and sign in; the local agent registers automatically.",
+  "dependencies": [
+    "Go",
+    "Linux",
+    "systemd",
+    "Docker"
+  ],
+  "alternatives": [
+    "Cockpit",
+    "Portainer"
+  ],
+  "tags": [
+    "Go",
+    "DevOps",
+    "Self-Hosted",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-13",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-13",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-14"
+},
+{
+  "id": "typenoon-tsn",
+  "name": "tsn",
+  "owner": "typenoon",
+  "fullName": "typenoon/tsn",
+  "slug": "typenoon-tsn",
+  "description": "A static subset of TypeScript and an ahead-of-time compiler written in Rust: compile TypeScript and real Node projects to small native executables, via a zero-LLVM backend by default or portable C for release builds.",
+  "category": "JS/TS Runtimes, Bundlers & Build Tools",
+  "subcategory": "TypeScript ahead-of-time compiler",
+  "language": "C",
+  "languageColor": "#555555",
+  "stars": 52,
+  "forks": 0,
+  "license": "Apache-2.0",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-14",
+  "githubUrl": "https://github.com/typenoon/tsn",
+  "documentation": "https://tsn.build",
+  "installCommand": "curl -fsSL https://tsn.build/install.sh | sh",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Default tsn build compiles straight to native machine code in-process; --release lowers typed IR to portable C (gcc/clang -O2)",
+    "Sub-MB stripped Hello World PIE binaries and sub-ms cold start in the README benchmarks, with byte-identical stdout checks",
+    "Compiles unmodified npm libraries and real Node projects with zero-config node:* modules and bundled @types/node",
+    "Deterministic JSON diagnostics (tsn check --format json), specialization audit and tsn explain rewrite guides",
+    "Two installable Agent Skills so coding agents can check, port and optimize TypeScript projects with tsn",
+    "Linux x86_64 / arm64 and macOS Apple Silicon prebuilt releases; build from source needs Rust edition 2024 and gcc"
+  ],
+  "useCases": [
+    "Ship a TypeScript CLI or backend service as one small native binary instead of a Node runtime bundle",
+    "Cut cold start and memory for long-running TypeScript servers and agent daemons",
+    "Let a coding agent port and verify a TypeScript project with JSON diagnostics"
+  ],
+  "gettingStarted": "Install with the one-line installer (prebuilt archive into ~/.tsn, launcher in ~/.local/bin), then tsn run hello.ts, tsn build hello.ts -o hello, or tsn build --release --strip hello.ts -o hello for the smallest binary.",
+  "dependencies": [
+    "Rust",
+    "gcc/clang"
+  ],
+  "alternatives": [
+    "Bun",
+    "Node.js",
+    "Deno"
+  ],
+  "tags": [
+    "TypeScript",
+    "Compiler",
+    "AOT",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-13",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-13",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-14"
+},
+{
+  "id": "cayden970207-nb3-pixel-character-craft",
+  "name": "nb3-pixel-character-craft",
+  "owner": "cayden970207",
+  "fullName": "cayden970207/nb3-pixel-character-craft",
+  "slug": "cayden970207-nb3-pixel-character-craft",
+  "description": "Open-source Nano Banana 3 agent skill for true-pixel 2D game character sprites: 12 studio style starters, CC0 2-bone IK isometric and top-down mannequins, and a lossless extractor plus auto-mirror sheet assembler.",
+  "category": "3D, Game Dev & CAD AI",
+  "subcategory": "Pixel-art sprite agent skill",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "stars": 272,
+  "forks": 30,
+  "license": "CC0-1.0 + MIT",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-14",
+  "githubUrl": "https://github.com/cayden970207/nb3-pixel-character-craft",
+  "documentation": null,
+  "installCommand": "git clone https://github.com/cayden970207/nb3-pixel-character-craft.git ./.agents/skills/nb3-pixel-character-craft",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "12 studio-grade style starters (4 body archetypes x 3 art styles) with transparent PNGs, Nano Banana 3 cards and restyle prompts, CC0-1.0",
+    "24 procedural 2-bone IK mannequin sheets (1,152 frames) for isometric 8-direction and top-down 4-direction idle, walk and run at 32-128px",
+    "14 universal NPC action skeletons (sleeping, chatting, eating, waving and more) with strict prop-scope rules",
+    "Four zero-setup Python CLI tools: mannequin generator, lossless strip extractor, gait QC stabilizer and auto-mirroring sheet assembler",
+    "Only canonical directions need generation; mirrored directions are assembled automatically, cutting generation calls",
+    "Works with Antigravity, Claude Code, Cursor and Codex, or standalone CLI plus Gemini/Flow web; import guides for Godot 4, Unity, Phaser 3 and RPG Maker"
+  ],
+  "useCases": [
+    "Turn a one-sentence character idea into a game-ready isometric or top-down sprite sheet",
+    "Restyle a bundled starter into your own character while keeping studio pixel quality",
+    "Generate NPC action animations without baking furniture into the sprite"
+  ],
+  "gettingStarted": "Clone into ./.agents/skills/ (or the Antigravity global skills folder), then ask your agent to restyle a starter and build a topdown4 or iso8 sheet. The Python tools run with uv run --with pillow --with numpy; open viewer/ for the interactive gallery and playable sandbox.",
+  "dependencies": [
+    "Python",
+    "Pillow",
+    "NumPy",
+    "Nano Banana 3"
+  ],
+  "alternatives": [],
+  "tags": [
+    "Python",
+    "Game Dev",
+    "Pixel Art",
+    "Agent Skill",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-13",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-13",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-14"
+},
+{
   "id": "ace-music-ace-music-v1-flash",
   "name": "ACE-Music-V1-Flash",
   "owner": "ACE-Music",
