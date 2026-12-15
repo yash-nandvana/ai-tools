@@ -1,5 +1,56 @@
 export const masterToolsData = [
 {
+  "id": "sitepeel",
+  "name": "Sitepeel",
+  "slug": "sitepeel",
+  "description": "Free website tools and a Chrome extension that measure any live page and hand back its DESIGN.md, clone prompt, assets, fonts, colors and tech stack for your AI coding agent.",
+  "category": "AI UI/UX & Frontend Design",
+  "subcategory": "Website design extraction for AI agents",
+  "website": "https://sitepeel.dev",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=sitepeel.dev&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": false,
+  "platform": [
+    "Web",
+    "Chrome"
+  ],
+  "useCases": [
+    "Paste a reference site link and give Claude Code or Cursor a measured DESIGN.md instead of guessing its style",
+    "Extract a page's real palette, fonts and spacing before a redesign",
+    "Inspect a page behind a login or on staging with the extension"
+  ],
+  "features": [
+    "9 free website tools: clone prompt, DESIGN.md generator, AI slop checker, asset extractor, font finder, color palette, tech stack, responsive checker and full-page screenshot",
+    "DESIGN.md measured from the rendered page — computed colors, type scale, spacing and components — in Google's Stitch format",
+    "Chrome extension adds 15 tools on any page you open, even behind a login; 6 free for good, 5 free uses of every other tool",
+    "Pricing checked 2026-12-15 on the official site: Free with no sign-in to start, lifetime access is a one-time payment (no subscription) for unlimited clone prompts, DESIGN.md files and asset downloads",
+    "Public pages only for the website tools; extracted images, fonts and copy still belong to the site owner",
+    "Launched on Product Hunt 2026-12-13, featured again in the 2026-12-14 roundups"
+  ],
+  "alternatives": [
+    "Stitch"
+  ],
+  "tags": [
+    "AI UI/UX & Frontend Design",
+    "DESIGN.md",
+    "Design System",
+    "Chrome Extension"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-15",
+  "releaseDate": "2026-12-13",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-13",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-15"
+},
+{
   "id": "tabifai",
   "name": "Tabifai",
   "slug": "tabifai",
