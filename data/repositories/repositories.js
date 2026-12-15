@@ -1,6 +1,238 @@
 // Master directory of all 1253 deduplicated open-source GitHub repositories
 export const repositoriesData = [
 {
+  "id": "fishaudio-fish-realtime",
+  "name": "fish-realtime",
+  "owner": "fishaudio",
+  "fullName": "fishaudio/fish-realtime",
+  "slug": "fishaudio-fish-realtime",
+  "description": "Fish Audio's open-weight real-time voice-agent models: Realtime1-Mini (35B-A3B speech-in, text-out reasoning and tool calling) plus a 4B streaming turn detector, with reference full-duplex server and evals.",
+  "category": "Local AI, Model Weights, Quantization & Inference Engines",
+  "subcategory": "Open-weight full-duplex voice agent",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "stars": 59,
+  "forks": 7,
+  "license": "Fish Audio Community License v1.1",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-15",
+  "githubUrl": "https://github.com/fishaudio/fish-realtime",
+  "documentation": null,
+  "installCommand": "git clone https://github.com/fishaudio/fish-realtime.git",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Realtime1-Mini-Thinker reads raw caller audio causally with no intermediate ASR transcript, reasons in an explicit think block, and outputs speakable replies or tool calls",
+    "Realtime1-Mini-ATD detects eager end of turn, resumed, backchannel and third-party sounds every 320 ms without a VAD",
+    "Day-0 serving support in vLLM-Omni and SGLang-Omni; persistent GPU session caching, 3-token MTP speculative decoding",
+    "realtime/ reference server runs turn detector + Thinker + S2-Pro as a full-duplex agent behind the OpenAI Realtime protocol",
+    "Weights on Hugging Face; the hosted API instead runs Fish Audio Live 3 as its voice layer, so self-hosting means pairing your own streaming TTS",
+    "License catch: Fish Audio Community License v1.1 — research/non-commercial and commercial use under $500k annual revenue free; hosted services and larger commercial use need a separate written license"
+  ],
+  "useCases": [
+    "Self-host a low-latency voice agent that reasons over raw audio instead of a transcript",
+    "Benchmark full-duplex turn taking with the included tau-Voice and duplex evals",
+    "Swap the TTS layer while keeping open turn detection and reasoning"
+  ],
+  "gettingStarted": "Clone the repo, download the Realtime1-Mini and ATD weights from Hugging Face, serve with vLLM-Omni or SGLang-Omni, and run the realtime/ reference server to get a full-duplex agent behind the OpenAI Realtime protocol.",
+  "dependencies": [
+    "Python",
+    "vLLM-Omni / SGLang-Omni",
+    "GPU"
+  ],
+  "alternatives": [],
+  "tags": [
+    "Python",
+    "Voice Agent",
+    "Open Weights",
+    "Speech-to-Speech"
+  ],
+  "releaseDate": "2026-12-14",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-14",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-15"
+},
+{
+  "id": "a7s-ai-a7s-builder",
+  "name": "a7s-builder",
+  "owner": "A7s-AI",
+  "fullName": "A7s-AI/a7s-builder",
+  "slug": "a7s-ai-a7s-builder",
+  "description": "Agent-native, MIT full-stack AI product starter for Cloudflare Workers, D1 and R2: turn one wish in Codex, Claude Code or Antigravity into a production-ready product with payments, teams and an MCP surface.",
+  "category": "Full-Stack Frameworks",
+  "subcategory": "Agent-native Cloudflare SaaS starter",
+  "language": "TypeScript",
+  "languageColor": "#3178c6",
+  "stars": 76,
+  "forks": 38,
+  "license": "MIT",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-15",
+  "githubUrl": "https://github.com/A7s-AI/a7s-builder",
+  "documentation": "https://builder.a7s.ai",
+  "installCommand": "git clone --depth 1 --branch main https://github.com/A7s-AI/a7s-builder.git a7s-builder && cd a7s-builder && pnpm create:starter --target ../my-product --preset launch-assistant",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Wish-driven scaffolding: 10 physical modules added on demand (image, video, tts, agent-api, sandbox, marketing, commerce) without overwriting your homepage",
+    "100% Cloudflare-native core — Workers with Static Assets + D1 + private R2, managed with the pinned cf CLI, zero wrangler, zero Docker local preview",
+    "Payments wired end to end: Stripe, Dodo Payments and Waffo Pancake across subscriptions, credit packs and one-time unlocks, with isolated personal/team credit ledgers",
+    "Agent-ready surface out of the box: REST media tasks API, Streamable HTTP /mcp, and /agent.md with scoped user keys",
+    "Auth and growth switches by config: Google OAuth, password auth, teams, Turnstile, 8 built-in languages, privacy-first behavior analytics",
+    "Every generated project ships AGENTS.md and CLAUDE.md so the coding agent keeps following the stack rules"
+  ],
+  "useCases": [
+    "Scaffold a paid AI product on Cloudflare from one sentence in your coding agent",
+    "Add subscriptions or credit packs without wiring three payment gateways by hand",
+    "Expose your product to external agents over MCP from day one"
+  ],
+  "gettingStarted": "Needs Node.js 24 LTS+ and pnpm 10.34.5. Clone, run pnpm create:starter --target ../my-product --preset launch-assistant (add --plan first to preview), then pnpm install --frozen-lockfile && pnpm dev in the generated project. Local preview is $0 with no API keys.",
+  "dependencies": [
+    "Node.js 24+",
+    "pnpm",
+    "Cloudflare Workers",
+    "D1",
+    "R2"
+  ],
+  "alternatives": [
+    "ShipFast",
+    "MakerKit",
+    "Open SaaS"
+  ],
+  "tags": [
+    "TypeScript",
+    "Cloudflare Workers",
+    "SaaS Starter",
+    "AI Agents",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-14",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-14",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-15"
+},
+{
+  "id": "saadkamal-opensky",
+  "name": "opensky",
+  "owner": "saadkamal",
+  "fullName": "saadkamal/opensky",
+  "slug": "saadkamal-opensky",
+  "description": "Experimental open-source alternative to OpenAI Skydive: control your macOS, Windows or Linux desktop by voice or text, with your choice of Gemini Live, ChatGPT via Codex, OpenRouter, or a local model.",
+  "category": "AI Agent Frameworks",
+  "subcategory": "Voice/text desktop computer-use agent",
+  "language": "JavaScript",
+  "languageColor": "#f1e05a",
+  "stars": 74,
+  "forks": 7,
+  "license": "MIT",
+  "latestRelease": "0.6.0",
+  "lastUpdated": "2026-12-15",
+  "githubUrl": "https://github.com/saadkamal/opensky",
+  "documentation": null,
+  "installCommand": "git clone https://github.com/saadkamal/opensky.git",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Open apps, click, type and work across windows from a voice or text command bar on macOS, Windows and Linux",
+    "Bring your own connection: Gemini Live streaming, ChatGPT subscription through Codex, OpenAI Realtime, OpenRouter, or local Ollama / MiniCPM Live models",
+    "Offline built-in commands and local models need no account, key or API fees",
+    "Signed, notarized Mac and Windows downloads (v0.6.0) with SHA-256 checksums; Hyprland/Omarchy support is experimental",
+    "Honest latency notes: median 1.16-1.31 s from end of speech to first action request in the author's tests; live models share mic and primary screen while listening"
+  ],
+  "useCases": [
+    "Point to a toolbar button or download a specific image by describing it instead of hunting with the mouse",
+    "Try a Skydive-style desktop agent with a local model so screen and audio stay on your machine",
+    "Compare computer-use providers on the same desktop tasks"
+  ],
+  "gettingStarted": "Download the v0.6.0 installer for your OS from the repo releases, or build from source. Choose Skip for now and type 'label Hello' to test offline, then pick a model connection in Settings and grant Accessibility, Screen Recording and microphone permissions.",
+  "dependencies": [
+    "Electron",
+    "Gemini / OpenAI / OpenRouter key or local model"
+  ],
+  "alternatives": [
+    "OpenAI Skydive"
+  ],
+  "tags": [
+    "JavaScript",
+    "Computer Use",
+    "Desktop Agent",
+    "Voice Control",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-14",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-14",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-15"
+},
+{
+  "id": "intelfy-co-rbx-headless",
+  "name": "rbx-headless",
+  "owner": "Intelfy-Co",
+  "fullName": "Intelfy-Co/rbx-headless",
+  "slug": "intelfy-co-rbx-headless",
+  "description": "Run Roblox Luau tests from your terminal without opening Studio: parallel workers, up to 100 simulated clients, DataStore fault injection, a virtual clock and a local MCP server, built in Rust.",
+  "category": "Test Automation",
+  "subcategory": "Headless Roblox Luau testing",
+  "language": "Rust",
+  "languageColor": "#dea584",
+  "stars": 50,
+  "forks": 6,
+  "license": "MIT",
+  "latestRelease": "v0.6.1",
+  "lastUpdated": "2026-12-15",
+  "githubUrl": "https://github.com/Intelfy-Co/rbx-headless",
+  "documentation": null,
+  "installCommand": "git clone https://github.com/Intelfy-Co/rbx-headless.git && cd rbx-headless && cargo install --locked --path .",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Each test gets a fresh process, Luau VM and in-memory DataStore; no Roblox login or Studio install required",
+    "Simulate 100 clients, force save failures and throttling, and run a minute of retry logic on a virtual clock",
+    "Load .rbxl/.rbxlx places or Rojo projects, boot server scripts, and fail on warnings with JSON reports for CI",
+    "Local stdio MCP server with 16 tools so a coding agent can join players, run Luau as a client and restore snapshots",
+    "Optional replay/render capture and native Studio viewport recording on macOS and Windows",
+    "Limits are documented: it approximates engine APIs and cannot validate live quotas, real purchases or exact physics"
+  ],
+  "useCases": [
+    "Test a shop checkout or save-retry flow in CI without launching Studio",
+    "Let a coding agent inspect and drive a running session over MCP",
+    "Repeat multiplayer tests with fixed seeds across parallel workers"
+  ],
+  "gettingStarted": "Install stable Rust and a C++ toolchain, clone and cargo install --locked --path ., then smoke-test with rbx-headless --empty --clients 4 -e \"assert(#game.Players:GetPlayers() == 4)\" (ends 1/1 passed). Rojo project builds need Rojo on PATH.",
+  "dependencies": [
+    "Rust",
+    "C++ toolchain",
+    "Rojo (optional)"
+  ],
+  "alternatives": [
+    "Roblox Studio"
+  ],
+  "tags": [
+    "Rust",
+    "Roblox",
+    "Luau",
+    "Testing",
+    "MCP",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-14",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-14",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-15"
+},
+{
   "id": "ace-music-ace-music-v1-flash",
   "name": "ACE-Music-V1-Flash",
   "owner": "ACE-Music",
