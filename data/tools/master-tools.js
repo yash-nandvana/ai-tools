@@ -1,5 +1,62 @@
 export const masterToolsData = [
 {
+  "id": "termphin",
+  "name": "Termphin",
+  "slug": "termphin",
+  "description": "Free open-source SSH client for computer, tablet and phone where the shell runs on the server, so a dropped connection, locked screen or device switch interrupts nothing.",
+  "category": "Developer Utilities",
+  "subcategory": "SSH client with persistent sessions",
+  "website": "https://termphin.dev",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=termphin.dev&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": true,
+  "platform": [
+    "Android",
+    "iOS",
+    "Windows",
+    "Linux",
+    "macOS"
+  ],
+  "useCases": [
+    "Start a Claude Code or Codex task on a server, close the app, and reattach to the same session later",
+    "Restart a service from your phone on call through a jump host with 2FA",
+    "Browse and edit files over SFTP beside the shell on the same connection"
+  ],
+  "features": [
+    "A small open-source helper keeps the shell running on the server; reconnect and reattach to exactly what was there",
+    "SFTP browser with syntax-highlighted editor, fast upload that pastes the remote path into the prompt",
+    "Jump hosts, local and remote port forwarding, snippets, fallback addresses and two-factor sign-in",
+    "Notifications when a long command finishes or an AI agent asks a question; free while the app is open",
+    "Keys sealed with AES-256-GCM in the system keystore; SSH traffic goes straight to your server",
+    "Pricing checked 2026-12-14: Free $0 (everything between device and server), Pro $4.99/month or $39.99/year after a 7-day trial for closed-app notifications, live status and end-to-end encrypted sync; GPL-3.0 open source",
+    "Launched on Product Hunt 2026-12-13"
+  ],
+  "alternatives": [
+    "Termius",
+    "Blink Shell",
+    "PuTTY"
+  ],
+  "tags": [
+    "Developer Utilities",
+    "SSH",
+    "Terminal",
+    "Open Source"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-14",
+  "releaseDate": "2026-12-13",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-13",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-14"
+},
+{
   "id": "tabifai",
   "name": "Tabifai",
   "slug": "tabifai",
