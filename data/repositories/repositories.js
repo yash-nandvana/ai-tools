@@ -1,6 +1,246 @@
 // Master directory of all 1253 deduplicated open-source GitHub repositories
 export const repositoriesData = [
 {
+  "id": "rokartur-rscode",
+  "name": "rscode",
+  "owner": "rokartur",
+  "fullName": "rokartur/rscode",
+  "slug": "rokartur-rscode",
+  "description": "Visual Studio Code rebuilt as a native Rust app on GPUI: same look, keyboard, settings and extension API, with extensions running unchanged in VS Code's own extension host on Bun and no Electron.",
+  "category": "Code Editors",
+  "subcategory": "Native Rust port of VS Code",
+  "language": "Rust",
+  "languageColor": "#dea584",
+  "stars": 10943,
+  "forks": 626,
+  "license": "Apache-2.0",
+  "latestRelease": "v1.151.0.1",
+  "lastUpdated": "2026-12-16",
+  "githubUrl": "https://github.com/rokartur/rscode",
+  "documentation": "https://rscode.app",
+  "installCommand": "brew install --cask rscode",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "VS Code 1.151.0 rebuilt in Rust on GPUI; workbench, editor and services are Rust, checked part by part against the upstream source (411 of the 442 covered parts match upstream 1:1, per the README ledger)",
+    "Not a fork: the repo holds the port only and the build reads a plain checkout of the VS Code release tag without editing it",
+    "Extensions run unmodified in VS Code's extension host on Bun and come from Open VSX, with more galleries addable as stores",
+    "Builds for macOS (signed, notarized, self-updating), Linux and Windows; v1.151.0.1 released 2026-12-16, launched on Product Hunt 2026-12-15",
+    "Left out on purpose: AI features, Microsoft services, telemetry, remote development and tunnels, plus the Electron layers the native app replaces",
+    "Caveats from the README: 31 parts still have open gaps, Windows builds are unsigned (SmartScreen warns), and download only from the official releases or rscode.app — rscode.dev/.org are unaffiliated"
+  ],
+  "useCases": [
+    "Keep your VS Code settings, keybindings and extensions in a native app without Electron",
+    "Try a telemetry-free editor that tracks current VS Code releases part by part",
+    "Check the coverage ledger before switching a work machine that needs Remote or Copilot"
+  ],
+  "gettingStarted": "On macOS run brew install --cask rscode, or download the macOS, Linux or Windows build from the GitHub releases page. Import your VS Code settings, install extensions from Open VSX, and confirm the parts you rely on are covered in the ledger before switching fully.",
+  "dependencies": [
+    "Rust",
+    "GPUI",
+    "Bun (extension host)"
+  ],
+  "alternatives": [
+    "Visual Studio Code",
+    "Zed",
+    "Cursor"
+  ],
+  "tags": [
+    "Rust",
+    "Code Editor",
+    "VS Code",
+    "GPUI",
+    "Open Source"
+  ],
+  "releaseDate": "2026-11-25",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-11",
+  "launchDate": "2026-11-25",
+  "launchYear": "2026",
+  "launchMonth": "2026-11",
+  "lastSyncedDate": "2026-12-16"
+},
+{
+  "id": "walidboulanouar-freefall",
+  "name": "freefall",
+  "owner": "walidboulanouar",
+  "fullName": "walidboulanouar/freefall",
+  "slug": "walidboulanouar-freefall",
+  "description": "Open-source voice and screen agent for macOS, an alternative to OpenAI Skydive that works with any model: talk, and it clicks, types and works across your apps through a safety gate.",
+  "category": "AI Agent Frameworks",
+  "subcategory": "Voice/screen computer-use agent for macOS",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "stars": 8375,
+  "forks": 1456,
+  "license": "MIT",
+  "latestRelease": "v0.2.0",
+  "lastUpdated": "2026-12-16",
+  "githubUrl": "https://github.com/walidboulanouar/freefall",
+  "documentation": "https://freefall.run",
+  "installCommand": "curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Created 2026-12-15, the day OpenAI launched Skydive, and passed 8,300 stars in about a day; v0.2.0 released the same evening",
+    "Any model: OpenAI, Anthropic, Gemini, OpenRouter, Ollama, LM Studio, vLLM or any OpenAI-compatible server, or your ChatGPT plan through the Codex CLI with no API key",
+    "Native menu-bar app with push-to-talk and four modes — Dry-run, Background, Drive and Guide — plus instant no-model commands like scroll down or next tab",
+    "Safety gate on every streamed command: confirmation before sending, deleting, paying or entering a password; Esc twice stops everything, touching mouse or keyboard pauses it",
+    "MCP server (freefall mcp) lets Claude Code, Codex or Cursor watch the screen and send commands through the same gate; local Whisper option keeps voice on your Mac",
+    "Caveats: macOS 14+ first (Windows MSI and Linux AppImage are preview), the DMG is not Apple-signed yet so first open needs Open Anyway, and Live mode streams voice and screen to the live model"
+  ],
+  "useCases": [
+    "Say find this in Contacts or download that image and watch the companion fly to the right spot and do it",
+    "Run a Skydive-style desktop agent on a local model so screen and voice stay on your machine",
+    "Let your coding agent drive the desktop over MCP with the same confirmations"
+  ],
+  "gettingStarted": "macOS 14+. Install with the one-line installer (it checks the SHA-256 first, no sudo) or the DMG from releases. Onboarding asks for Screen Recording, Accessibility and Input Monitoring, lets you pick a model and paste its key (saved in Keychain), then runs a dry run that clicks nothing. No key yet? Pick Demo.",
+  "dependencies": [
+    "macOS 14+",
+    "Python 3.11+ (from source)",
+    "Model API key or local model"
+  ],
+  "alternatives": [
+    "OpenAI Skydive",
+    "opensky"
+  ],
+  "tags": [
+    "Python",
+    "Computer Use",
+    "Desktop Agent",
+    "Voice Control",
+    "MCP",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-15",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-15",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-16"
+},
+{
+  "id": "current-matter",
+  "name": "matter",
+  "owner": "current",
+  "fullName": "current/matter",
+  "slug": "current-matter",
+  "description": "One workspace for every coding agent you already pay for — Claude Code, Codex, Cursor, opencode and any ACP agent — on Mac, in the browser and on your phone, on your own subscriptions with no telemetry.",
+  "category": "AI Coding Agents",
+  "subcategory": "Multi-agent coding workspace",
+  "language": "TypeScript",
+  "languageColor": "#3178c6",
+  "stars": 215,
+  "forks": 1,
+  "license": "MIT",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-16",
+  "githubUrl": "https://github.com/current/matter",
+  "documentation": null,
+  "installCommand": "git clone https://github.com/current/matter.git",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Runs Claude Code, Codex, Cursor, opencode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx and any ACP agent side by side, each through its own CLI and sign-in, several accounts per provider",
+    "Timeline sidebar puts what needs you first — questions, approvals, plans and failed runs — with attention cycling to the next waiting chat",
+    "Mac app hosts everything; pair a browser or phone over your network or Tailscale HTTPS, link other computers and run threads on them from the same window",
+    "Plan and goal modes use each provider's own modes; delegation spreads subagents across signed-in accounts ranked by usage left before limits reset",
+    "Tasks kanban shared by every device, a local design canvas beside your chats, voice mode, and optional add-ons that stay off by default",
+    "Privacy: analytics, relay tracing and mobile crash reporting are hard-disabled; originally a fork of t3code and still merges its nightly builds, not affiliated with T3 Tools"
+  ],
+  "useCases": [
+    "Stop juggling five agent apps and see which thread is waiting on you from your phone",
+    "Spread parallel work across the subscriptions you already pay for instead of one rate limit",
+    "Hand a task from the kanban board to a real agent thread in its own worktree"
+  ],
+  "gettingStarted": "Download the signed macOS arm64 build from the GitHub releases page (the app updates itself), sign in to each provider through its own CLI, then pair your phone or browser over your network or Tailscale. To build from source: vp i, then vp run dev:desktop.",
+  "dependencies": [
+    "macOS (arm64 builds)",
+    "Claude Code / Codex / other agent CLIs",
+    "Tailscale (optional, for remote pairing)"
+  ],
+  "alternatives": [
+    "t3code",
+    "Conductor",
+    "Crystal"
+  ],
+  "tags": [
+    "TypeScript",
+    "AI Coding Agents",
+    "Claude Code",
+    "Codex",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-15",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-15",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-16"
+},
+{
+  "id": "charliedreemur-anyone3d",
+  "name": "Anyone3D",
+  "owner": "CharlieDreemur",
+  "fullName": "CharlieDreemur/Anyone3D",
+  "slug": "charliedreemur-anyone3d",
+  "description": "Agent skill that turns a single portrait into an editable 3D head in Blender, with real geometry, shape-key expressions and a modeled mouth, posed and rendered entirely inside Blender.",
+  "category": "3D, Game Dev & CAD AI",
+  "subcategory": "Portrait to editable Blender head agent skill",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "stars": 121,
+  "forks": 15,
+  "license": "MIT",
+  "latestRelease": "sam-showcase-v2",
+  "lastUpdated": "2026-12-16",
+  "githubUrl": "https://github.com/CharlieDreemur/Anyone3D",
+  "documentation": null,
+  "installCommand": "git clone https://github.com/CharlieDreemur/Anyone3D.git \"$HOME/.codex/skills/anyone3d\" && cd \"$HOME/.codex/skills/anyone3d\" && python -m pip install -r requirements.txt",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Pipeline: GPT Image makes a three-expression sheet (smile, closed mouth, open mouth) for your approval, then Blender fits the face, separates the lips and builds teeth, gums and tongue",
+    "Delivers Head.blend with smile and jawOpen shape-key sliders for continuous expressions, plus five review renders checked at 35 and 90 degrees",
+    "Starting mesh is your choice: a textured GLB, an optional Tripo mesh (recommended from a photo; uploads and charges need separate approval), or a local approximation",
+    "Downloadable Sam showcase scene for Blender 4.5 LTS and 5.2 LTS with a 240-frame animation and five expression sliders, no skill install needed",
+    "Offline smoke test builds a synthetic head with no personal images, API keys or network: python tests/smoke.py --scan --keep ../head-demo",
+    "Needs Python 3.10+ and Blender on PATH (tested Python 3.13, Blender 5.2.5); portrait likeness depends on the expression sheet and starting mesh you approve"
+  ],
+  "useCases": [
+    "Turn a character portrait into a posable Blender head for animation or game work",
+    "Give your coding agent a repeatable face-fitting workflow with approval gates",
+    "Open the Sam scene to judge the rig quality before running your own portrait"
+  ],
+  "gettingStarted": "Clone into your agent's skills folder (Codex default shown), pip install -r requirements.txt, put blender on PATH, then attach a portrait in a new session and ask for the three-view sheet. Approve the sheet before any mesh work, and expect an editable .blend with five review renders.",
+  "dependencies": [
+    "Python 3.10+",
+    "Blender 4.5 / 5.2 LTS",
+    "GPT Image (via your agent host)"
+  ],
+  "alternatives": [
+    "Tripo",
+    "Meshy"
+  ],
+  "tags": [
+    "Python",
+    "Blender",
+    "3D",
+    "Agent Skill",
+    "Digital Human",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-15",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-15",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-16"
+},
+{
   "id": "fishaudio-fish-realtime",
   "name": "fish-realtime",
   "owner": "fishaudio",
