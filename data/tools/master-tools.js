@@ -1,5 +1,60 @@
 export const masterToolsData = [
 {
+  "id": "ctrlops",
+  "name": "CtrlOps",
+  "slug": "ctrlops",
+  "description": "Local-first desktop app to manage Linux servers and Docker containers over SSH from one window, with an approve-before-run AI terminal and no agent installed on your servers.",
+  "category": "DevOps & Cloud Infrastructure",
+  "subcategory": "Docker and Linux server management over SSH",
+  "website": "https://ctrlops.io",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=ctrlops.io&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": false,
+  "platform": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "useCases": [
+    "Manage every container and Compose stack on a VPS by clicking instead of memorising docker commands",
+    "Ask the AI terminal in plain words, review the exact command, then run it on the server you have open",
+    "Deploy from GitHub, watch logs and alerts, and audit who can SSH in, all without installing a panel"
+  ],
+  "features": [
+    "CtrlOps 2.0 launched on Product Hunt 2026-12-15 (#7, Manage Docker without typing commands); the Docker GUI manages containers and Compose stacks over SSH with logs, restarts, shells and clean-up",
+    "Nothing installed on the server: no agent, no web panel, no Docker socket on the open internet; keys and server data stay on your computer",
+    "AI terminal turns plain words into a Linux command that waits for your OK (Auto-Run is off by default and read-only only); bring your own AI key or local model, no AI fee",
+    "Also in one app: SSH terminal tabs, file manager, live CPU/memory/disk monitoring, one-click deploys, scheduled backups to S3-compatible storage, cron, alerts, PM2 and a 25-audit / 157-check security audit",
+    "Pricing checked 2026-12-16 on the official site: Free forever for up to 2 servers / 2 devices (3 AI messages a day, 1 deploy); Personal $9/month or $90/year for 1 seat and unlimited servers, Docker add-on +$10/month, Lifetime $349 one time with Docker included; 14-day Personal trial, no card",
+    "Docker is a paid add-on on Monthly/Yearly (included in trial, Lifetime and Enterprise), so the free plan does not include the headline Docker GUI"
+  ],
+  "alternatives": [
+    "Portainer",
+    "Dokploy",
+    "Termius"
+  ],
+  "tags": [
+    "DevOps & Cloud Infrastructure",
+    "Docker",
+    "SSH",
+    "Server Management",
+    "AI Terminal"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-16",
+  "releaseDate": "2026-12-15",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-15",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-16"
+},
+{
   "id": "sitepeel",
   "name": "Sitepeel",
   "slug": "sitepeel",
