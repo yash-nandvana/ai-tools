@@ -1,6 +1,247 @@
 // Master directory of all 1253 deduplicated open-source GitHub repositories
 export const repositoriesData = [
 {
+  "id": "naklecha-caramel-2",
+  "name": "caramel-2",
+  "owner": "naklecha",
+  "fullName": "naklecha/caramel-2",
+  "slug": "naklecha-caramel-2",
+  "description": "1.1B-parameter text-to-speech model that runs offline on Apple Silicon Macs, with two English voices that can laugh, hesitate and stutter like a person.",
+  "category": "Local AI, Model Weights, Quantization & Inference Engines",
+  "subcategory": "Local text-to-speech model for Mac",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "stars": 477,
+  "forks": 37,
+  "license": "Apache-2.0",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-17",
+  "githubUrl": "https://github.com/naklecha/caramel-2",
+  "documentation": "https://cloudy.so/caramel",
+  "installCommand": null,
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Created 2026-12-16; 1.1B-parameter TTS model, free including commercially, weights on Hugging Face (about 2.4 GB) and code in a single Python file",
+    "Two English voices (female and male) in one model, six tones (normal, thinking, happy, excited, serious, shout), pause hints, and hesitations or stutters typed the way people say them",
+    "Runs fully offline on a Mac with Apple Silicon; streaming from Python starts audio in about 0.2 seconds on an M3 Pro, output is 48 kHz WAV, and a local web page is included",
+    "By default it makes four takes of each line and keeps the cleanest; a single take is about twice as fast",
+    "Honest limits from the README: English only, long replies and numbers/letters cause most word errors (3.60% overall in the author's test), and it has only been tested on Macs"
+  ],
+  "useCases": [
+    "Generate natural-sounding voiceovers locally without sending text to a cloud TTS API",
+    "Prototype a voice for an app, game or podcast with two voices and tone control",
+    "Stream speech from Python in a local tool that must work offline"
+  ],
+  "gettingStarted": "See the README for setup; it needs a Mac with Apple Silicon and about 4 GB of free disk space for the model download. Start with short lines of one to three sentences, since long text makes more mistakes.",
+  "dependencies": [
+    "Python 3.12",
+    "Apple Silicon Mac",
+    "MLX"
+  ],
+  "alternatives": [
+    "Kokoro",
+    "Piper",
+    "ElevenLabs"
+  ],
+  "tags": [
+    "Python",
+    "Text-to-Speech",
+    "Local AI",
+    "Voice Model",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-16",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-16",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-17"
+},
+{
+  "id": "tielixir-blender-anything",
+  "name": "blender-anything",
+  "owner": "TiElixir",
+  "fullName": "TiElixir/blender-anything",
+  "slug": "tielixir-blender-anything",
+  "description": "Agent skill that rebuilds a real place in Blender at real size from a phone video: solved camera, measured scene, matched light, and every object labelled measured, estimated or guessed.",
+  "category": "3D, Game Dev & CAD AI",
+  "subcategory": "Phone video to measured Blender scene",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "stars": 291,
+  "forks": 21,
+  "license": "MIT",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-17",
+  "githubUrl": "https://github.com/TiElixir/blender-anything",
+  "documentation": null,
+  "installCommand": "/plugin marketplace add TiElixir/blender-anything",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Created 2026-12-16 with a beta release the same day; an agent skill plus ordinary Python scripts that run on your computer",
+    "Give the agent a phone video: it solves the camera path, measures the scene in metres from one known size (floor tiles, bricks, a door), rebuilds editable geometry in Blender and matches exposure and light",
+    "Evidence first: every object is listed as measured, estimated or guessed, with an error in centimetres where there is one",
+    "Optional checks: a robot vacuum floor plan, a phone LiDAR scan, or a RealityScan/photogrammetry model for scale and shape",
+    "Caveats from the README: not one-click (a detailed room can take an hour or more of agent rounds), only Claude Code tried so far, and trees, terrain, water, crowds, mirrors and glass work badly"
+  ],
+  "useCases": [
+    "Turn a walkthrough video of a room into an editable, real-scale Blender scene",
+    "Pre-visualise a shop, facade or courtyard with sizes you can trust and guesses labelled",
+    "Check a reconstruction against a LiDAR scan or vacuum floor plan before relying on it"
+  ],
+  "gettingStarted": "Needs Blender 5, ffmpeg and Python 3.10 or newer. Install it as a Claude Code plugin from the marketplace, or point another SKILL.md-reading agent at skills/blender-anything, then hand it a slow walkthrough video plus one known size such as 60 cm floor tiles.",
+  "dependencies": [
+    "Blender 5",
+    "Python 3.10+",
+    "ffmpeg",
+    "NumPy",
+    "SciPy",
+    "Pillow"
+  ],
+  "alternatives": [
+    "RealityScan",
+    "Anyone3D",
+    "Blender"
+  ],
+  "tags": [
+    "Python",
+    "Blender",
+    "Agent Skill",
+    "3D Reconstruction",
+    "Camera Tracking"
+  ],
+  "releaseDate": "2026-12-16",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-16",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-17"
+},
+{
+  "id": "huizhi-ai-ai-iam",
+  "name": "AI-IAM",
+  "owner": "huizhi-ai",
+  "fullName": "huizhi-ai/AI-IAM",
+  "slug": "huizhi-ai-ai-iam",
+  "description": "Self-hosted multi-tenant IAM for humans and AI agents: OIDC/JWT with strict audience isolation, token exchange, single-audience API keys, and APISIX plus MCP gateway governance.",
+  "category": "Policy & Access Control",
+  "subcategory": "Identity and gateway governance for AI agents",
+  "language": "Java",
+  "languageColor": "#b07219",
+  "stars": 231,
+  "forks": 12,
+  "license": "MIT",
+  "latestRelease": "v0.2.0",
+  "lastUpdated": "2026-12-17",
+  "githubUrl": "https://github.com/huizhi-ai/AI-IAM",
+  "documentation": null,
+  "installCommand": "make dev-api",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Created 2026-12-16, v0.2.0 the same day; Java 17 / Spring Boot 3.5 core, PostgreSQL with Flyway, Vue 3 admin console, Apache APISIX edge and a standalone MCP gateway",
+    "Audience isolation: a human portal token is rejected at the AI and MCP gateways until it is exchanged for a scoped token that intersects requested scopes with live RBAC",
+    "Agents are first-class principals with delegator attribution and scope caps; machine keys are single-audience and SHA-256 hashed at rest",
+    "MCP gateway implements Streamable HTTP and SSE transports, filters tools/list by caller scopes and audits every tool call",
+    "Production defaults fail closed on weak JWT keys or wildcard CORS, with RS256 key rotation via JWKS; brand-new project, so audit it before trusting it with real credentials"
+  ],
+  "useCases": [
+    "Stop sharing one broad user session or static API key across LLM and MCP tool servers",
+    "Give each autonomous agent its own scoped identity with an accountable human delegator",
+    "Put APISIX forward-auth and rate limits in front of model and MCP upstreams from one admin console"
+  ],
+  "gettingStarted": "Needs Docker (PostgreSQL 15), Java 17+ and Node.js 20+. Clone the repo and use the Makefile targets to boot the IAM core and admin console locally, then run the full APISIX, LiteLLM and MCP proof-of-concept before wiring real tenants.",
+  "dependencies": [
+    "Java 17",
+    "Spring Boot 3.5",
+    "PostgreSQL 15",
+    "Vue 3",
+    "Apache APISIX"
+  ],
+  "alternatives": [
+    "Keycloak",
+    "Auth0",
+    "Ory"
+  ],
+  "tags": [
+    "Java",
+    "IAM",
+    "RBAC",
+    "MCP Gateway",
+    "OIDC"
+  ],
+  "releaseDate": "2026-12-16",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-16",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-17"
+},
+{
+  "id": "cleett-amda",
+  "name": "amda",
+  "owner": "cleett",
+  "fullName": "cleett/amda",
+  "slug": "cleett-amda",
+  "description": "Pure-Rust GPU runtime and compiler that runs unmodified CUDA binaries on AMD GPUs with zero ROCm, zero nvcc and zero external crates.",
+  "category": "LLM Infrastructure",
+  "subcategory": "CUDA compatibility runtime for AMD GPUs",
+  "language": "Rust",
+  "languageColor": "#dea584",
+  "stars": 188,
+  "forks": 11,
+  "license": "Apache-2.0",
+  "latestRelease": "261216.42",
+  "lastUpdated": "2026-12-17",
+  "githubUrl": "https://github.com/cleett/amda",
+  "documentation": null,
+  "installCommand": "sudo apt-get install -y amda",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Trending 2026-12-16 (Show HN / launch lists) with release 261216.42; clean-room, std-only Rust runtime that talks directly to the Linux kernel instead of the 10-25 GB ROCm stack",
+    "Drop-in shims for CUDA, cuBLAS, cuBLASLt, NCCL and NVML libraries, so existing sm_61 to sm_90 fatbins such as llama.cpp builds run without recompilation",
+    "Compiles .cu source to AMDGPU ELF with upstream Clang, no nvcc or NVIDIA EULA needed for source builds",
+    "Author benchmarks on MI300X/MI325X claim parity or better against ROCm 10.2 on several LLM and collective workloads, with bit-exact greedy parity on dense 27B models",
+    "Honest limit: only CDNA3 (MI300X/MI325X) is verified on live hardware; CDNA1/2/4, RDNA and APU targets are offline-tested only, so consumer cards are unproven"
+  ],
+  "useCases": [
+    "Run an existing CUDA llama.cpp build on AMD Instinct hardware without installing ROCm",
+    "Test whether a CUDA binary survives on AMD before committing to a ROCm port",
+    "Compile .cu kernels for AMD GPUs in CI without the NVIDIA toolchain"
+  ],
+  "gettingStarted": "On Debian/Ubuntu, install the amda package from the project APT repo or the GitHub release .deb, check the GPU topology with amda doctor, then run an unmodified CUDA binary through amda-run. Verify your exact GPU is in the tested list first.",
+  "dependencies": [
+    "Rust",
+    "Linux",
+    "AMD GPU (CDNA3 verified)"
+  ],
+  "alternatives": [
+    "ROCm",
+    "ZLUDA",
+    "HIP"
+  ],
+  "tags": [
+    "Rust",
+    "CUDA",
+    "AMD GPU",
+    "LLM Inference",
+    "Open Source"
+  ],
+  "releaseDate": "2026-11-20",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-11",
+  "launchDate": "2026-11-20",
+  "launchYear": "2026",
+  "launchMonth": "2026-11",
+  "lastSyncedDate": "2026-12-17"
+},
+{
   "id": "rokartur-rscode",
   "name": "rscode",
   "owner": "rokartur",

@@ -1,5 +1,62 @@
 export const masterToolsData = [
 {
+  "id": "paradev",
+  "name": "Paradev",
+  "slug": "paradev",
+  "description": "Workspace that runs any CLI coding agent (Claude Code, Codex, Cursor Agent, OpenCode and more) in parallel Git worktrees, locally, on hosts you own, or in Paradev cloud workspaces.",
+  "category": "AI Coding Assistants & Agents",
+  "subcategory": "Parallel coding agents in worktrees and cloud workspaces",
+  "website": "https://paradev.com",
+  "github": "https://github.com/ParadevAI/Paradev",
+  "logo": "https://www.google.com/s2/favicons?domain=paradev.com&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": true,
+  "platform": [
+    "macOS",
+    "Linux",
+    "iOS",
+    "Android",
+    "Web"
+  ],
+  "useCases": [
+    "Run Claude Code, Codex and other CLI agents side by side, each task in its own Git worktree and branch",
+    "Keep agents working in cloud workspaces when your laptop is closed, then review diffs from your phone",
+    "Trigger agent sessions on a schedule or from GitHub, Slack and Linear events with automations"
+  ],
+  "features": [
+    "Paradev Cloud launched on Product Hunt 2026-12-16 (#5 of the day, Run your coding agents in cloud workspaces); Paradev was formerly Superset, renamed in October 2026",
+    "Any CLI agent in real terminals: Claude Code, Codex, Amp, Cursor Agent, OpenCode, Copilot, Gemini CLI and custom CLIs, on your own subscriptions and keys; Paradev never proxies model calls",
+    "Four places to run: your Mac, macOS/Linux hosts you add with Remote Access, your own Linux server (Bring Your Own Cloud), or hosted cloud workspaces from an environment of 1 to 20 GitHub repos",
+    "Changes pane commits, pushes and opens PRs; Pull Requests view shows CI checks and line comments you can send back to agents; in-app browser, chat interface, CLI, TypeScript SDK and MCP server",
+    "Pricing checked 2026-12-17 on the official site: Free for local workspaces; Pro $20/user/month ($16 billed yearly), Team $60 ($54 yearly), Ultra $200, Enterprise custom; cloud workspaces are on paid plans, so the free tier is local only",
+    "Open source under MIT; desktop app is macOS with an experimental Linux build and no Windows app yet; worktrees separate files but do not sandbox processes or prevent merge conflicts"
+  ],
+  "alternatives": [
+    "Conductor",
+    "Cursor",
+    "Claude Code"
+  ],
+  "tags": [
+    "AI Coding Assistants & Agents",
+    "Coding Agents",
+    "Git Worktrees",
+    "Cloud Workspaces",
+    "Open Source"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-17",
+  "releaseDate": "2026-12-16",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-16",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-17"
+},
+{
   "id": "ctrlops",
   "name": "CtrlOps",
   "slug": "ctrlops",
