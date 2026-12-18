@@ -1,5 +1,217 @@
 export const masterToolsData = [
 {
+  "id": "ateve",
+  "name": "Ateve",
+  "slug": "ateve",
+  "description": "Search and fetch APIs built for AI agents: ranked web results with highlights, URL-to-Markdown fetching, and a Decisions API, via SDKs and MCP.",
+  "category": "AI Search & Web Research",
+  "subcategory": "Agent-native web search and fetch API",
+  "website": "https://ateve.ai",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=ateve.ai&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": false,
+  "platform": [
+    "Web",
+    "API"
+  ],
+  "useCases": [
+    "Ground an agent's answers in recent web sources with snippets and highlights",
+    "Fetch a URL as clean Markdown for LLM context instead of raw HTML",
+    "Add web search to a coding agent through MCP or the Python/JavaScript SDKs"
+  ],
+  "features": [
+    "Launched on Product Hunt 2026-12-17 (#2 of the day, search built for AI agents at a fraction of the cost of Exa)",
+    "Search API returns ranked results with snippets and query-focused highlights; Fetch API returns clean Markdown; Decisions API is limited-time free; image and video search were in early access at launch",
+    "Query-aware context compression combines chunk, fact and entity indexes to cut tokens; vendor-reported SimpleQA accuracy 95.19% on its own benchmark — treat as vendor-reported, not independently verified",
+    "Pricing checked 2026-12-18 on the official site: Free 1,000 searches + 1,000 fetches per day, no card; pay as you go $0.005/search and $0.001/fetch; $20/month plan adds 5,000 searches + 5,000 fetches a month on top of the daily free allowance; Enterprise custom",
+    "Hosted API only — no self-hosted or open-source release listed; SOC 2 Type II and zero-data-retention controls claimed on the official site"
+  ],
+  "alternatives": [
+    "Exa",
+    "Tavily",
+    "Brave Search API"
+  ],
+  "tags": [
+    "AI Search & Web Research",
+    "Search API",
+    "AI Agents",
+    "MCP",
+    "Fetch API"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-18",
+  "releaseDate": "2026-12-17",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-17",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-18"
+},
+{
+  "id": "infino",
+  "name": "Infino",
+  "slug": "infino",
+  "description": "Search engine that runs full-text, vector, hybrid search and SQL over one Parquet copy in object storage, including as an OpenSearch plugin that replaces Lucene.",
+  "category": "Vector Databases & RAG",
+  "subcategory": "Object-storage search engine and OpenSearch plugin",
+  "website": "https://infino.ai",
+  "github": "https://github.com/infino-ai/infino",
+  "logo": "https://www.google.com/s2/favicons?domain=infino.ai&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": true,
+  "platform": [
+    "Web",
+    "API",
+    "Self-hosted"
+  ],
+  "useCases": [
+    "Replace a Lucene-backed OpenSearch cluster while keeping clients, Dashboards and the security plugin",
+    "Run BM25, vector and hybrid search plus SQL over Parquet files you already keep in S3",
+    "Stop sizing search nodes for data nobody queries — cold data costs object storage only"
+  ],
+  "features": [
+    "Infino for OpenSearch 1.0.0 went generally available 2026-12-17, three weeks after the beta, and launched on Product Hunt the same day; the core engine and product predate this — GA is the news, not a founding",
+    "One copy in object storage (S3, Azure Blob or local disk) as standard Parquet, readable by any Parquet reader if you stop using Infino; compute autoscales to queries instead of nodes sized for the busiest hour",
+    "Apache-2.0 core: BM25, vector and hybrid search plus SQL through DataFusion, single-node; pip install infino, npm install @infino-ai/infino, or cargo add infino",
+    "Pricing checked 2026-12-18 on the official site: core free; Cloud 7 days free with no card, then pay as you go — storage $0.30/GB-month, write tokens $0.15/1k, read tokens $0.05/1k, returned bytes $0.05/GB, $10/month account minimum; Enterprise custom at 2x Cloud meters",
+    "Honest limits: high availability, multi-node distributed query, Parquet hydration and context automation are Enterprise features, not in the free core; cost comparisons are the vendor's own calculator estimates"
+  ],
+  "alternatives": [
+    "OpenSearch",
+    "Elasticsearch",
+    "Pinecone"
+  ],
+  "tags": [
+    "Vector Databases & RAG",
+    "OpenSearch",
+    "Hybrid Search",
+    "Parquet",
+    "Open Source"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-18",
+  "releaseDate": "2026-12-17",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-17",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-18"
+},
+{
+  "id": "plumbline",
+  "name": "Plumbline",
+  "slug": "plumbline",
+  "description": "Security verification for MCP servers: runs servers in an isolated sandbox, calls every tool, and publishes signed verdicts you can check before connecting.",
+  "category": "MCP Servers & Integrations",
+  "subcategory": "Sandbox-verified MCP server security verdicts",
+  "website": "https://plumblinesecurity.com",
+  "github": "https://github.com/plumblinesecurity/plumbline-trust",
+  "logo": "https://www.google.com/s2/favicons?domain=plumblinesecurity.com&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": true,
+  "platform": [
+    "Web",
+    "CLI",
+    "API"
+  ],
+  "useCases": [
+    "Check every server in your MCP config for a signed verdict before your agent connects to it",
+    "Scan your own MCP server in CI for secrets, vulnerable dependencies and tool-description poisoning",
+    "Publish an MCP server with a live trust page enterprise buyers can verify"
+  ],
+  "features": [
+    "Launched on Product Hunt 2026-12-17; Plumbline says it installed the 491 most-used open-source MCP servers, ran every tool in an isolated VM with decoy credentials, and published signed verdicts for 227 popular servers including GitHub's, Grafana's and HashiCorp's official servers",
+    "Free hosted read-only MCP lookup at mcptrust-api.fly.dev/mcp — no account or API key — with verdict lookup, per-tool labels, whole-config audit and tool-poisoning checks; limits 60 requests/minute, 512 KB per request, up to 200 tools per check",
+    "Free Apache-2.0 CLI (pipx install plumbline-trust) and GitHub Action scan code, dependencies, secrets and tool descriptions and emit SARIF; the CLI is deterministic, uses no LLM, and never executes the server it checks",
+    "Pricing checked 2026-12-18 on the official site: first publisher review free one-time; Trust Page $4,800/year re-verifying every release; Enterprise from $15,000/year; payment never buys a passing verdict",
+    "Caveats: the runtime review pipeline that produces signed verdicts is private — only the CLI/connector surface is open source; the CLI is v0.1.0 beta, and no verdict is not a pass"
+  ],
+  "alternatives": [
+    "Snyk",
+    "Socket",
+    "MCP Inspector"
+  ],
+  "tags": [
+    "MCP Servers & Integrations",
+    "MCP Security",
+    "Supply Chain Security",
+    "Open Source",
+    "CLI"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-18",
+  "releaseDate": "2026-12-17",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-17",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-18"
+},
+{
+  "id": "whiteboard",
+  "name": "Whiteboard",
+  "slug": "whiteboard",
+  "description": "Code review for very large pull requests: turns a PR into a visual, interactive RFC of videos and architecture diagrams that zoom down to the diff, with agent traces linked to evidence.",
+  "category": "Code Review, Debugging & Code Quality",
+  "subcategory": "Visual review for 10,000-line pull requests",
+  "website": "https://whiteboard.build",
+  "github": "https://github.com/devdotfast/whiteboard",
+  "logo": "https://www.google.com/s2/favicons?domain=whiteboard.build&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": false,
+  "platform": [
+    "Web"
+  ],
+  "useCases": [
+    "Review a 10,000-line agent-written PR from architecture diagrams instead of raw diffs",
+    "Read the agent traces, prompts and verification evidence behind a change",
+    "Keep boards as living documentation or a periodic digest of codebase changes"
+  ],
+  "features": [
+    "Launched on Show HN 2026-12-17 by the YC W26 team; every diagram must link to the code underneath and every design claim to its source, such as the prompt you gave",
+    "Agents push traces and evidence alongside code with the wb CLI or MCP, or a hosted agent builds the walkthrough; comment on a diagram, page or line, tag @devbot, and sync threads to the PR via the GitHub App",
+    "AST-based diff library written in Rust folds unchanged code away, filters the diff to one part of a change, and supports jump-to-definition",
+    "Pricing checked 2026-12-18 on the official site: always free for open source and organizations with fewer than 5 people; Team free until January 31, then $20 per user per month",
+    "Honest limits: the hosted product is beta and closed source for now — the team says it will open the source after security hardening and self-hosting is in alpha; the linked GitHub repo is the earlier open-source Whiteboard Desktop app, not the hosted service"
+  ],
+  "alternatives": [
+    "CodeRabbit",
+    "Greptile",
+    "Graphite"
+  ],
+  "tags": [
+    "Code Review, Debugging & Code Quality",
+    "Pull Requests",
+    "AI Agents",
+    "Code Review"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-18",
+  "releaseDate": "2026-12-17",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-17",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-18"
+},
+{
   "id": "paradev",
   "name": "Paradev",
   "slug": "paradev",

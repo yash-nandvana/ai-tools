@@ -1,6 +1,64 @@
 // Master directory of all 1253 deduplicated open-source GitHub repositories
 export const repositoriesData = [
 {
+  "id": "web-casa-divemakeup",
+  "name": "divemakeup",
+  "owner": "web-casa",
+  "fullName": "web-casa/divemakeup",
+  "slug": "web-casa-divemakeup",
+  "description": "Open-source cross-platform alternative to OpenAI Skydive: real-time voice, click-through screen annotation and a controllable computer-use companion in pure Go, read-only by default.",
+  "category": "AI Agent Frameworks, Orchestration & RAG",
+  "subcategory": "Open-source Skydive-style desktop tutor",
+  "language": "Go",
+  "languageColor": "#00ADD8",
+  "stars": 174,
+  "forks": 17,
+  "license": "Apache-2.0",
+  "latestRelease": "v0.4.0",
+  "lastUpdated": "2026-12-18",
+  "githubUrl": "https://github.com/web-casa/divemakeup",
+  "documentation": "https://dive.makeup",
+  "installCommand": null,
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Created 2026-12-17 with v0.4.0 released the same day; clean-room Apache-2.0, 100% Go plus MyGo Native GPU, about 30 MB RSS with zero Electron or WebView",
+    "Runs on macOS 14+, Windows 10/11 and Linux (Wayland and X11), where Skydive launched macOS-only; bring your own models (BYOK) including local options instead of a locked subscription",
+    "Real-time voice guidance with click-through screen annotation; read-only by default (M1 mode) so it tutors and points before it ever clicks",
+    "Signed and notarized macOS builds, Windows MSIX/portable packages, and Linux preview packages in the v0.4.0 release",
+    "Caveats from the release notes: Linux is preview — native PipeWire/X11 screen capture and input execution fail closed until a later milestone; a one-day-old project, so expect fast-moving releases"
+  ],
+  "useCases": [
+    "Get voice-guided, on-screen help with an app without a ChatGPT subscription",
+    "Run a Skydive-style tutor on Windows or Linux, or an older Mac",
+    "Audit or self-host a computer-use companion with your own model keys"
+  ],
+  "gettingStarted": "Download the v0.4.0 package for your platform from GitHub Releases (macOS DMG, Windows MSIX/portable zip, Linux preview tarball/deb/rpm), verify it against SHA256SUMS.txt, then connect your own realtime model key. Start in the default read-only mode.",
+  "dependencies": [
+    "Go 1.27.5",
+    "macOS 14+ / Windows 10/11 / Linux"
+  ],
+  "alternatives": [
+    "OpenAI Skydive",
+    "AnyDive",
+    "OpenSky"
+  ],
+  "tags": [
+    "Go",
+    "Computer Use",
+    "Desktop Agent",
+    "Voice",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-17",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-17",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-18"
+},
+{
   "id": "naklecha-caramel-2",
   "name": "caramel-2",
   "owner": "naklecha",
