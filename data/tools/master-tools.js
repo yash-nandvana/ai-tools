@@ -1,5 +1,217 @@
 export const masterToolsData = [
 {
+  "id": "polystatus",
+  "name": "Polystatus",
+  "slug": "polystatus",
+  "description": "Free status page generated in seconds from your domain: auto-discovers services from DNS and certificate logs, matches your brand, and monitors uptime, with MCP for agents.",
+  "category": "DevOps & Cloud Infrastructure",
+  "subcategory": "Free auto-generated status pages",
+  "website": "https://polystatus.dev",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=polystatus.dev&sz=128",
+  "image": null,
+  "pricing": "Free",
+  "openSource": false,
+  "platform": [
+    "Web",
+    "Cloud"
+  ],
+  "useCases": [
+    "Give a SaaS or API a public status page without configuring components by hand",
+    "Post incidents and notify subscribers from a claimed page on your own domain",
+    "Let an AI agent run the status page over MCP"
+  ],
+  "features": [
+    "Product Hunt 2026-12-19 #1 of the day: a free status page for your site in seconds",
+    "Enter a domain and it finds your services from public DNS and certificate logs, matches your logo and colour, and starts HTTPS uptime checks; claim the page to choose what shows, post incidents and use your own domain",
+    "Pricing checked 2026-12-20 on the official site: free, everything included, with a small Polylane credit in the footer; custom domain is free where Atlassian Statuspage and Instatus charge for it",
+    "Built on Cloudflare Workers with one SQLite-backed Durable Object per page; claimed pages check every 15 minutes, unclaimed hourly",
+    "Caveats: 15-minute check intervals trail dedicated uptime monitors, and it is a Polylane (AI SRE) lead-in, so the free offer serves that funnel"
+  ],
+  "alternatives": [
+    "Atlassian Statuspage",
+    "Instatus",
+    "Better Stack"
+  ],
+  "tags": [
+    "DevOps & Cloud Infrastructure",
+    "Status Page",
+    "Uptime Monitoring",
+    "MCP",
+    "Free"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-20",
+  "releaseDate": "2026-12-19",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-19",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-20"
+},
+{
+  "id": "agentrail",
+  "name": "Agentrail",
+  "slug": "agentrail",
+  "description": "Analytics, evals and gateway for products used by AI agents: trace agent journeys across web, docs, API, CLI and MCP, run sandbox evals, and govern runtime access.",
+  "category": "MLOps, Evals, Observability & LLMOps",
+  "subcategory": "Agent analytics, evals and gateway",
+  "website": "https://www.agentrail.co",
+  "github": "https://github.com/agentrail-co/agentrail",
+  "logo": "https://www.google.com/s2/favicons?domain=agentrail.co&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": true,
+  "platform": [
+    "Web",
+    "Cloud",
+    "Self-hosted"
+  ],
+  "useCases": [
+    "See where real AI agents drop off using your docs, API, CLI or MCP server",
+    "Gate PRs with evals that run real agent harnesses against your product",
+    "Separate legitimate customer agents from free-tier abuse with runtime policies"
+  ],
+  "features": [
+    "Launched on Product Hunt 2026-12-19 (#4 of the day): analytics, evals and gateway for AI agent users, built after analysing 18.4M+ agent sessions (vendor figure)",
+    "Agent Analytics reconstructs end-to-end journeys across website, docs, API, CLI, MCP, WebMCP and A2A; Agent Evals run 9 real agent harnesses across 9 model families in isolated sandboxes with session replays; Actor Trust and the Rust Agent Gateway enforce ES256 runtime policies and OAuth 2.1 scopes",
+    "Pricing checked 2026-12-20 on the official site: Freemium — Free forever with 1M events, 5,000 agent journeys and 10 managed evals a month, no card; pay as you go $0.002 per journey and $1 per eval after that; Enterprise custom with BYOC/private VPC",
+    "Agentrail Core is Apache-2.0 open source and free to self-host with Docker Compose",
+    "Caveats: Enterprise BYOC and the Databricks Marketplace listing were still upcoming (January 2027) at launch, and journey/eval allowances do not roll over"
+  ],
+  "alternatives": [
+    "LangSmith",
+    "Agnost AI",
+    "PostHog"
+  ],
+  "tags": [
+    "MLOps, Evals, Observability & LLMOps",
+    "Agent Analytics",
+    "Evals",
+    "MCP",
+    "Open Source"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-20",
+  "releaseDate": "2026-12-19",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-19",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-20"
+},
+{
+  "id": "wring",
+  "name": "Wring",
+  "slug": "wring",
+  "description": "Offline native macOS menu-bar app with 13 local developer tools, headlined by Safe Context Prep, which redacts likely secrets before you paste logs or configs into AI assistants.",
+  "category": "Developer Utilities",
+  "subcategory": "Offline macOS developer toolbox with secret redaction",
+  "website": "https://getwring.app",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=getwring.app&sz=128",
+  "image": null,
+  "pricing": "Paid",
+  "openSource": false,
+  "platform": [
+    "macOS"
+  ],
+  "useCases": [
+    "Redact API keys, tokens and passwords from a log or cURL command before sharing it with ChatGPT or Claude",
+    "Decode JWTs, format JSON, test regex and convert timestamps without pasting values into websites",
+    "Store .env values in the macOS Keychain instead of plaintext files"
+  ],
+  "features": [
+    "Wring 2.0 launched on Product Hunt 2026-12-19: redact secrets before you paste into AI, offline on your Mac",
+    "Safe Context Prep scans pasted logs, JSON, diffs and cURL commands (up to 512 KiB) for likely secrets, with optional email/IPv4 matching and custom field names, then copies the reviewed output or saves a Markdown bundle",
+    "13 tools in the menu bar: JWT Inspector, JSON Formatter with JSONL validation, Regex Tester, Hash Generator, Encoder/Decoder, Text Diff, Timestamp Converter, Cron Parser, Color Converter, UUID Generator, Keychain-backed .env Manager and Load Monitor, with Command-K search",
+    "Pricing checked 2026-12-20 on the official site: Paid — $4.99 one-time, no account, no subscription",
+    "Caveats: macOS 26 or later only, closed source, and no team vault, sync or audit features; sandboxed with no network access is the vendor's claim"
+  ],
+  "alternatives": [
+    "DevToys",
+    "CyberChef",
+    "1Password"
+  ],
+  "tags": [
+    "Developer Utilities",
+    "Secret Redaction",
+    "macOS",
+    "Offline",
+    "Privacy"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-20",
+  "releaseDate": "2026-12-19",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-19",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-20"
+},
+{
+  "id": "once-ui",
+  "name": "Once UI",
+  "slug": "once-ui",
+  "description": "Open-source agentic design system for React and Next.js: 100+ components your coding agent writes, checks and runs, with one config for brand, theme and layout.",
+  "category": "AI UI/UX & Frontend Design",
+  "subcategory": "Agentic design system for React/Next.js",
+  "website": "https://once-ui.com",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=once-ui.com&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": true,
+  "platform": [
+    "Web",
+    "React",
+    "Next.js"
+  ],
+  "useCases": [
+    "Ship a Next.js product UI from one package and config instead of assembling component layers",
+    "Let a coding agent generate valid UI from the packaged catalog, AGENTS.md rules and a validator",
+    "Generate a brand kit and write it into the app config"
+  ],
+  "features": [
+    "Once UI 3.x launched on Product Hunt 2026-12-19: the design system your AI agent writes, checks and runs; Core is at 3.7.1 with a 3.0 codemod from 2.x",
+    "Once UI Core and 100+ copy-paste blocks are MIT open source (npm @once-ui-system/core); props instead of class names, an AGENTS.md/CLAUDE.md/Cursor-rule setup command, a machine-readable component catalog and a validator that flags invented props",
+    "Pricing checked 2026-12-20 on the official site: Freemium — Free $0 with Core, Figma library, free templates, 100+ blocks and 50 AI credits a month; Pro $128/year ($64 first year with code PRODUCTHUNT until 26 Dec) adding Stack's thirteen surfaces, Brand Kit, 300 AI credits and commercial template use; Orbit Core add-on +$128/year",
+    "Caveats: Next.js only, free templates are CC BY-NC personal-use only (commercial rights need Pro), and paid plans are single-seat"
+  ],
+  "alternatives": [
+    "shadcn/ui",
+    "Tailwind CSS",
+    "Magic UI"
+  ],
+  "tags": [
+    "AI UI/UX & Frontend Design",
+    "Design System",
+    "React",
+    "Next.js",
+    "Open Source"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-20",
+  "releaseDate": "2026-12-19",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-19",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-20"
+},
+{
   "id": "paradev",
   "name": "Paradev",
   "slug": "paradev",
