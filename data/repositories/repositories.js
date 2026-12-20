@@ -1,6 +1,62 @@
 // Master directory of all 1253 deduplicated open-source GitHub repositories
 export const repositoriesData = [
 {
+  "id": "tt-a1i-html-canvas",
+  "name": "html-canvas",
+  "owner": "tt-a1i",
+  "fullName": "tt-a1i/html-canvas",
+  "slug": "tt-a1i-html-canvas",
+  "description": "Compare interactive HTML prototypes on a local canvas and share pinned feedback your coding agent can act on, with adopt/reject decisions per variant.",
+  "category": "AI Coding Agents",
+  "subcategory": "Prototype review canvas for coding agents",
+  "language": "JavaScript",
+  "languageColor": "#f1e05a",
+  "stars": 130,
+  "forks": 10,
+  "license": "MIT",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-20",
+  "githubUrl": "https://github.com/tt-a1i/html-canvas",
+  "documentation": "https://github.com/tt-a1i/html-canvas",
+  "installCommand": "npx --yes github:tt-a1i/html-canvas ./prototypes",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Created 2026-12-19; 130 stars / 10 forks when checked 2026-12-20, MIT, JavaScript, no build step or runtime dependencies (Node.js 22+)",
+    "Each HTML file is one version and subfolders group alternatives; scroll to zoom, pan, interact with variants, mark adopt/reject/keep and pin notes to the exact spot",
+    "Feedback lands in .html-canvas/feedback.md (or the feedback command) with file path and position relative to the preview, so the agent builds the next version without touching the original HTML; an Agent Skill ships in the repo",
+    "A review exports as one self-contained HTML file a reviewer can edit offline and return; decisions follow the file path in .html-canvas/state.json",
+    "Caveats: the viewer UI is in Simplified Chinese, exports contain all prototype source and comments so share carefully, and sandboxed previews can still make network requests"
+  ],
+  "useCases": [
+    "Compare three agent-generated UI variants side by side and pick one with pinned notes",
+    "Send a design review as a single offline HTML file and get edited feedback back",
+    "Keep prototype iterations as plain files an agent can read and extend"
+  ],
+  "gettingStarted": "With Node.js 22 or newer, run npx --yes github:tt-a1i/html-canvas ./prototypes in your project, or --demo for the sample board; give your agent the included Skill or a prompt to create self-contained HTML variants.",
+  "dependencies": [
+    "Node.js 22+"
+  ],
+  "alternatives": [
+    "Storybook",
+    "Figma"
+  ],
+  "tags": [
+    "AI Coding Agents",
+    "HTML Prototypes",
+    "Design Review",
+    "CLI",
+    "MIT"
+  ],
+  "releaseDate": "2026-12-19",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-19",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-20"
+},
+{
   "id": "naklecha-caramel-2",
   "name": "caramel-2",
   "owner": "naklecha",
