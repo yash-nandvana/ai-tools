@@ -1,5 +1,221 @@
 export const masterToolsData = [
 {
+  "id": "revolte",
+  "name": "Revolte",
+  "slug": "revolte",
+  "description": "AI SDLC platform that runs planning, testing, security fixes and upgrades as governed AI workflows, with a named engineer approving every result.",
+  "category": "AI Coding Assistants & Agents",
+  "subcategory": "Governed AI software factory / SDLC workflows",
+  "website": "https://revolte.ai",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=revolte.ai&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": false,
+  "platform": [
+    "Web",
+    "Cloud",
+    "Self-hosted"
+  ],
+  "useCases": [
+    "Run migrations, test automation and security remediation as long-running agent workflows with approval gates",
+    "Scaffold, build and deploy services with system agents, previews and built-in CI/CD and observability",
+    "Keep a named human sign-off on every AI-produced change before it ships"
+  ],
+  "features": [
+    "Revolte 2.0 launched on Product Hunt 2026-12-18 (#1 of the day at the 6:15 PM Pacific standings): an always-on software factory where you approve what ships",
+    "Ready-made and custom workflows with required context, approval gates, declared exits and a named sign-off on every change; core agents cover scaffold, build and research, with full automation workflows on paid plans",
+    "All supported AI models on every plan, metered as one credit unit based on actual model usage; cloud hosting billed separately on consumption with spend caps on paid plans",
+    "Pricing checked 2026-12-19 on the official site: Free $0 forever (up to 3 users, 35 credits/repo/month, no card); Starter $20/repo/month billed annually ($25 monthly, up to 10 users, 100 credits); Growth $199/repo/month billed annually ($249 monthly, unlimited users, 500 credits); Enterprise custom with BYOC or on-prem",
+    "Caveats: pricing is per connected repository, so multi-repo teams multiply quickly, and BYOC/on-prem deployment is Enterprise-only; SOC 2 Type 2, GDPR and zero code retention are vendor claims"
+  ],
+  "alternatives": [
+    "Factory",
+    "Cursor",
+    "Claude Code"
+  ],
+  "tags": [
+    "AI Coding Assistants & Agents",
+    "AI SDLC",
+    "Software Factory",
+    "Approval Gates",
+    "DevOps"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-19",
+  "releaseDate": "2026-12-18",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-18",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-19"
+},
+{
+  "id": "openqodex",
+  "name": "OpenQodex",
+  "slug": "openqodex",
+  "description": "Open-source AI code review that runs a separate reviewer on your own Claude Code or Codex subscription before you push, plus PR review in CI or via a hosted GitHub App.",
+  "category": "Code Review, Debugging & Code Quality",
+  "subcategory": "Open-source pre-push AI code review on your own subscription",
+  "website": "https://openqodex.com",
+  "github": "https://github.com/openqodex/openqodex",
+  "logo": "https://www.google.com/s2/favicons?domain=openqodex.com&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": true,
+  "platform": [
+    "CLI",
+    "Web",
+    "Self-hosted"
+  ],
+  "useCases": [
+    "Review an agent-written change with a fresh reviewer that has no memory of the session, before pushing",
+    "Run deterministic secret, security, dependency and lint scanners only on the lines you changed",
+    "Add hosted PR review comments and checks without paying a second AI subscription"
+  ],
+  "features": [
+    "Launched on Product Hunt 2026-12-18 (#7 at the 6:15 PM Pacific standings); the open-source repo (Apache-2.0, created 2026-10-02) had about 1,659 stars when checked 2026-12-19",
+    "Install locally with npx openqodex init (Node 22+, git); works in Claude Code, Codex, Cursor, Cline and Goose, and reviews PRs through a GitHub Action in your own CI",
+    "22 built-in scanners run first with no AI; findings stay on changed lines, and when one reviewer hits a usage limit the next in your list takes over; a code graph maps the codebase for your agent",
+    "Pricing checked 2026-12-19 on the official site: open source $0 with no account and no code collected locally; hosted GitHub App free for 20 PRs/month for one developer, or 200/month free when you connect your own subscription or key, then $99/month for the team, model usage billed separately",
+    "Caveats: pre-1.0, so commands and config can change between minor releases; the 63.1% bug-catch figure versus Greptile and CodeRabbit is the vendor's own benchmark on 50 open-source PRs"
+  ],
+  "alternatives": [
+    "CodeRabbit",
+    "Greptile",
+    "Graphite"
+  ],
+  "tags": [
+    "Code Review, Debugging & Code Quality",
+    "Code Review",
+    "Open Source",
+    "Claude Code",
+    "Codex"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-19",
+  "releaseDate": "2026-12-18",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-18",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-19"
+},
+{
+  "id": "dex",
+  "name": "Dex",
+  "slug": "dex",
+  "description": "Agent-native analytics engine that lets your coding agent explore a warehouse, build dbt models and semantic layers, and maintain them as schemas change, now with Dagster orchestration.",
+  "category": "Data Analytics & BI",
+  "subcategory": "Agent-native analytics engineering with Dagster orchestration",
+  "website": "https://trydex.ai",
+  "github": "https://github.com/exmergo/dex",
+  "logo": "https://www.google.com/s2/favicons?domain=trydex.ai&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": true,
+  "platform": [
+    "CLI",
+    "Self-hosted"
+  ],
+  "useCases": [
+    "Let Claude Code or Codex build and maintain dbt models and a semantic layer over your warehouse",
+    "Ship analytics pipelines to production as scheduled Dagster pipelines and checks you host yourself",
+    "Detect schema drift on demand and keep models in sync without routing data through a vendor"
+  ],
+  "features": [
+    "Dex Orchestration launched on Product Hunt 2026-12-18 (#8 at the 6:15 PM Pacific standings): agents ship analytics to production as self-hosted Dagster pipelines on your own data platform",
+    "Full explore, transform, maintain loop with a cost guard on every connector; install with npx skills add exmergo/dex, the Claude Code plugin, or pip install exmergo-dex-core with warehouse extras (DuckDB, Snowflake, BigQuery, Databricks, Redshift, Postgres, ClickHouse, Trino)",
+    "Read-only against your data, sends nothing to Exmergo per the official docs, and needs uv on PATH plus an agent with a local shell; Python 3.11 to 3.14",
+    "Pricing checked 2026-12-19 on the official site: Dex free forever under Apache-2.0 including Dex Orchestration on your own Dagster, no account or card; Dex Enterprise custom, forward-deployed in your CI with draft-PR fixes",
+    "Caveats: Dagster is the only supported orchestrator today, and Dex Enterprise is not yet generally available — it is in development with a small group of design partners"
+  ],
+  "alternatives": [
+    "Dagster",
+    "Prefect",
+    "Cube"
+  ],
+  "tags": [
+    "Data Analytics & BI",
+    "Analytics Engineering",
+    "dbt",
+    "Dagster",
+    "Open Source",
+    "AI Agents"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-19",
+  "releaseDate": "2026-12-18",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-18",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-19"
+},
+{
+  "id": "swytchcode",
+  "name": "Swytchcode",
+  "slug": "swytchcode",
+  "description": "Production runtime for agent API calls: every call passes allow/deny/approval policies, schema validation and credential injection before it executes, with a full audit log.",
+  "category": "AI Agent Frameworks",
+  "subcategory": "Policy-governed runtime for agent API calls",
+  "website": "https://www.swytchcode.com",
+  "github": "https://github.com/swytchcodehq/swytchcode-examples",
+  "logo": "https://www.google.com/s2/favicons?domain=swytchcode.com&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": false,
+  "platform": [
+    "Web",
+    "CLI",
+    "API"
+  ],
+  "useCases": [
+    "Stop an agent from making destructive API calls like deletes or large refunds without human approval",
+    "Give any agent framework one governed way to call production APIs, with credentials kept out of model context",
+    "Audit every agent API call and policy decision, including what was refused"
+  ],
+  "features": [
+    "Swytchcode Agent Policies launched on Product Hunt 2026-12-18 (#10 at the 6:15 PM Pacific standings): control how AI agents access and execute APIs",
+    "Policies live in a reviewable policies.json (allow, deny or require approval, with rules on actual arguments); each call is allowlist-checked, schema-validated, retried only when writes carry an idempotency key, and logged; setup is one skills.md file or npx swytchcode",
+    "Works with any agent framework via MCP context plus CLI execution, no per-service SDK; bring your own OpenAPI or Postman manifest for APIs not in the catalog",
+    "Pricing checked 2026-12-19 on the official site: Free 1,000 live executions/month, no card, allow/deny rules; Pro $29/month or $290/year for 10,000; Business $149/month or $1,490/year for 1,000,000 with approval workflows and 5 seats; Enterprise custom in your own AWS, Azure or GCP account",
+    "Caveats: approval workflows start on Business, the core runtime is hosted/closed (the linked GitHub org holds examples and SDKs), and dry runs are free but every live execution counts, including CI and end-user calls"
+  ],
+  "alternatives": [
+    "Composio",
+    "Pipedream",
+    "LangGraph"
+  ],
+  "tags": [
+    "AI Agent Frameworks",
+    "Agent Governance",
+    "API Runtime",
+    "Policies",
+    "MCP"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-19",
+  "releaseDate": "2026-12-18",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-18",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-19"
+},
+{
   "id": "paradev",
   "name": "Paradev",
   "slug": "paradev",
