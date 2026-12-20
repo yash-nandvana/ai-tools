@@ -1,6 +1,68 @@
 // Master directory of all 1253 deduplicated open-source GitHub repositories
 export const repositoriesData = [
 {
+  "id": "marcin-titkin-dynamic-engram-engine",
+  "name": "dynamic-engram-engine",
+  "owner": "marcin-titkin",
+  "fullName": "marcin-titkin/dynamic-engram-engine",
+  "slug": "marcin-titkin-dynamic-engram-engine",
+  "description": "Offline, zero-dependency C++20 MoE + Engram inference engine that runs 35B-57B models on 6-10 W edge CPUs like the Intel N100, with NVMe-streamed experts and zero swap.",
+  "category": "Local AI, Model Weights, Quantization & Inference Engines",
+  "subcategory": "Offline MoE + Engram inference for low-TDP edge CPUs",
+  "language": "C++",
+  "languageColor": "#f34b7d",
+  "stars": 100,
+  "forks": 23,
+  "license": "Apache-2.0",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-19",
+  "githubUrl": "https://github.com/marcin-titkin/dynamic-engram-engine",
+  "documentation": "https://dee.titkin.com",
+  "installCommand": "git clone https://github.com/marcin-titkin/dynamic-engram-engine.git && cd dynamic-engram-engine && ./ui/setup_and_build.sh",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Created 2026-12-18; 100 stars / 23 forks when checked 2026-12-19, Apache-2.0, pure C++20 with OpenMP and pthreads and no external ML frameworks",
+    "Executes Qwen4-35B-A3B (57B total with a 20.5B static Engram table) entirely offline on an Intel N100 mini-PC: exact K=8 MoE routing, hot experts pinned in RAM, cold experts streamed from NVMe via io_uring, 0 MiB process swap in the author's measurements",
+    "Dynamic User-Engram ingests local documents (.txt, .md, .pdf, .docx, .odt, .epub, .csv) as a persistent knowledge base without a separate embedding model; QSA KV splicing and suffix-automaton speculation are built in",
+    "Author-measured on the N100: about 7.3 tok/s mean sustained decode in the best thermal profile, with full methodology and caveats in BENCHMARK.md — treat all performance figures as author-reported, not independently verified",
+    "Caveats: Linux x86_64 only, needs AVX2/FMA3/AVX-VNNI/F16C, 16 GB RAM and about 54 GB of fast NVMe; model weights are not included, and sustained load thermally throttles the test machine"
+  ],
+  "useCases": [
+    "Run a large MoE model fully offline on a low-power mini-PC with no cloud and no swap",
+    "Build a local document knowledge base that the model can draw on without an embedding service",
+    "Study NVMe-streamed expert paging and Engram memory techniques for edge inference"
+  ],
+  "gettingStarted": "On Linux x86_64 with AVX2/AVX-VNNI, install build-essential and cmake, clone the repo, run ./ui/setup_and_build.sh, download the Qwen4-35B-A3B GGUF and Engram files from Hugging Face (about 44 GB), build the one-time tiered cache, then start ./ui/start_engram_cli.sh.",
+  "dependencies": [
+    "Linux x86_64",
+    "C++20 compiler (GCC 12+ / Clang 16+)",
+    "CMake 3.20+",
+    "16 GB RAM",
+    "Fast NVMe SSD"
+  ],
+  "alternatives": [
+    "llama.cpp",
+    "Ollama",
+    "LM Studio"
+  ],
+  "tags": [
+    "C++",
+    "Local AI",
+    "MoE",
+    "Edge Inference",
+    "Offline",
+    "Open Source"
+  ],
+  "releaseDate": "2026-12-18",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-18",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-19"
+},
+{
   "id": "naklecha-caramel-2",
   "name": "caramel-2",
   "owner": "naklecha",
