@@ -1,5 +1,218 @@
 export const masterToolsData = [
 {
+  "alternatives": [
+    "LangSmith",
+    "Agnost AI",
+    "Agentrail"
+  ],
+  "category": "AI Evaluation & Observability",
+  "description": "Compliance database for AI agents in regulated industries: every decision is linked to its cause, checksummed and hash-chained so an auditor can verify no record was changed.",
+  "featured": false,
+  "features": [
+    "Product Hunt 2026-12-20 #1 of the day: an open-source database built for AI agents in regulated industries, with audit trails by default",
+    "Records each agent step as an event linked to its cause, with SHA-256 checksums and a per-agent hash chain; why, time-travel, behaviour-change reports, retention and erasure with a verifiable tombstone",
+    "Pricing checked 2026-12-21: self-hosting is free and open source under AGPL-3.0 (MCP server MIT) for one agent with one API key via Docker Compose on Postgres; managed cloud in AWS Frankfurt lists Pro at 29 euros/month and Team at 69 euros/month, Enterprise VPC by contract",
+    "Python and TypeScript SDKs plus an MCP server, so agents can record events and check their own history over MCP",
+    "Caveats: it does not wrap your model calls, so what you do not log cannot be reconstructed; commercial embedding of the AGPL core needs legal review, and multi-agent fleets are a cloud/Enterprise feature"
+  ],
+  "github": "https://github.com/ZIZKA-AI-SL/ZizkaDB",
+  "id": "zizkadb",
+  "image": null,
+  "lastSyncedDate": "2026-12-21",
+  "lastVerified": "2026-12-21",
+  "launchDate": "2026-12-20",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "logo": "https://www.google.com/s2/favicons?domain=db.zizka.ai&sz=128",
+  "name": "ZizkaDB",
+  "openSource": true,
+  "platform": [
+    "Web",
+    "Cloud",
+    "Self-hosted"
+  ],
+  "pricing": "Freemium",
+  "releaseDate": "2026-12-20",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "zizkadb",
+  "status": "verified",
+  "subcategory": "Tamper-evident agent audit database",
+  "tags": [
+    "AI Evaluation & Observability",
+    "Agent Audit Trail",
+    "Compliance",
+    "MCP",
+    "Open Source"
+  ],
+  "trending": true,
+  "useCases": [
+    "Keep EU AI Act, DORA and GDPR record-keeping for agents in finance, insurance or healthcare",
+    "Answer why an agent made a decision and what it knew at a past time, from causal lineage",
+    "Export an evidence pack an auditor can verify without trusting your logs"
+  ],
+  "website": "https://db.zizka.ai"
+},
+{
+  "alternatives": [
+    "OpenNext",
+    "Vercel",
+    "Cloudflare Workers"
+  ],
+  "category": "DevOps & Cloud Infrastructure",
+  "description": "Open-source Next.js runtime for Cloudflare Workers: move a Next.js app off Vercel to your own Cloudflare account, or a plain Node server, without changing app code.",
+  "featured": false,
+  "features": [
+    "Product Hunt 2026-12-20 #3 of the day, from the Arkor team: an open-source Next.js runtime for Cloudflare Workers",
+    "Uses Next.js's official Adapter API to take routes and prerendered pages directly from your own next build, writing a self-contained .arkor deployment bundle; no fork of Next.js and no app-code changes",
+    "Pricing checked 2026-12-21 on the official docs: open source, dual-licensed MIT or Apache-2.0; creating, running and building needs no account, while deploying to Cloudflare requires a Workers Paid account",
+    "Docs checked 2026-12-21 show the 0.6 line: Node.js 24.10 or later, Next.js 16.2-16.5 with Turbopack, and a local dev front door with a health endpoint",
+    "Caveats: pre-1.0, so expect breaking changes; teams on Next.js older than 16.2 are out, and Cloudflare deploy costs are billed by Cloudflare on top"
+  ],
+  "github": null,
+  "id": "upwind",
+  "image": null,
+  "lastSyncedDate": "2026-12-21",
+  "lastVerified": "2026-12-21",
+  "launchDate": "2026-12-20",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "logo": "https://www.google.com/s2/favicons?domain=stayingupwind.com&sz=128",
+  "name": "Upwind",
+  "openSource": true,
+  "platform": [
+    "Web",
+    "Cloud",
+    "CLI"
+  ],
+  "pricing": "Open Source",
+  "releaseDate": "2026-12-20",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "upwind",
+  "status": "verified",
+  "subcategory": "Next.js runtime for Cloudflare Workers",
+  "tags": [
+    "DevOps & Cloud Infrastructure",
+    "Next.js",
+    "Cloudflare Workers",
+    "Self-hosted",
+    "Open Source"
+  ],
+  "trending": true,
+  "useCases": [
+    "Run a Next.js 16 app on Cloudflare Workers while keeping Turbopack, Cache Components and Server Actions",
+    "Self-host the same build as a plain Node.js server instead of a managed platform",
+    "Leave a managed Next.js host without rewriting pages or forking Next.js"
+  ],
+  "website": "https://www.stayingupwind.com"
+},
+{
+  "alternatives": [
+    "Helmo",
+    "Conductor",
+    "cmux"
+  ],
+  "category": "AI Coding Assistants & Agents",
+  "description": "Your AI coding agents in the Mac notch: see when Claude Code, Codex, OpenCode or pi finish or need you, answer from the notch, and jump back to the exact session.",
+  "featured": false,
+  "features": [
+    "Product Hunt 2026-12-20 top launch: your AI coding agents, in the Mac notch",
+    "Native Swift app that lives behind the notch (other displays get a small top-centre tab), shows what Claude Code, Codex, OpenCode and pi did, and lets you answer or jump to the exact app, terminal tab or pane",
+    "Pricing checked 2026-12-21 on the official site: free and open source under the MIT license, local-only with no account; signed and notarized, and it updates itself",
+    "GitHub checked 2026-12-21: asafofer/perch, Swift, MIT, 50 stars / 8 forks, updated 2026-12-20",
+    "Caveats: Apple silicon Macs on macOS 15 or later only, so Intel Macs, Windows and Linux are excluded; it reads the session files your agents already keep, so unsupported agents are invisible"
+  ],
+  "github": "https://github.com/asafofer/perch",
+  "id": "perch",
+  "image": null,
+  "lastSyncedDate": "2026-12-21",
+  "lastVerified": "2026-12-21",
+  "launchDate": "2026-12-20",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "logo": "https://www.google.com/s2/favicons?domain=perchapp.dev&sz=128",
+  "name": "Perch",
+  "openSource": true,
+  "platform": [
+    "Desktop"
+  ],
+  "pricing": "Free",
+  "releaseDate": "2026-12-20",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "perch",
+  "status": "verified",
+  "subcategory": "Mac notch monitor for coding agents",
+  "tags": [
+    "AI Coding Assistants & Agents",
+    "macOS",
+    "Coding Agents",
+    "Notch",
+    "Open Source"
+  ],
+  "trending": true,
+  "useCases": [
+    "Notice the moment one of several parallel coding agents finishes or waits for an answer",
+    "Allow or deny an agent command without switching windows to find its session",
+    "Return after a break and see what each agent did and what is waiting for you"
+  ],
+  "website": "https://perchapp.dev"
+},
+{
+  "alternatives": [
+    "CodeRabbit",
+    "Greptile",
+    "Cursor Bugbot"
+  ],
+  "category": "Code Review, Debugging & Code Quality",
+  "description": "AI code review with your own models and cloud: Rocky reviews GitHub pull requests, runs the app in a sandbox, and verifies changes in a real browser.",
+  "featured": false,
+  "features": [
+    "Featured on Product Hunt 2026-12-20: AI code review with your own models and cloud, by Versive",
+    "Choose the review engine (Claude Code, OpenAI Codex, or 16 providers through pi, including a custom HTTPS endpoint), bring your own API key or use prepaid credits, and run sandboxes on Rocky-managed infrastructure or your own cloud",
+    "Pricing checked 2026-12-21 on the official site: Rocky Managed starts at $0/user plus prepaid credits (tokens at provider rates + 20% markup, managed Fly VMs $0.01/min); bring-your-own-keys-and-cloud is $299/user/month, or $199/user/month billed annually, with unlimited reviews and no token markup",
+    "Beyond the diff: fast diff-only reviews first, then lint, type-check, tests and browser verification in a fresh ephemeral sandbox, with inline comments, suggested patches, screenshots and video as evidence",
+    "Caveats: premium pricing on the BYO plan, model and compute bills still come from your providers, the full sandbox flow needs a verified setup per repository, and homepage example reviews are illustrative"
+  ],
+  "github": null,
+  "id": "rocky",
+  "image": null,
+  "lastSyncedDate": "2026-12-21",
+  "lastVerified": "2026-12-21",
+  "launchDate": "2026-12-20",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "logo": "https://www.google.com/s2/favicons?domain=rocky.getversive.com&sz=128",
+  "name": "Rocky",
+  "openSource": false,
+  "platform": [
+    "Web",
+    "Cloud"
+  ],
+  "pricing": "Freemium",
+  "releaseDate": "2026-12-20",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "rocky",
+  "status": "verified",
+  "subcategory": "BYO-model AI pull request review",
+  "tags": [
+    "Code Review, Debugging & Code Quality",
+    "AI Code Review",
+    "Pull Requests",
+    "BYOK",
+    "Freemium"
+  ],
+  "trending": true,
+  "useCases": [
+    "Review a growing pull request volume without paying another layer of inference markup",
+    "Catch behaviour bugs a diff review waves through by running the app and checking it in Chromium",
+    "Keep review sandboxes inside your own AWS, Google Cloud, Azure or Fly.io account"
+  ],
+  "website": "https://rocky.getversive.com"
+},
+{
   "id": "polystatus",
   "name": "Polystatus",
   "slug": "polystatus",
