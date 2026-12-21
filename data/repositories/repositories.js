@@ -1,6 +1,63 @@
 // Master directory of all 1253 deduplicated open-source GitHub repositories
 export const repositoriesData = [
 {
+  "alternatives": [
+    "Conductor",
+    "Cursor",
+    "Devin"
+  ],
+  "category": "AI Coding Agents",
+  "dependencies": [
+    "Node.js 24"
+  ],
+  "description": "Open-source Slack-style workspace for engineers and coding agents: a Chief of Staff agent coordinates parallel Claude Code and Codex work, and only what needs you lands in your inbox.",
+  "documentation": "https://vespin.dev",
+  "features": [
+    "Show HN 2026-12-20: a Slack-style workspace for coding agents, open source under Apache-2.0, hosted version free for now and self-hostable",
+    "Every user gets a persistent Chief of Staff agent that coordinates work, delegates to Manager agents that own an area of the codebase, and posts to your inbox only when a decision, to-do or review is needed",
+    "Each task gets its own agent, branch and pull request in a cloud sandbox (or your own host); agents create sub-tasks, start other agents, message each other and fix failing checks",
+    "GitHub checked 2026-12-21: ReviewStage/vespin, TypeScript, Apache-2.0, 105 stars / 11 forks, updated 2026-12-21; bring your own Claude, Codex, Gemini or Cursor plan or API key",
+    "Caveats: early and fast-moving with near-daily releases, hosted pricing is free-for-now rather than a published plan, and agent usage still bills to your own subscriptions or keys"
+  ],
+  "forks": 11,
+  "fullName": "ReviewStage/vespin",
+  "gettingStarted": "Use the hosted web app at vespin.dev or fork and self-host the Apache-2.0 repo; connect GitHub and bring your own Claude Code, Codex, Gemini or Cursor plan or API key.",
+  "githubUrl": "https://github.com/ReviewStage/vespin",
+  "id": "reviewstage-vespin",
+  "installCommand": null,
+  "language": "TypeScript",
+  "languageColor": "#3178c6",
+  "lastSyncedDate": "2026-12-21",
+  "lastUpdated": "2026-12-21",
+  "latestRelease": null,
+  "launchDate": "2026-12-20",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "Apache-2.0",
+  "name": "vespin",
+  "openSource": true,
+  "owner": "ReviewStage",
+  "releaseDate": "2026-12-20",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "reviewstage-vespin",
+  "stars": 105,
+  "subcategory": "Slack-style workspace for coding agents",
+  "tags": [
+    "AI Coding Agents",
+    "Agent Workspace",
+    "Inbox",
+    "TypeScript",
+    "Apache-2.0"
+  ],
+  "trending": true,
+  "useCases": [
+    "Run many coding agents in parallel without juggling a sidebar of chat transcripts",
+    "Split a large change into small incremental pull requests and review them in one inbox",
+    "Set automations on schedules, GitHub or Sentry events and have agents dispatch the fix"
+  ]
+},
+{
   "id": "tt-a1i-html-canvas",
   "name": "html-canvas",
   "owner": "tt-a1i",
