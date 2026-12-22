@@ -1,6 +1,65 @@
 // Master directory of all 1253 deduplicated open-source GitHub repositories
 export const repositoriesData = [
 {
+  "id": "n8n-io-werk",
+  "name": "werk",
+  "owner": "n8n-io",
+  "fullName": "n8n-io/werk",
+  "slug": "n8n-io-werk",
+  "description": "Open-source agent workspace from n8n Labs with its own harness and autonomous bots: run agents, hand recurring work to bots and review diagrams, prototypes and code visually.",
+  "category": "AI Coding Agents",
+  "subcategory": "Visual agent workspace with autonomous bots",
+  "language": "TypeScript",
+  "languageColor": "#3178c6",
+  "stars": 262,
+  "forks": 17,
+  "license": "Apache-2.0",
+  "latestRelease": null,
+  "lastUpdated": "2026-12-22",
+  "githubUrl": "https://github.com/n8n-io/werk",
+  "documentation": "https://github.com/n8n-io/werk",
+  "installCommand": "Download the macOS installer from https://github.com/n8n-io/werk/releases/latest/download/n8n-Werk-mac.dmg",
+  "openSource": true,
+  "trending": true,
+  "features": [
+    "Show HN 2026-12-21; repo created 2026-12-10, 262 stars / 17 forks when checked 2026-12-22, TypeScript, Apache-2.0",
+    "Research preview from n8n Labs for Apple Silicon macOS 12 or later; n8n says 60+ people inside the company use it daily and there is no hosted or team version yet",
+    "Any model or provider: Anthropic and OpenAI plans or APIs, Gemini, local models, or catalog providers; ChatGPT and Claude subscriptions can be used",
+    "Agents render interactive diagrams, architecture maps and clickable prototypes in-thread; worktrees are first-class, changes package into a guided code-review walkthrough, and bots run on triggers or routines",
+    "MCP servers (Linear, Slack, Notion, Google Workspace and more) and task integrations (Linear, Notion, Todoist); usage data collection can be turned off in Settings",
+    "Caveats: early research preview with rough edges, Mac-only for now, and its Terminal Bench / Harness Bench claims are the vendor's own"
+  ],
+  "useCases": [
+    "Run coding agents in a visual workspace and comment directly on the diagrams and prototypes they produce",
+    "Hand recurring work to autonomous bots on triggers or routines",
+    "Review agent changes as a structured walkthrough instead of raw git hunks"
+  ],
+  "gettingStarted": "On an Apple Silicon Mac with macOS 12 or later, download the latest installer from the GitHub releases page, drag n8n Werk into Applications, connect a model provider, and optionally import from existing agent tools.",
+  "dependencies": [
+    "macOS 12+ (Apple Silicon)",
+    "A model provider account or local model"
+  ],
+  "alternatives": [
+    "Claude Code",
+    "Codex",
+    "Orca"
+  ],
+  "tags": [
+    "AI Coding Agents",
+    "Agent Workspace",
+    "Autonomous Bots",
+    "MCP",
+    "Apache-2.0"
+  ],
+  "releaseDate": "2026-12-10",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-21",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-22"
+},
+{
   "id": "tt-a1i-html-canvas",
   "name": "html-canvas",
   "owner": "tt-a1i",
