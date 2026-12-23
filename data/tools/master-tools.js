@@ -1,5 +1,107 @@
 export const masterToolsData = [
 {
+  "alternatives": [
+    "Coolify",
+    "Dokploy",
+    "Railway"
+  ],
+  "category": "DevOps & Cloud Infrastructure",
+  "description": "Deployment platform that deploys your GitHub repo to your own Ubuntu VPS with systemd and Caddy, no Docker, with a JSON CLI your coding agent can drive.",
+  "featured": false,
+  "features": [
+    "Product Hunt 2026-12-22 launch ('Text a bug, get a pull request'); official site checked 2026-12-23",
+    "Push-to-deploy with health checks, last-3-release rollback without rebuild, isolated staging with its own database, daily backups and email alerts",
+    "Runs Django, Rails, Laravel, Node, Go, Next.js and more with Postgres, MariaDB, Redis and other databases on your server; workers and cron included",
+    "Pricing checked 2026-12-23 on deploywithox.com: Free $0 for one project (staging/previews do not count, no card); ox Pro $10/month or $80/year for every project on every server; you pay your VPS provider separately; AI PR testing is prepaid credit",
+    "Caveats: beta, built solo, no uptime promise yet; needs a fresh Ubuntu 26.04 server with 1 GB+ RAM; team invites not built yet; not OX Security or OX App Suite"
+  ],
+  "github": null,
+  "id": "ox",
+  "image": null,
+  "lastSyncedDate": "2026-12-23",
+  "lastVerified": "2026-12-23",
+  "launchDate": "2026-12-22",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "logo": "https://www.google.com/s2/favicons?domain=deploywithox.com&sz=128",
+  "name": "ox",
+  "openSource": false,
+  "platform": [
+    "Web",
+    "CLI",
+    "Linux"
+  ],
+  "pricing": "Freemium",
+  "slug": "ox",
+  "status": "verified",
+  "subcategory": "Deploy to your own VPS, agent-friendly CLI",
+  "tags": [
+    "DevOps & Cloud Infrastructure",
+    "Deployment",
+    "VPS",
+    "CLI",
+    "Freemium"
+  ],
+  "trending": true,
+  "useCases": [
+    "Deploy a GitHub repo to a fresh Ubuntu 26.04 VPS on every push, with staging, previews and automatic HTTPS",
+    "Let Claude Code or Cursor read logs, check a release or roll back through the JSON CLI",
+    "Keep root access and plain systemd services so apps keep running if ox goes away"
+  ],
+  "website": "https://deploywithox.com"
+},
+{
+  "alternatives": [
+    "Magic UI",
+    "Aceternity UI",
+    "React Bits"
+  ],
+  "category": "AI UI/UX & Frontend Design",
+  "description": "Animated React components, website sections and templates for React, Next.js, Astro and HTML, installable by copy, CLI, AI prompt or MCP so agents install the real files.",
+  "featured": false,
+  "features": [
+    "Product Hunt launch 2026-12-22; official pricing page checked 2026-12-23",
+    "Library of animated sections, templates, apps, components and backgrounds for React, Next.js, Astro and HTML; fresh items added weekly",
+    "Install by website copy, CLI or AI prompt, plus a MotionUIKit MCP server on every plan including Free",
+    "Pricing checked 2026-12-23 on motionuikit.io/pricing: Free $0 forever (3 components, 3 sections, 1 template per day); launch pricing for first 200 sales: 3 Months $69/quarter, 1 Year $99/year, Lifetime $199 one-time, rising after 200 sales; commercial license included on paid plans",
+    "Caveats: daily copy limits on Free and subscription tiers (Lifetime unlimited); you may not resell or redistribute the components as a UI kit"
+  ],
+  "github": null,
+  "id": "motionuikit",
+  "image": null,
+  "lastSyncedDate": "2026-12-23",
+  "lastVerified": "2026-12-23",
+  "launchDate": "2026-12-22",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "logo": "https://www.google.com/s2/favicons?domain=motionuikit.io&sz=128",
+  "name": "MotionUIKit",
+  "openSource": false,
+  "platform": [
+    "Web",
+    "CLI",
+    "MCP"
+  ],
+  "pricing": "Freemium",
+  "slug": "motionuikit",
+  "status": "verified",
+  "subcategory": "Animated React UI kit with MCP install",
+  "tags": [
+    "AI UI/UX & Frontend Design",
+    "React Components",
+    "MCP",
+    "Templates",
+    "Freemium"
+  ],
+  "trending": true,
+  "useCases": [
+    "Preview moving sections and templates before installing the real files into a vibe-coded site",
+    "Give Lovable, v0, Bolt, Cursor or another AI editor the MCP server or one-click prompt instead of asking it to rebuild motion from scratch",
+    "Ship landing pages with cinematic sections without hand-coding animation and polish"
+  ],
+  "website": "https://motionuikit.io"
+},
+{
   "id": "elyx",
   "name": "Elyx",
   "slug": "elyx",
