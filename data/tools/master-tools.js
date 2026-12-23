@@ -1,5 +1,218 @@
 export const masterToolsData = [
 {
+  "id": "elyx",
+  "name": "Elyx",
+  "slug": "elyx",
+  "description": "Design editor where every screen is a readable .elyx plain-text file in your Git repo next to your code, editable by hand or by any AI agent through a free CLI.",
+  "category": "AI UI/UX & Frontend Design",
+  "subcategory": "Git-native design files for agents",
+  "website": "https://elyx.design",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=elyx.design&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": false,
+  "platform": [
+    "macOS",
+    "Windows",
+    "Linux",
+    "CLI"
+  ],
+  "useCases": [
+    "Keep design and code in one repo so agents see both and diffs show design changes",
+    "Let Claude Code, Codex or another agent edit screens through the free CLI",
+    "Explore several layout directions with multiple Jets on one canvas (Pro)"
+  ],
+  "features": [
+    "Featured on Product Hunt 2026-12-21; left beta 2026-12-17, from the Sketch co-founders' team",
+    "Editor with layer list, inspector, stack/grid layouts, tokens and real React components on the canvas; designs are documented plain text, not exported JSON",
+    "Free CLI and Claude Code/Codex plugins let any agent read, write, lint, inspect and render designs, using your existing model subscriptions with no Elyx AI subscription in between",
+    "Pricing checked 2026-12-22 on elyx.design: Free 0 euros (editor, CLI, plugins, React components); Pro 20 euros per seat/month adds multiple Jets, share links, commenting and Git worktrees; taxes may apply",
+    "Caveats: real-time collaboration, scheduling and extensions are listed as coming soon to Pro; agent provider costs and limits still apply"
+  ],
+  "alternatives": [
+    "Figma",
+    "Paper",
+    "pen.dev"
+  ],
+  "tags": [
+    "AI UI/UX & Frontend Design",
+    "Design in Git",
+    "Coding Agents",
+    "CLI",
+    "Freemium"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-22",
+  "releaseDate": "2026-12-17",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-21",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-22"
+},
+{
+  "id": "cape",
+  "name": "Cape",
+  "slug": "cape",
+  "description": "Native macOS design canvas written in Rust where humans and coding agents co-edit real HTML and CSS frames over MCP, with local files free and unlimited.",
+  "category": "AI UI/UX & Frontend Design",
+  "subcategory": "Agent design canvas with HTML/CSS frames",
+  "website": "https://cape.so",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=cape.so&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": false,
+  "platform": [
+    "macOS"
+  ],
+  "useCases": [
+    "Ask Claude Code, Cursor or Codex for three screen versions side by side, then pin comments where a change is wanted",
+    "Select a frame and have your agent build it with your own components",
+    "Keep design projects as local HTML/CSS folders on your Mac with no account"
+  ],
+  "features": [
+    "Product Hunt 2026-12-21 launch from the HeroUI team; beta v0.3.11, 51.0 MB, requires macOS 26 or later",
+    "Designs live on your Mac as HTML and CSS; local files and local MCP calls are free and unlimited, no Cape account needed",
+    "Pricing checked 2026-12-22 on cape.so: free forever locally; Cape Pro $10/month per editor adds cross-Mac sync, team editing and image/SVG generation credits",
+    "Vendor benchmarks claim faster, lower-token agent design runs than Figma and Paper; treat those as first-party measurements, not independent results",
+    "Caveats: beta software, macOS 26+ only, and team/design-system primitives are still maturing"
+  ],
+  "alternatives": [
+    "Figma",
+    "Paper",
+    "Elyx"
+  ],
+  "tags": [
+    "AI UI/UX & Frontend Design",
+    "Design Canvas",
+    "MCP",
+    "macOS",
+    "Freemium"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-22",
+  "launchDate": "2026-12-21",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-22"
+},
+{
+  "id": "tembo-bots",
+  "name": "Tembo Bots",
+  "slug": "tembo-bots",
+  "description": "AI teammates you hire for a whole job such as QA or on-call: a Bot plans the work, runs coding-agent sessions in cloud sandboxes, checks results and reports back.",
+  "category": "AI Coding Assistants & Agents",
+  "subcategory": "AI teammates for ongoing engineering jobs",
+  "website": "https://www.tembo.io",
+  "github": null,
+  "logo": "https://www.google.com/s2/favicons?domain=tembo.io&sz=128",
+  "image": null,
+  "pricing": "Paid",
+  "openSource": false,
+  "platform": [
+    "Web",
+    "Cloud",
+    "Slack",
+    "Desktop",
+    "iOS"
+  ],
+  "useCases": [
+    "Give QA, on-call triage, migrations or docs upkeep to a Bot instead of babysitting single prompts",
+    "Wake a Bot on a schedule, a new pull request or a Sentry issue",
+    "Run Claude Code, Codex, Cursor, OpenCode or Pi sessions under one manager with memory"
+  ],
+  "features": [
+    "Product Hunt 2026-12-21 launch; Bots rolled out to Tembo Cloud users in December 2026 with templates such as QA Engineer, On-Call Engineer, Product Engineer and Technical Writer",
+    "Bots do not edit code directly: they plan multi-PR work, spin up cloud sandboxes, monitor sessions through review and persist team feedback in memory",
+    "Each Bot can have its own Slack app identity and escalates with multiple-choice questions only when a human decision is needed",
+    "Pricing checked 2026-12-22 on tembo.io: 7-day free trial of Max (card required, renews at $200/month); Pro $60/month includes $90 usage, up to 5 users; Max $200/month includes $400 usage, up to 10 users; Enterprise custom",
+    "Caveats: paid only after the trial, usage and cloud compute draw from one allowance, and autonomous multi-PR work still depends on reliable CI and test coverage"
+  ],
+  "alternatives": [
+    "Devin",
+    "Cursor",
+    "CodeRabbit"
+  ],
+  "tags": [
+    "AI Coding Assistants & Agents",
+    "AI Teammates",
+    "QA",
+    "On-Call",
+    "Paid"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-22",
+  "launchDate": "2026-12-21",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-22"
+},
+{
+  "id": "openwaka",
+  "name": "OpenWaka",
+  "slug": "openwaka",
+  "description": "Open-source AI employee for a whole team: one shared Waka with team skills, docs, files and connected apps, reachable in web chat, Slack, WhatsApp, Telegram and iMessage.",
+  "category": "AI Agent Frameworks",
+  "subcategory": "Self-hosted team AI employee",
+  "website": "https://openwaka.com",
+  "github": "https://github.com/openwaka/openwaka",
+  "logo": "https://www.google.com/s2/favicons?domain=openwaka.com&sz=128",
+  "image": null,
+  "pricing": "Freemium",
+  "openSource": true,
+  "platform": [
+    "Web",
+    "Slack",
+    "WhatsApp",
+    "Telegram",
+    "Self-Hosted"
+  ],
+  "useCases": [
+    "Set up one AI coworker per team instead of one bot per person",
+    "Self-host on Vercel or Docker and bring your own model, database and storage",
+    "Connect apps and remote MCP servers so Waka can act in the tools your team already uses"
+  ],
+  "features": [
+    "Product Hunt 2026-12-21 launch as the open-source alternative to Viktor; GitHub openwaka/openwaka had 282 stars / 32 forks when checked 2026-12-22, TypeScript",
+    "Claims 1,700+ app integrations through OpenConnector and 6,000+ external data APIs; those routes need their own services and keys",
+    "Pricing checked 2026-12-22 on openwaka.com: hosted Free with up to 20,000 non-expiring starter credits for the first team; Team adds monthly shared credits; self-hosting has no license fee for one team",
+    "License is a modified Apache-2.0 (OpenWaka License): keep Waka branding and get a commercial license to host multiple teams in one deployment, so it is source-available rather than plain OSI open source",
+    "Caveats: production self-hosting is Vercel-focused, and model, hosting, app and data-API costs are extra"
+  ],
+  "alternatives": [
+    "Viktor",
+    "Slack",
+    "OpenClaw"
+  ],
+  "tags": [
+    "AI Agent Frameworks",
+    "AI Employee",
+    "Self-Hosted",
+    "MCP",
+    "Freemium"
+  ],
+  "status": "verified",
+  "featured": false,
+  "trending": true,
+  "lastVerified": "2026-12-22",
+  "releaseDate": "2026-12-14",
+  "releaseYear": "2026",
+  "releaseMonth": "2026-12",
+  "launchDate": "2026-12-21",
+  "launchYear": "2026",
+  "launchMonth": "2026-12",
+  "lastSyncedDate": "2026-12-22"
+},
+{
   "alternatives": [
     "LangSmith",
     "Agnost AI",
