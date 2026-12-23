@@ -1,6 +1,179 @@
 // Master directory of all 1253 deduplicated open-source GitHub repositories
 export const repositoriesData = [
 {
+  "alternatives": [
+    "OpenClaw",
+    "agent-browser",
+    "OmniParser"
+  ],
+  "category": "AI Agent Frameworks",
+  "dependencies": [
+    "Docker",
+    "A model provider account or local model",
+    "An isolated target machine or VM"
+  ],
+  "description": "NVIDIA Open Computer Agent: an experimental computer-use agent and CLI for desktop, browser and terminal workflows on isolated target machines, with controls enforced outside the model.",
+  "documentation": "https://github.com/NVIDIA/NOCA",
+  "features": [
+    "GitHub Trending 2026-12-23 (about +2,500 stars that day); 9,106 stars / 797 forks when checked 2026-12-23 via GitHub, Python, Apache-2.0; v0.0.1 released 2026-12-16, NVIDIA research post 2026-12-18",
+    "Go CLI creates and manages VMs and OpenShell agent sandboxes, routes model requests and monitors tasks; Python agent (Pydantic AI) runs inside the sandbox as ghcr.io/nvidia/noca",
+    "Desktop, browser and terminal controllers run on the target machine in separate credential domains, so filesystem, network and process limits are enforced by code the model cannot change",
+    "Vendor-reported OSWorld 1.0 result 88.1% full success with Claude Opus 5.5; NVIDIA's own numbers, not independently reproduced",
+    "Caveats: experimental research toolkit, not a commercial product; the agent still holds the target user account's full permissions; needs Docker and related tooling per the setup guides"
+  ],
+  "forks": 797,
+  "fullName": "NVIDIA/NOCA",
+  "gettingStarted": "Download the v0.0.1 CLI release for Linux or macOS from GitHub, follow the repo setup guides to provision a target machine and OpenShell sandbox, configure model routes, then start and monitor tasks with the noca CLI.",
+  "githubUrl": "https://github.com/NVIDIA/NOCA",
+  "id": "nvidia-noca",
+  "installCommand": "Download the v0.0.1 CLI from https://github.com/NVIDIA/NOCA/releases/tag/v0.0.1",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "lastSyncedDate": "2026-12-23",
+  "lastUpdated": "2026-12-23",
+  "latestRelease": "v0.0.1",
+  "launchDate": "2026-12-18",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "Apache-2.0",
+  "name": "NOCA",
+  "openSource": true,
+  "owner": "NVIDIA",
+  "releaseDate": "2026-12-16",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "nvidia-noca",
+  "stars": 9106,
+  "subcategory": "Secure computer-use agent research toolkit",
+  "tags": [
+    "AI Agent Frameworks",
+    "Computer Use",
+    "Sandbox",
+    "CLI",
+    "Apache-2.0"
+  ],
+  "trending": true,
+  "useCases": [
+    "Study secure computer use by agents across desktop apps, browsers and terminals",
+    "Run agents across multiple isolated desktops from one terminal",
+    "Evaluate computer-use agents with sandboxed, credential-separated targets"
+  ]
+},
+{
+  "alternatives": [
+    "HedgeDoc",
+    "Outline",
+    "Google Docs"
+  ],
+  "category": "Markdown Tools",
+  "dependencies": [
+    "Docker or a Linux/macOS host",
+    "SQLite or PostgreSQL 15+",
+    "A public HTTPS URL"
+  ],
+  "description": "Self-hosted Google Docs-style collaboration for Markdown: real-time co-editing, comments, suggest mode and approvals, with an MCP server so AI agents can only propose changes. One Rust binary.",
+  "documentation": "https://paraph.page",
+  "features": [
+    "Show HN 2026-12-22; 104 stars / 1 fork when checked 2026-12-23 via GitHub, Rust, AGPL-3.0; docs at paraph.page",
+    "One Rust binary serves the HTTP API, real-time WebSocket rooms, MCP endpoint and embedded web app; SQLite or PostgreSQL storage, multi-arch container at ghcr.io/mr-karan/paraph",
+    "Rich text (Tiptap/ProseMirror) and Markdown source (CodeMirror 6) modes share one Rust core via WASM, so browser and server accept exactly the same documents; Loro CRDT co-editing with presence and collaborative undo",
+    "Built-in MCP server: agents with a Suggest token read documents and propose tracked changes that a human must approve; they never edit directly",
+    "Caveats: single stateful process with in-memory rooms, so no horizontal scaling; self-hosting needs a public HTTPS URL for OIDC, share links and MCP"
+  ],
+  "forks": 1,
+  "fullName": "mr-karan/paraph",
+  "gettingStarted": "Clone mr-karan/paraph, create deploy/.env with your public URL and admin email, then start the SQLite Compose template; or download a release binary for Linux/macOS and run paraph serve behind an HTTPS reverse proxy.",
+  "githubUrl": "https://github.com/mr-karan/paraph",
+  "id": "mr-karan-paraph",
+  "installCommand": "docker compose --env-file deploy/.env -f deploy/docker-compose.sqlite.yml up -d",
+  "language": "Rust",
+  "languageColor": "#dea584",
+  "lastSyncedDate": "2026-12-23",
+  "lastUpdated": "2026-12-23",
+  "latestRelease": null,
+  "launchDate": "2026-12-22",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "AGPL-3.0",
+  "name": "paraph",
+  "openSource": true,
+  "owner": "mr-karan",
+  "slug": "mr-karan-paraph",
+  "stars": 104,
+  "subcategory": "Self-hosted collaborative Markdown with agent MCP",
+  "tags": [
+    "Markdown Tools",
+    "Self-Hosted",
+    "MCP",
+    "CRDT",
+    "AGPL-3.0"
+  ],
+  "trending": true,
+  "useCases": [
+    "Run Google Docs-style review on Markdown docs on your own server",
+    "Let Claude or Cursor propose doc edits over MCP with human approval on every change",
+    "Export accepted text as Markdown, suggestions and comments as CriticMarkup"
+  ]
+},
+{
+  "alternatives": [
+    "OpenRouter",
+    "Claude Code",
+    "OpenCode"
+  ],
+  "category": "AI Coding Agents",
+  "dependencies": [
+    "pi, OpenCode 2.6+ or Claude Code",
+    "At least two configured models or providers"
+  ],
+  "description": "Plugin for pi, OpenCode and Claude Code that spots model refusals, asks where to retry, and reruns the turn on another model, with optional autopilot.",
+  "documentation": "https://github.com/day50-dev/unrefuse",
+  "features": [
+    "Repo created 2026-12-22 and surfaced on Hacker News the same day; 63 stars / 1 fork when checked 2026-12-23 via GitHub, TypeScript",
+    "Detects provider safety stops immediately, otherwise a regex flags refusal-like replies and a cheap model confirms; the refusal is dropped from context and the turn reruns on a model you pick, never retrying a model that already refused",
+    "pi and OpenCode (2.6+) need no config and offer every model you already have; in Claude Code, /elsewhere sends the request to OpenRouter, DeepSeek, OpenAI or any OpenAI-compatible URL, without tools",
+    "License checked in the repo LICENSE file: MIT + NO CLAUDE License (MITNC-1.0), MIT-style terms that exclude Anthropic and its affiliates, so it is not plain MIT",
+    "Caveats: switching resends your context uncached to another company and costs accordingly; the README warns to use it for over-refusals, not content every provider bans"
+  ],
+  "forks": 1,
+  "fullName": "day50-dev/unrefuse",
+  "gettingStarted": "Install with pi install git:github.com/day50-dev/unrefuse, opencode plugin add github:day50-dev/unrefuse, or claude plugin install unrefuse --marketplace day50-dev/unrefuse; pi and OpenCode need no further config.",
+  "githubUrl": "https://github.com/day50-dev/unrefuse",
+  "id": "day50-dev-unrefuse",
+  "installCommand": "pi install git:github.com/day50-dev/unrefuse",
+  "language": "TypeScript",
+  "languageColor": "#3178c6",
+  "lastSyncedDate": "2026-12-23",
+  "lastUpdated": "2026-12-23",
+  "latestRelease": null,
+  "launchDate": "2026-12-22",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MITNC-1.0",
+  "name": "unrefuse",
+  "openSource": true,
+  "owner": "day50-dev",
+  "releaseDate": "2026-12-22",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "day50-dev-unrefuse",
+  "stars": 63,
+  "subcategory": "Refusal detection and model switching plugin",
+  "tags": [
+    "AI Coding Agents",
+    "Model Switching",
+    "Plugin",
+    "TypeScript",
+    "MITNC-1.0"
+  ],
+  "trending": true,
+  "useCases": [
+    "Recover from an over-refusal mid-session without rewriting the prompt by hand",
+    "Compare how another model handles the same turn inside pi or OpenCode",
+    "Enable autopilot switching down your model list until something answers"
+  ]
+},
+{
   "id": "n8n-io-werk",
   "name": "werk",
   "owner": "n8n-io",
