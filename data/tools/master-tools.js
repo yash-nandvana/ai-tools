@@ -1,6 +1,110 @@
 export const masterToolsData = [
 {
   "alternatives": [
+    "Open Policy Agent",
+    "Cedar",
+    "OPA"
+  ],
+  "category": "AI Agent Frameworks",
+  "description": "Open-source authorization engine that sits between AI agents and the real world, checking every Claude Code, Codex or MCP tool call against policy before it runs.",
+  "featured": false,
+  "features": [
+    "Product Hunt launch 2026-12-23; official site and GitHub repo checked 2026-12-24 (108 stars / 29 forks, Go engine, MIT)",
+    "One command (npx -y lelu-mcp setup) installs hooks for Claude Code and Codex, starting in shadow mode that records and blocks nothing until enforcement is turned on",
+    "Policy in YAML, OPA/Rego, Cedar or CEL with confidence thresholds and human approval bound to the exact call; TypeScript, Python and Go SDKs plus an MCP proxy/gateway",
+    "Pricing checked 2026-12-24: self-hosting free forever under MIT with unlimited calls and no account; hosted cloud Free $0 for 1,000 authorize calls/month, Starter $20/month for 100,000, Growth $99/month for 1,000,000, Enterprise custom; unlimited agents and seats",
+    "Caveats: hosted custom policies were not yet enforced on hosted calls per its docs (self-host to enforce your own rules today); Codex hooks can block but cannot ask"
+  ],
+  "github": "https://github.com/Lelu-ai/lelu",
+  "id": "lelu",
+  "image": null,
+  "lastSyncedDate": "2026-12-24",
+  "lastVerified": "2026-12-24",
+  "launchDate": "2026-12-23",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "logo": "https://www.google.com/s2/favicons?domain=lelu-ai.com&sz=128",
+  "name": "Lelu",
+  "openSource": true,
+  "platform": [
+    "Web",
+    "CLI",
+    "MCP",
+    "Linux",
+    "macOS"
+  ],
+  "pricing": "Freemium",
+  "slug": "lelu",
+  "status": "verified",
+  "subcategory": "Agent tool-call guardrails and authorization",
+  "tags": [
+    "AI Agent Frameworks",
+    "Guardrails",
+    "MCP",
+    "Claude Code",
+    "Freemium"
+  ],
+  "trending": true,
+  "useCases": [
+    "Stop Claude Code or Codex before a recursive delete, force-push or .env/SSH-key read",
+    "Gate MCP servers behind allow, deny, human-review or safer-reroute policy decisions",
+    "Keep a signed audit log of every agent tool call and decision"
+  ],
+  "website": "https://lelu-ai.com"
+},
+{
+  "alternatives": [
+    "Figma",
+    "Mobbin",
+    "Refero"
+  ],
+  "category": "AI UI/UX & Frontend Design",
+  "description": "Free, local-first visual reference board that turns screenshots into structured design context, annotations and design tokens AI coding agents can follow over MCP.",
+  "featured": false,
+  "features": [
+    "Product Hunt launch 2026-12-23; official site and GitHub repo checked 2026-12-24 (14 stars, MIT, web app 1.0.0-beta.1, MCP package cherrypick-mcp@1.0.0-beta.2)",
+    "Region picks, annotations, extracted colour/design tokens, PNG export and implementation comparison in the browser, with an optional Chrome capture extension",
+    "Read-only MCP server (npx -y cherrypick-mcp) exposes design briefs, annotations and tokens from exported .cherrypick backups; listed in the official MCP Registry",
+    "Pricing checked 2026-12-24: free and open source under MIT, no account for the core web app, no paid plans listed",
+    "Caveats: public beta; local-first with no cloud sync, so clearing browser data loses boards unless exported, and MCP reads exported backups rather than live browser storage"
+  ],
+  "github": "https://github.com/tolgahanbora/cherrypick",
+  "id": "cherrypick",
+  "image": null,
+  "lastSyncedDate": "2026-12-24",
+  "lastVerified": "2026-12-24",
+  "launchDate": "2026-12-23",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "logo": "https://www.google.com/s2/favicons?domain=cherrypick.tolgahanbora.com&sz=128",
+  "name": "Cherrypick",
+  "openSource": true,
+  "platform": [
+    "Web",
+    "Chrome Extension",
+    "MCP"
+  ],
+  "pricing": "Open Source",
+  "slug": "cherrypick",
+  "status": "verified",
+  "subcategory": "Visual reference boards for coding agents",
+  "tags": [
+    "AI UI/UX & Frontend Design",
+    "Design Tokens",
+    "MCP",
+    "Local-First",
+    "Open Source"
+  ],
+  "trending": true,
+  "useCases": [
+    "Select and annotate the parts of a reference design your coding agent should copy",
+    "Extract design tokens and export an AI-ready design brief instead of pasting a raw screenshot",
+    "Let Cursor, Claude Code or Codex read exported boards through a read-only MCP server"
+  ],
+  "website": "https://cherrypick.tolgahanbora.com"
+},
+{
+  "alternatives": [
     "Coolify",
     "Dokploy",
     "Railway"
