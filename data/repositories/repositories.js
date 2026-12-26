@@ -2,6 +2,177 @@
 export const repositoriesData = [
 {
   "alternatives": [
+    "herdr",
+    "OpenCode",
+    "Claude Code"
+  ],
+  "category": "AI Coding Agents",
+  "dependencies": [
+    "herdr for the GUI-client mode",
+    "Your own model provider keys or agent subscriptions"
+  ],
+  "description": "AI agent harness and GUI client for herdr: every Claude Code, Codex and pi session as a readable chat on desktop and phone, with its own multi-model agent, skills, MCP and local memory.",
+  "documentation": "https://alma.now",
+  "features": [
+    "Repo created and open-sourced under MIT on 2026-12-24 (previously closed-source); 5,128 stars / 831 forks when checked 2026-12-26 via GitHub, Go",
+    "herdr sessions appear as clean chats with steps folded; agents waiting on a question or permission rise to the top with a phone push, and you can answer or approve from macOS, Windows, Linux, iPhone or Android",
+    "Its own harness runs threads on OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter or compatible APIs with skills, MCP, a built-in browser and local memory; keys connect directly to providers",
+    "Caveats: free on every platform with no paid plan listed, but long-term relay pricing is unpublished; phone apps are betas and the repo is days old"
+  ],
+  "forks": 831,
+  "fullName": "yetone/alma",
+  "gettingStarted": "Install herdr and run your coding agents in it, download Alma from alma.now for your platform, and pair the phone app if you want approvals on the go.",
+  "githubUrl": "https://github.com/yetone/alma",
+  "id": "yetone-alma",
+  "installCommand": "Download installers for macOS, Windows or Linux (Android APK, iPhone TestFlight beta) from https://alma.now",
+  "language": "Go",
+  "languageColor": "#00ADD8",
+  "lastSyncedDate": "2026-12-26",
+  "lastUpdated": "2026-12-26",
+  "latestRelease": null,
+  "launchDate": "2026-12-24",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT",
+  "name": "alma",
+  "openSource": true,
+  "owner": "yetone",
+  "releaseDate": "2026-12-24",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "yetone-alma",
+  "stars": 5128,
+  "subcategory": "Agent harness and herdr GUI client",
+  "tags": [
+    "AI Coding Agents",
+    "Agent Harness",
+    "herdr",
+    "MCP",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "Watch and steer several Claude Code, Codex or pi agents from one window or your phone",
+    "Approve agent commands remotely over the end-to-end encrypted relay",
+    "Run a multi-model agent with skills and MCP without giving up your terminal workflow"
+  ]
+},
+{
+  "alternatives": [
+    "Adapty",
+    "RevenueCat",
+    "Superwall"
+  ],
+  "category": "AI Coding Assistants, CLI Agents & LLM Tools",
+  "dependencies": [
+    "Claude Code, Codex, Cursor or another skills-capable agent",
+    "Python 3.8+ for the calculator"
+  ],
+  "description": "Claude Code skill for subscription paywall and pricing decisions — ship, hold or roll back — with scripted break-even, sample-size and significance math showing the money behind the verdict.",
+  "documentation": "https://github.com/adaptyteam/paywall-expert",
+  "features": [
+    "Created 2026-12-24; 1,203 stars / 72 forks when checked 2026-12-26 via GitHub, Python, MIT",
+    "Commands for paywall audit, A/B test verdicts, price-rise break-even, market comparison, next funnel step, App Review risks, building a paywall and a decision log",
+    "Judges on net revenue per user, not conversion; the math comes from a bundled Python calculator (3.8+, no packages), evidence is graded, and small samples get a HOLD",
+    "Caveats: benchmarks come from Adapty's State of Paywalls 2026 (App Store only, conversion by region); independent project, not endorsed by Adapty"
+  ],
+  "forks": 72,
+  "fullName": "adaptyteam/paywall-expert",
+  "gettingStarted": "Install the plugin in Claude Code (or the skill via npx skills), start a new session, and run /paywall-expert test with your old and new price numbers.",
+  "githubUrl": "https://github.com/adaptyteam/paywall-expert",
+  "id": "adaptyteam-paywall-expert",
+  "installCommand": "/plugin marketplace add adaptyteam/paywall-expert then /plugin install paywall-expert@paywall-expert (Claude Code), or npx skills add adaptyteam/paywall-expert",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "lastSyncedDate": "2026-12-26",
+  "lastUpdated": "2026-12-26",
+  "latestRelease": null,
+  "launchDate": "2026-12-24",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT",
+  "name": "paywall-expert",
+  "openSource": true,
+  "owner": "adaptyteam",
+  "releaseDate": "2026-12-24",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "adaptyteam-paywall-expert",
+  "stars": 1203,
+  "subcategory": "Claude Code skills for paywall and pricing decisions",
+  "tags": [
+    "Claude Code Skill",
+    "Paywall",
+    "Pricing",
+    "Subscriptions",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "Decide whether a price-test winner has actually won before shipping it",
+    "Audit a paywall screenshot for problems and replacement copy",
+    "Check how many buyers a price rise can lose before it costs money"
+  ]
+},
+{
+  "alternatives": [
+    "Firecrawl",
+    "Crawl4AI",
+    "Scrapy"
+  ],
+  "category": "Browser Automation, E2E & QA Testing",
+  "dependencies": [
+    "Python 3.11+",
+    "Chromium for dynamic-page rendering (optional)"
+  ],
+  "description": "Local Python web scraper for your terminal or AI assistant: extract JSON and CSV from websites, APIs and documents, trace each field to its source, and resume interrupted collections.",
+  "documentation": "https://abomination81.com/magic-scraper/",
+  "features": [
+    "Created 2026-12-24; 543 stars / 70 forks when checked 2026-12-26 via GitHub, Python, MIT",
+    "Collects catalogs across pages into JSON/CSV, checks which rows are missing required fields, traces a price to its exact offer, and resumes stopped runs; strict mode holds uncertain rows for review",
+    "Runs from the CLI or through a local MCP server (magic-scraper-mcp) so an AI assistant can scrape, collect sites and inspect held rows",
+    "Caveats: v3 alpha; dynamic pages need a Chromium install, and you should only scrape sources you have permission to read"
+  ],
+  "forks": 70,
+  "fullName": "Abomination81/magic-scraper",
+  "gettingStarted": "Clone Abomination81/magic-scraper, install with pip into a Python 3.11+ venv, run the offline demo, then magic-scraper scrape on a site you may read.",
+  "githubUrl": "https://github.com/Abomination81/magic-scraper",
+  "id": "abomination81-magic-scraper",
+  "installCommand": "git clone https://github.com/Abomination81/magic-scraper.git && cd magic-scraper && python -m pip install . (Python 3.11+)",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "lastSyncedDate": "2026-12-26",
+  "lastUpdated": "2026-12-26",
+  "latestRelease": null,
+  "launchDate": "2026-12-24",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT",
+  "name": "magic-scraper",
+  "openSource": true,
+  "owner": "Abomination81",
+  "releaseDate": "2026-12-24",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "abomination81-magic-scraper",
+  "stars": 543,
+  "subcategory": "Local web scraping with MCP and field-level tracing",
+  "tags": [
+    "Web Scraping",
+    "MCP",
+    "Python",
+    "Data Extraction",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "Turn a product listing or catalog into JSON/CSV with each field traced to its source",
+    "Resume a long collection where it stopped instead of starting over",
+    "Give an AI assistant a local scraping tool over MCP"
+  ]
+},
+{
+  "alternatives": [
     "OpenClaw",
     "agent-browser",
     "OmniParser"
