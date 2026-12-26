@@ -1,6 +1,107 @@
 export const masterToolsData = [
 {
   "alternatives": [
+    "Postman",
+    "Thunder Client",
+    "Insomnia"
+  ],
+  "category": "API & Backend Testing",
+  "description": "100% local, Git-native .http API client extension for VS Code, Cursor, Windsurf and VSCodium that stores REST and GraphQL requests as plain-text files in your repo.",
+  "featured": false,
+  "features": [
+    "Product Hunt Top 10 (#10) on 2026-12-24; official site checked 2026-12-26 (v1.1.2 on VS Code Marketplace and Open VSX)",
+    "Free core: unlimited local HTTP/GraphQL .http requests in .plainreq/, environments with {{var}}, OS SecretStorage for secrets, masked cURL copy, Thunder Client v1.2 and Postman v2.0/v2.1 import, no account and no telemetry",
+    "Pro adds AES-256-GCM encrypted shared environments, structural response diff/snapshots, a batch collection runner and plainreq-cli with protectedEnvironments guards",
+    "Pricing checked 2026-12-26: Free core forever; Pro $29 one-time on Gumroad (lifetime key, no subscription)",
+    "Caveats: VS Code-family editors only; Pro license checks Gumroad every 24 hours with a 14-day offline grace period"
+  ],
+  "github": null,
+  "id": "plainreq",
+  "image": null,
+  "lastSyncedDate": "2026-12-26",
+  "lastVerified": "2026-12-26",
+  "launchDate": "2026-12-24",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "logo": "https://www.google.com/s2/favicons?domain=claspware.com&sz=128",
+  "name": "PlainReq",
+  "openSource": false,
+  "platform": [
+    "VS Code",
+    "Cursor",
+    "Windsurf",
+    "VSCodium",
+    "code-server"
+  ],
+  "pricing": "Freemium",
+  "slug": "plainreq",
+  "status": "verified",
+  "subcategory": "Git-native .http API clients for VS Code-family editors",
+  "tags": [
+    "API & Backend Testing",
+    "API Client",
+    "Git-Native",
+    "VS Code",
+    "Freemium"
+  ],
+  "trending": true,
+  "useCases": [
+    "Keep API collections as .http files that version, diff and review in Git like code",
+    "Move Postman or Thunder Client collections into the editor with one-click import and secrets isolated in OS SecretStorage",
+    "Let coding agents run saved requests through an agent-safe CLI with protected-environment guards (Pro)"
+  ],
+  "website": "https://claspware.com/plainreq"
+},
+{
+  "alternatives": [
+    "skyfall",
+    "OpenClaw",
+    "NVIDIA NOCA"
+  ],
+  "category": "AI Agent Frameworks",
+  "description": "Free, open-source voice companion for Mac: a pointer with a face that listens, sees your screen when asked, clicks and types for you, and asks before anything irreversible.",
+  "featured": false,
+  "features": [
+    "Product Hunt launch 2026-12-24; official site and GitHub repo checked 2026-12-26 (velofy/fastdive, Apache-2.0, created 2026-12-22)",
+    "Thinks with the Claude Code or Codex you already have, your own Anthropic/Google/OpenAI key, or a local model; speech runs on the Mac and it asks before sending, paying, deleting or pressing Return",
+    "Pricing checked 2026-12-26: the whole app is free and open source under Apache-2.0; Pro ($20/month) and Max ($100/month) tiers with AI included are planned, not yet on sale",
+    "Caveats: Apple silicon Mac on macOS 26 or later only, always listening until turned off, and not yet Apple-notarized, so installation is a Terminal script or Homebrew"
+  ],
+  "github": "https://github.com/velofy/fastdive",
+  "id": "fastdive",
+  "image": null,
+  "lastSyncedDate": "2026-12-26",
+  "lastVerified": "2026-12-26",
+  "launchDate": "2026-12-24",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "logo": "https://www.google.com/s2/favicons?domain=fastdive.velofy.co&sz=128",
+  "name": "Fastdive",
+  "openSource": true,
+  "platform": [
+    "macOS"
+  ],
+  "pricing": "Open Source",
+  "slug": "fastdive",
+  "status": "verified",
+  "subcategory": "Voice computer-use agents for macOS",
+  "tags": [
+    "AI Agent Frameworks",
+    "Computer Use",
+    "Voice",
+    "macOS",
+    "Open Source"
+  ],
+  "trending": true,
+  "useCases": [
+    "Talk to your Mac and watch it open apps, click, type and fill forms in the app in front of you",
+    "Approve or refuse what your Claude Code or Codex agent wants to do, by voice",
+    "Reach your Mac over iMessage, FaceTime or a phone line"
+  ],
+  "website": "https://fastdive.velofy.co"
+},
+{
+  "alternatives": [
     "Coolify",
     "Dokploy",
     "Railway"
