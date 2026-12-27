@@ -2,6 +2,179 @@
 export const repositoriesData = [
 {
   "alternatives": [
+    "MLX",
+    "llama.cpp",
+    "Ollama"
+  ],
+  "category": "Local AI, Model Weights, Quantization & Inference Engines",
+  "dependencies": [
+    "Apple Silicon Mac",
+    "macOS with Metal 3+ (Metal 4.1 on M5)",
+    "A local MLX SafeTensors checkpoint"
+  ],
+  "description": "Rust and Metal 4.1 LLM inference and serving engine for Apple Silicon that hosts 95B-A7B MoE models in about 23 GiB of unified memory, with OpenAI and Anthropic compatible APIs.",
+  "documentation": "https://github.com/erfanzar/inferrax",
+  "features": [
+    "Created 2026-12-22, on Product Hunt 2026-12-23; 405 stars / 18 forks when checked 2026-12-24 via GitHub, Rust, MIT",
+    "Reads MLX SafeTensors checkpoints directly via read-only mmap without Python, the MLX runtime or llama.cpp; selective MoE expert residency keeps a 46.55 GiB checkpoint in about 23 GiB RAM per its README",
+    "OpenAI and Anthropic compatible server, so Claude Code can point at a local endpoint; Metal 4.1 kernels on M5 with fallback on Metal 3+",
+    "Caveats: Apple Silicon macOS only, inference-only and text-only; vendor benchmark claims in its README are not independently reproduced"
+  ],
+  "forks": 18,
+  "fullName": "erfanzar/inferrax",
+  "gettingStarted": "Clone erfanzar/inferrax, build with cargo build --release --locked, then run ./target/release/inferrax serve with a local MLX SafeTensors checkpoint path and point your client at the local port.",
+  "githubUrl": "https://github.com/erfanzar/inferrax",
+  "id": "erfanzar-inferrax",
+  "installCommand": "cargo build --release --locked",
+  "language": "Rust",
+  "languageColor": "#dea584",
+  "lastSyncedDate": "2026-12-24",
+  "lastUpdated": "2026-12-24",
+  "latestRelease": null,
+  "launchDate": "2026-12-23",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT",
+  "name": "inferrax",
+  "openSource": true,
+  "owner": "erfanzar",
+  "releaseDate": "2026-12-22",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "erfanzar-inferrax",
+  "stars": 405,
+  "subcategory": "Rust/Metal MoE inference for Apple Silicon",
+  "tags": [
+    "Local AI",
+    "LLM Inference",
+    "Apple Silicon",
+    "Rust",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "Run a 95B-A7B MoE model locally on a 32-36 GiB Apple Silicon Mac",
+    "Serve local models to OpenAI or Anthropic SDK clients and Claude Code",
+    "Study bounded expert-cache MoE residency and Metal inference kernels"
+  ]
+},
+{
+  "alternatives": [
+    "Blender",
+    "Sculta",
+    "OpenSCAD"
+  ],
+  "category": "3D, Game Dev & CAD AI",
+  "dependencies": [
+    "Linux, macOS or Windows",
+    "An AI agent with a shell, or an MCP client"
+  ],
+  "description": "A 3D modeling, lighting and rendering engine built for AI agents: one 1.15 MB file with no dependencies, a one-screen scripting language, agent-readable checks and an MCP server.",
+  "documentation": "https://github.com/Bndrwe/bob",
+  "features": [
+    "Created 2026-12-18, Product Hunt 2026-12-23 and GitHub trending 2026-12-24; 3,544 stars / 318 forks when checked 2026-12-24 via GitHub, Python, MIT",
+    "One static binary of about 1.15 MB with no dependencies for Linux, macOS and Windows; core language fits on one screen (bob spec, about 1,000 tokens)",
+    "Every part returns compact checks an agent can read (closed solid, holes, volume, size), errors give line, column and fix, and --preview checks a scene without a full render; works from the shell or as an MCP server",
+    "CPU path tracer with HDRI skies, real materials, fur, weather, skeletons and GLB export with named clips; vendor speed claims versus Blender/Sculta are from its own benchmark set"
+  ],
+  "forks": 318,
+  "fullName": "Bndrwe/bob",
+  "gettingStarted": "Run the installer from the Bndrwe/bob repo (tools/install.sh or tools/install.ps1), run bob spec to learn the language, then ask your agent for a model and render.",
+  "githubUrl": "https://github.com/Bndrwe/bob",
+  "id": "bndrwe-bob",
+  "installCommand": "Install from github.com/Bndrwe/bob using tools/install.sh (Linux/macOS) or tools/install.ps1 (Windows), then run bob spec",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "lastSyncedDate": "2026-12-24",
+  "lastUpdated": "2026-12-24",
+  "latestRelease": null,
+  "launchDate": "2026-12-23",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT",
+  "name": "bob",
+  "openSource": true,
+  "owner": "Bndrwe",
+  "releaseDate": "2026-12-18",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "bndrwe-bob",
+  "stars": 3544,
+  "subcategory": "Agent-driven 3D modeling and rendering engine",
+  "tags": [
+    "3D",
+    "AI Agents",
+    "MCP",
+    "Rendering",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "Ask a coding agent to model, light and render a 3D object or scene from a plain-words brief",
+    "Generate GLB models with animation clips for game engines",
+    "Batch-build model variants through MCP with fewer tokens than separate calls"
+  ]
+},
+{
+  "alternatives": [
+    "OpenClaw",
+    "NVIDIA NOCA",
+    "freefall"
+  ],
+  "category": "AI Agent Frameworks",
+  "dependencies": [
+    "Apple silicon Mac",
+    "macOS 27 or later",
+    "About 3.2 GB model download during setup"
+  ],
+  "description": "Local-first macOS computer-use agent powered by Gemma and Apple Core AI: it reads the screen, plans on-device and shows each proposed action for approval before clicking or typing.",
+  "documentation": "https://github.com/PycKamil/skyfall",
+  "features": [
+    "Created 2026-12-19, fastest-growing tracked AI repo on 2026-12-24 (about +1,687 stars in 24h); 2,044 stars / 115 forks when checked 2026-12-24 via GitHub, Swift, MIT / Apache-2.0",
+    "Planning and screen understanding run on the Apple Neural Engine through LiteRT-LM and Gemma 4 E2B; screen frames, prompts, transcripts and logs stay on the Mac and hosted inference is rejected",
+    "Asks before acting in an app, irreversible actions always ask first, only allowed apps receive input, and a global stop shortcut is built in; voice or text input",
+    "Caveats: alpha software on nightly LiteRT-LM builds, Apple silicon and macOS 27+ only, downloads a 3.2 GB model during setup; expect bugs and wrong actions"
+  ],
+  "forks": 115,
+  "fullName": "PycKamil/skyfall",
+  "gettingStarted": "Download the latest release from PycKamil/skyfall on an Apple silicon Mac running macOS 27+, complete the model download in setup, choose a window or page, then speak or type a request and review the proposed action.",
+  "githubUrl": "https://github.com/PycKamil/skyfall",
+  "id": "pyckamil-skyfall",
+  "installCommand": "Download the latest macOS release from https://github.com/PycKamil/skyfall/releases/latest",
+  "language": "Swift",
+  "languageColor": "#F05138",
+  "lastSyncedDate": "2026-12-24",
+  "lastUpdated": "2026-12-24",
+  "latestRelease": null,
+  "launchDate": "2026-12-19",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT / Apache-2.0",
+  "name": "skyfall",
+  "openSource": true,
+  "owner": "PycKamil",
+  "releaseDate": "2026-12-19",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "pyckamil-skyfall",
+  "stars": 2044,
+  "subcategory": "Local-first macOS computer-use agent",
+  "tags": [
+    "AI Agent Frameworks",
+    "Computer Use",
+    "macOS",
+    "Local-First",
+    "Swift"
+  ],
+  "trending": true,
+  "useCases": [
+    "Tell your Mac what to do and review each proposed click or keystroke before it happens",
+    "Run a computer-use agent with no screen data leaving the machine",
+    "Study on-device vision grounding with accessibility-tree fallbacks"
+  ]
+},
+{
+  "alternatives": [
     "OpenClaw",
     "agent-browser",
     "OmniParser"
