@@ -1,6 +1,108 @@
 export const masterToolsData = [
 {
   "alternatives": [
+    "Datadog",
+    "Grafana",
+    "Sentry"
+  ],
+  "category": "DevOps & Cloud Infrastructure",
+  "description": "Open-source, OpenTelemetry-native observability on your own Cloudflare account: logs, traces, metrics, errors and alerts your coding agent can query over MCP.",
+  "featured": false,
+  "features": [
+    "Launched 2026-12-23, Product Hunt #4 on 2026-12-26; official site and GitHub repo (coreplanelabs/loglane, 185 stars / 9 forks) checked 2026-12-27",
+    "OpenTelemetry or plain JSON in; search, traces, metrics, Sentry-SDK-compatible error tracking, alerts, dashboards, SQL and deploy markers from the same events; full-API MCP server, CLI and agent skills with scoped API keys",
+    "Pricing checked 2026-12-27: self-hosted free and MIT licensed (you pay Cloudflare, Workers Paid from $5/month plus usage); Loglane Cloud hosted version in early access with no published price",
+    "Caveats: tightly coupled to Cloudflare (Workers, R2, Analytics Engine, D1); self-hosting needs Workers Paid with R2, a domain, bun and Docker"
+  ],
+  "github": "https://github.com/coreplanelabs/loglane",
+  "id": "loglane",
+  "image": null,
+  "lastSyncedDate": "2026-12-27",
+  "lastVerified": "2026-12-27",
+  "launchDate": "2026-12-23",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "logo": "https://www.google.com/s2/favicons?domain=loglane.dev&sz=128",
+  "name": "Loglane",
+  "openSource": true,
+  "platform": [
+    "Cloudflare Workers",
+    "Web",
+    "MCP",
+    "CLI"
+  ],
+  "pricing": "Open Source",
+  "slug": "loglane",
+  "status": "verified",
+  "subcategory": "Agent-queryable observability on Cloudflare",
+  "tags": [
+    "DevOps & Cloud Infrastructure",
+    "Observability",
+    "OpenTelemetry",
+    "MCP",
+    "Open Source"
+  ],
+  "trending": true,
+  "useCases": [
+    "Let Claude Code, Cursor or Codex query production logs and traces over MCP to find what broke and verify the fix",
+    "Self-host logs, traces, metrics and error tracking in your own Cloudflare account and R2 bucket",
+    "Track AI agent conversations, tool calls, failures and per-model cost from OpenTelemetry gen_ai data"
+  ],
+  "website": "https://loglane.dev/"
+},
+{
+  "alternatives": [
+    "Semgrep",
+    "GitGuardian",
+    "CodeRabbit"
+  ],
+  "category": "AI Testing & QA Automation",
+  "description": "Free, open-source local MCP server that gives Codex and Claude Code a product, reliability and security pre-launch review of your vibe-coded app.",
+  "featured": false,
+  "features": [
+    "Product Hunt launch 2026-12-26 (v1.0.1 shipped 2026-12-24); official site checked 2026-12-27",
+    "26 MCP tools across product engineering, forward-deployed reliability (retry, webhook replay, fault simulation) and defensive security; separates static signals, proposed checks and executed runs, marking skipped areas unverified",
+    "Pricing checked 2026-12-27: free and open source (MIT), runs locally; install needs Node.js 24 via a hosted tarball setup",
+    "Caveats: very new and small (2 GitHub stars when checked); deepest test replay is JavaScript/TypeScript, and a passive review cannot certify compliance or prove backend exploitability"
+  ],
+  "github": "https://github.com/ishaanv1709/Mr-Bugsy",
+  "id": "mr-bugsy",
+  "image": null,
+  "lastSyncedDate": "2026-12-27",
+  "lastVerified": "2026-12-27",
+  "launchDate": "2026-12-26",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "logo": "https://www.google.com/s2/favicons?domain=mr-bugsy.vercel.app&sz=128",
+  "name": "Mr Bugsy",
+  "openSource": true,
+  "platform": [
+    "Codex",
+    "Claude Code",
+    "MCP",
+    "Node.js"
+  ],
+  "pricing": "Open Source",
+  "slug": "mr-bugsy",
+  "status": "verified",
+  "subcategory": "Pre-launch reviews inside coding agents (MCP)",
+  "tags": [
+    "AI Testing & QA Automation",
+    "MCP",
+    "Pre-launch",
+    "Security Review",
+    "Open Source"
+  ],
+  "trending": true,
+  "useCases": [
+    "Ask your coding agent what you missed before launch: double charges on payment retries, missing invite flows, privacy deletion proof",
+    "Review a local project folder, a public GitHub repo or a live website and get evidence, fix order and retest steps",
+    "Save approved expectations and replay them after the next change to catch regressions"
+  ],
+  "website": "https://mr-bugsy.vercel.app/"
+},
+{
+  "alternatives": [
     "Postman",
     "Thunder Client",
     "Insomnia"
