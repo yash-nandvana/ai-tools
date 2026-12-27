@@ -2,6 +2,172 @@
 export const repositoriesData = [
 {
   "alternatives": [
+    "MCP Inspector",
+    "mcporter"
+  ],
+  "category": "MCP Developer Tools",
+  "dependencies": [
+    "Node.js 22+"
+  ],
+  "description": "Test MCP bundles (.mcpb) on Windows, macOS and Linux before release: packaging checks, stdio negotiation and tool discovery from a CLI and GitHub Action.",
+  "documentation": "https://github.com/davynaut/mcp-compat",
+  "features": [
+    "Created 2026-12-25; 185 stars / 23 forks when checked 2026-12-27 via GitHub, JavaScript, MIT, v0.4.0",
+    "Static checks by default; for trusted bundles --run starts the server, --tool-tests verifies tool responses and --fix restores missing Unix launcher permissions",
+    "Ships as a CLI (npm: mcp-bundle-checker) and a GitHub Action (davynaut/mcp-compat@v0.4.0) for CI release gates",
+    "Caveats: days old; running untrusted bundles executes their code, so --run is for trusted bundles only"
+  ],
+  "forks": 23,
+  "fullName": "davynaut/mcp-compat",
+  "gettingStarted": "Install mcp-bundle-checker from npm (Node.js 22+), run mcp-compat check on your .mcpb bundle, then add the GitHub Action to your release workflow.",
+  "githubUrl": "https://github.com/davynaut/mcp-compat",
+  "id": "davynaut-mcp-compat",
+  "installCommand": "npm install -g mcp-bundle-checker && mcp-compat check server.mcpb (Node.js 22+)",
+  "language": "JavaScript",
+  "languageColor": "#f1e05a",
+  "lastSyncedDate": "2026-12-27",
+  "lastUpdated": "2026-12-27",
+  "latestRelease": "v0.4.0",
+  "launchDate": "2026-12-25",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT",
+  "name": "mcp-compat",
+  "openSource": true,
+  "owner": "davynaut",
+  "releaseDate": "2026-12-25",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "davynaut-mcp-compat",
+  "stars": 185,
+  "subcategory": "MCP bundle compatibility testing",
+  "tags": [
+    "MCP",
+    "Testing",
+    "CLI",
+    "GitHub Action",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "Catch MCP bundle startup failures on Windows, macOS and Linux before publishing",
+    "Gate MCP server releases in CI on packaging, stdio negotiation and tool discovery checks",
+    "Detect breaking tool-response changes between bundle versions"
+  ]
+},
+{
+  "alternatives": [
+    "GSAP ScrollTrigger",
+    "Motion"
+  ],
+  "category": "AI Coding Assistants, CLI Agents & LLM Tools",
+  "dependencies": [
+    "Claude Code, Codex, Cursor or another skills-capable coding agent"
+  ],
+  "description": "Free skill for Claude Code, Codex and Cursor that makes your AI agent build cinematic websites that play as you scroll, with ten ready scroll designs and their full prompts.",
+  "documentation": "https://motionsites.ai/",
+  "features": [
+    "Created 2026-12-25; 298 stars / 26 forks when checked 2026-12-27 via GitHub, JavaScript, MIT",
+    "Ten scroll designs (product exploding into labelled layers, camera dives, scene-by-scene reveals) each with a live example and the full build prompt; scrolling plays the scene, scrolling back reverses it",
+    "Works as a skill for Claude Code, Codex, Cursor or any coding agent; designs come from MotionSites",
+    "Caveats: a prompt/skill pack, not a runtime library; results depend on your agent and model, and heavier scroll scenes need performance care on mobile"
+  ],
+  "forks": 26,
+  "fullName": "Motionsites-AI/cinematic-scroll",
+  "gettingStarted": "Open Motionsites-AI/cinematic-scroll, install the skill into your coding agent, pick one of the ten designs and ask the agent to build your page from its prompt.",
+  "githubUrl": "https://github.com/Motionsites-AI/cinematic-scroll",
+  "id": "motionsites-ai-cinematic-scroll",
+  "installCommand": "Install the skill from https://github.com/Motionsites-AI/cinematic-scroll into Claude Code, Codex or Cursor",
+  "language": "JavaScript",
+  "languageColor": "#f1e05a",
+  "lastSyncedDate": "2026-12-27",
+  "lastUpdated": "2026-12-27",
+  "latestRelease": null,
+  "launchDate": "2026-12-25",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT",
+  "name": "cinematic-scroll",
+  "openSource": true,
+  "owner": "Motionsites-AI",
+  "releaseDate": "2026-12-25",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "motionsites-ai-cinematic-scroll",
+  "stars": 298,
+  "subcategory": "Coding-agent skills for scroll-driven websites",
+  "tags": [
+    "Agent Skill",
+    "Scroll Animation",
+    "Landing Pages",
+    "Claude Code",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "Build a scroll-driven product landing page with your coding agent from a proven design",
+    "Prototype cinematic marketing pages without a video production pipeline",
+    "Learn scroll-animation patterns from complete, working prompts"
+  ]
+},
+{
+  "alternatives": [
+    "ESLint",
+    "Semgrep",
+    "ast-grep"
+  ],
+  "category": "Code Quality Tools",
+  "dependencies": [
+    "Linux or macOS (no Windows build)"
+  ],
+  "description": "Local tool that finds the conventions your codebase already follows and writes them as tested .lp rules your coding agent reads before an edit and CI checks after it.",
+  "documentation": "https://github.com/GidiGumDrop/grasp",
+  "features": [
+    "Show HN 2026-12-26; repo created 2026-12-19, 4 stars / 3 forks when checked 2026-12-27 via GitHub, Rust, Apache-2.0",
+    "Infers rules from existing code and .md instruction files (Python, TypeScript, JavaScript, Rust, Go, Bash); each rule carries a title, reason and fix for the agent, plus a check CI can fail on, including cross-file import/call and git-history rules like deleted tests",
+    "Runs locally with no model or account; grasp scan previews rules without touching your tree, grasp init baselines existing findings, connect wires Claude Code, git hooks and GitHub PRs",
+    "Caveats: brand new with almost no adoption yet, no Windows build, and a rule can check that a call is reachable without knowing whether it behaves correctly"
+  ],
+  "forks": 3,
+  "fullName": "GidiGumDrop/grasp",
+  "gettingStarted": "Install grasp on Linux or macOS, run grasp scan in your repo to preview inferred rules, then grasp init to baseline findings and grasp connect for Claude Code, git and GitHub.",
+  "githubUrl": "https://github.com/GidiGumDrop/grasp",
+  "id": "gidigumdrop-grasp",
+  "installCommand": "curl -fsSL https://raw.githubusercontent.com/GidiGumDrop/grasp/main/install.sh | sh (Linux/macOS), then grasp scan",
+  "language": "Rust",
+  "languageColor": "#dea584",
+  "lastSyncedDate": "2026-12-27",
+  "lastUpdated": "2026-12-26",
+  "latestRelease": null,
+  "launchDate": "2026-12-26",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "Apache-2.0",
+  "name": "grasp",
+  "openSource": true,
+  "owner": "GidiGumDrop",
+  "releaseDate": "2026-12-26",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "gidigumdrop-grasp",
+  "stars": 4,
+  "subcategory": "Executable codebase conventions for coding agents",
+  "tags": [
+    "Code Quality",
+    "Coding Agents",
+    "CI",
+    "Rules",
+    "Apache-2.0"
+  ],
+  "trending": true,
+  "useCases": [
+    "Turn AGENTS.md-style conventions into checks a coding agent cannot quietly break",
+    "Enforce architectural boundaries (e.g. only one module imports redis) in CI",
+    "Give agents fast, verifiable feedback inside agentic coding loops"
+  ]
+},
+{
+  "alternatives": [
     "OpenClaw",
     "agent-browser",
     "OmniParser"
