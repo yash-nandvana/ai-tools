@@ -1,6 +1,105 @@
 export const masterToolsData = [
 {
   "alternatives": [
+    "Cursor",
+    "Claude Code",
+    "Codex"
+  ],
+  "category": "AI Coding Assistants & Agents",
+  "description": "AI coding agent you bring your own model to: any cloud or local provider with your own keys, agents in local sandboxes that build, test and demo features in parallel.",
+  "featured": false,
+  "features": [
+    "Launched on Product Hunt and Hacker News 2026-12-27; official site and pricing page checked 2026-12-28 (changelog entries from 2026-12-20/21)",
+    "Bring your own model: connect any cloud provider with your own keys or run a local model, switch anytime; editor, terminal, files and extensions included",
+    "Pricing checked 2026-12-28: 7 days of unlimited agent usage free, no card; then Agent days at $15 per 30 days (annual $164.25), one-time crypto payment, no auto-renewal; your model/provider costs are separate",
+    "Caveats: paid days are crypto-only at checkout, and when days end agent chat locks (editing, terminal and files keep working)"
+  ],
+  "github": null,
+  "id": "andika",
+  "image": null,
+  "lastSyncedDate": "2026-12-28",
+  "lastVerified": "2026-12-28",
+  "launchDate": "2026-12-27",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "logo": "https://www.google.com/s2/favicons?domain=joinandika.com&sz=128",
+  "name": "Andika",
+  "openSource": false,
+  "platform": [
+    "Desktop",
+    "Local sandbox",
+    "Bring your own model keys"
+  ],
+  "pricing": "Freemium",
+  "slug": "andika",
+  "status": "verified",
+  "subcategory": "Bring-your-own-model coding agent with local sandboxes",
+  "tags": [
+    "AI Coding Assistants & Agents",
+    "Coding Agent",
+    "Bring Your Own Model",
+    "Local Sandbox"
+  ],
+  "trending": true,
+  "useCases": [
+    "Run coding agents on any cloud or local model with your own API keys and switch models per task",
+    "Let agents build, test and demo features end to end in their own local sandboxes for your review",
+    "Automate agent runs on a schedule or from pull requests, Slack messages and incident events"
+  ],
+  "website": "https://joinandika.com"
+},
+{
+  "alternatives": [
+    "CodeRabbit",
+    "Graphite",
+    "LinearB"
+  ],
+  "category": "Code Review, Debugging & Code Quality",
+  "description": "Free client-side auditor for AI-generated pull requests: scores abandoned AI-PR waste, 48-hour hunk thrash, reverts and unreviewed merges, with CI burn estimates.",
+  "featured": false,
+  "features": [
+    "Show HN 2026-12-27; official site and GitHub repo (BlackBadHope/prburn, MIT, created 2026-12-27) checked 2026-12-28",
+    "Runs 100% client-side: queries api.github.com from your browser, no server proxy or backend storage; offline analyzer for pasted/dropped PR JSON up to 15 MB for private repos; 0-100 Slop Index across waste, thrash, reverts and Zombie-Green merges",
+    "Pricing checked 2026-12-28: core tool free forever per official site; paid Integrity Harness Cloud tier for multi-repo enforcement and fixed-scope audits, price not listed on the official page",
+    "Caveats: brand new (repo created 2026-12-27, no stars yet when checked); burn figures are estimates from its stated cost model, not your actual bill"
+  ],
+  "github": "https://github.com/BlackBadHope/prburn",
+  "id": "prburn",
+  "image": null,
+  "lastSyncedDate": "2026-12-28",
+  "lastVerified": "2026-12-28",
+  "launchDate": "2026-12-27",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "logo": "https://www.google.com/s2/favicons?domain=prburn.pages.dev&sz=128",
+  "name": "PRBurn",
+  "openSource": true,
+  "platform": [
+    "Web",
+    "GitHub Actions",
+    "Pre-commit"
+  ],
+  "pricing": "Freemium",
+  "slug": "prburn",
+  "status": "verified",
+  "subcategory": "AI-PR slop and CI burn auditing",
+  "tags": [
+    "Code Review, Debugging & Code Quality",
+    "AI PRs",
+    "CI",
+    "GitHub",
+    "Open Source"
+  ],
+  "trending": true,
+  "useCases": [
+    "Audit a GitHub repo for abandoned AI PRs, rework loops and Zombie-Green unreviewed merges before they burn CI",
+    "Estimate monthly CI and reviewer burn from AI-PR waste with adjustable runner and reviewer rates",
+    "Generate drop-in GitHub Actions and pre-commit killswitches with thresholds adapted to your repo"
+  ],
+  "website": "https://prburn.pages.dev"
+},
+{
+  "alternatives": [
     "Datadog",
     "Grafana",
     "Sentry"
