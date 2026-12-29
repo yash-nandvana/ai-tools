@@ -2,6 +2,236 @@
 export const repositoriesData = [
 {
   "alternatives": [
+    "PostHog",
+    "Plausible",
+    "Umami"
+  ],
+  "category": "Monitoring & Observability",
+  "dependencies": [
+    "Cloudflare account",
+    "Node.js (everyapp CLI)"
+  ],
+  "description": "Self-hosted, PostHog-compatible product analytics, error tracking and session replay that runs in your own Cloudflare account.",
+  "documentation": "https://github.com/every-app/openhawk",
+  "features": [
+    "Created 2026-12-28; 249 stars / 9 forks when checked 2026-12-29 via GitHub, TypeScript, MIT",
+    "Page views, clicks and custom events, dashboards with SQL queries, error tracing to the line of code, and session replays; connect an AI agent over MCP to query it",
+    "Switch from PostHog by keeping the PostHog SDK and changing token and api_host (tested with posthog-js 1.457.14 and posthog-node 6.8.3 per README); data stays in your own Cloudflare account",
+    "Caveats: maker cost comparisons (e.g. an estimated $14 vs $733 at 5M events/month) are the project's own estimates, not independently verified; days old, no GitHub release yet when checked"
+  ],
+  "forks": 9,
+  "fullName": "every-app/openhawk",
+  "gettingStarted": "Install the everyapp CLI, set up your domain, install OpenHawk into your Cloudflare account, then point your existing PostHog SDK at its token and address.",
+  "githubUrl": "https://github.com/every-app/openhawk",
+  "id": "every-app-openhawk",
+  "installCommand": "npm install -g everyapp, then everyapp install https://github.com/every-app/openhawk (runs in your own Cloudflare account)",
+  "language": "TypeScript",
+  "languageColor": "#3178c6",
+  "lastSyncedDate": "2026-12-29",
+  "lastUpdated": "2026-12-29",
+  "latestRelease": null,
+  "launchDate": "2026-12-28",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT",
+  "name": "OpenHawk",
+  "openSource": true,
+  "owner": "every-app",
+  "releaseDate": "2026-12-28",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "every-app-openhawk",
+  "stars": 249,
+  "subcategory": "Self-hosted PostHog-compatible analytics on Cloudflare",
+  "tags": [
+    "Product Analytics",
+    "Session Replay",
+    "Error Tracking",
+    "Cloudflare",
+    "Self-Hosted",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "Replace PostHog Cloud with analytics and replay you host in your own Cloudflare account",
+    "Migrate incrementally by running OpenHawk beside PostHog with the same SDK calls",
+    "Let a coding agent query drop-off and error data over MCP and propose fixes"
+  ]
+},
+{
+  "alternatives": [
+    "Git worktrees",
+    "Jujutsu",
+    "Graphite"
+  ],
+  "category": "Git & Version Control",
+  "dependencies": [
+    "Git repository"
+  ],
+  "description": "Git-compatible version control for parallel coding agents: each agent gets its own workspace with reversible checkpoints, and finished work lands as one tested git commit.",
+  "documentation": "https://github.com/akacolf/fit",
+  "features": [
+    "Created 2026-12-26, Show HN 2026-12-28; 5 stars / 0 forks when checked 2026-12-29 via GitHub, Rust, MIT, v0.9.0 at launch",
+    "Independent workspace per agent with save/restore checkpoints including untracked files and conflict detection before integration; the repository stays a normal git repo, so remotes, CI and PRs keep working",
+    "Maker benchmark: 20 agents landing at once with a one-second test suite took a 2.3s median with fit land --verify vs about 21s for serialized/rebase-and-retry git across five Linux machines (author-run, methods documented in the repo)",
+    "Caveats: early pre-1.0, commands and JSON output may change; try it in a throwaway repo first"
+  ],
+  "forks": 0,
+  "fullName": "akacolf/fit",
+  "gettingStarted": "Install fit from the GitHub release for your OS, create a workspace per agent in an existing git repo, checkpoint as they work, then land finished work as a single verified commit.",
+  "githubUrl": "https://github.com/akacolf/fit",
+  "id": "akacolf-fit",
+  "installCommand": "Download the latest release from GitHub (macOS, Windows 10+, Linux; see README for installers)",
+  "language": "Rust",
+  "languageColor": "#dea584",
+  "lastSyncedDate": "2026-12-29",
+  "lastUpdated": "2026-12-28",
+  "latestRelease": "v0.9.0",
+  "launchDate": "2026-12-28",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT",
+  "name": "fit",
+  "openSource": true,
+  "owner": "akacolf",
+  "releaseDate": "2026-12-26",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "akacolf-fit",
+  "stars": 5,
+  "subcategory": "Version control layer for parallel coding agents",
+  "tags": [
+    "Git",
+    "Version Control",
+    "Coding Agents",
+    "Parallel Agents",
+    "Rust",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "Run several coding agents on one repository without them stepping on each other",
+    "Test combined changes together before landing, catching semantic conflicts individual patches miss",
+    "Undo an agent's work to any checkpoint instead of untangling a shared working tree"
+  ]
+},
+{
+  "alternatives": [
+    "PaddleOCR",
+    "MinerU",
+    "AWS Textract"
+  ],
+  "category": "Data Utilities",
+  "dependencies": [
+    "Python",
+    "vLLM (serving)",
+    "GPU recommended"
+  ],
+  "description": "Lightweight 0.8B OCR and document-parsing model for text, tables and formulas, assembling PDFs and images into Markdown with LaTeX formulas and HTML tables.",
+  "documentation": "https://github.com/ant-research/DT-OCR",
+  "features": [
+    "Code published and weights released 2026-12-28 (model first released 2026-12-21 per README changelog); 98 stars / 6 forks when checked 2026-12-29 via GitHub, Python, Apache-2.0",
+    "0.8B recognition model fine-tuned from Qwen3.5, paired with PP-DocLayoutV4 layout analysis; outputs Markdown in reading order with LaTeX for formulas and HTML for tables, for multi-page PDFs and mixed Chinese/English layouts",
+    "Maker-reported benchmarks: 97.83 overall on OmniDocBench v1.6 and 94.07 on Real5-OmniDocBench, 4.09 pages/s on a single A800 GPU (not independently verified)",
+    "Caveats: technical report still coming soon per README; GPU serving (vLLM) expected for throughput"
+  ],
+  "forks": 6,
+  "fullName": "ant-research/DT-OCR",
+  "gettingStarted": "Download the DT-OCR-1.0 weights from Hugging Face and follow the repo deployment guide (vLLM) or quick start to parse a PDF into Markdown.",
+  "githubUrl": "https://github.com/ant-research/DT-OCR",
+  "id": "ant-research-dt-ocr",
+  "installCommand": "See the repo quick start and model download docs (weights on Hugging Face as inclusionAI/DT-OCR-1.0, vLLM deployment)",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "lastSyncedDate": "2026-12-29",
+  "lastUpdated": "2026-12-29",
+  "latestRelease": null,
+  "launchDate": "2026-12-28",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "Apache-2.0",
+  "name": "DT-OCR",
+  "openSource": true,
+  "owner": "ant-research",
+  "releaseDate": "2026-12-28",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "ant-research-dt-ocr",
+  "stars": 98,
+  "subcategory": "OCR document parsing model (0.8B)",
+  "tags": [
+    "OCR",
+    "Document Parsing",
+    "PDF",
+    "Markdown",
+    "Apache-2.0"
+  ],
+  "trending": true,
+  "useCases": [
+    "Parse PDFs and scanned documents into clean Markdown for RAG pipelines",
+    "Extract tables and math formulas with structure intact instead of plain text",
+    "Self-host a small OCR model instead of sending documents to a cloud API"
+  ]
+},
+{
+  "alternatives": [
+    "Humanizer skills",
+    "Vale",
+    "textlint"
+  ],
+  "category": "AI Developer Utilities",
+  "dependencies": [
+    "Node.js 20+",
+    "Claude Code or compatible agent"
+  ],
+  "description": "Anti-slop humanizer skill for coding agents: detects machine-made writing habits, explains why, and rewrites in English, Indonesian and Mandarin while keeping facts intact.",
+  "documentation": "https://github.com/farrashaykar/not-just-x",
+  "features": [
+    "Created 2026-12-28; 637 stars / 0 forks when checked 2026-12-29 via GitHub, JavaScript, MIT, version 0.6.0 per README badge",
+    "Detects AI-writing habits with a 0-100 slop score where every point traces to a rule and a sentence; transforms prose, captions, product pages, docs, UI strings and code comments without inventing facts, leaving a gap for the user instead",
+    "One skill folder of plain Markdown references plus small Node scripts, zero dependencies; no frontier model required per README",
+    "Caveats: beta and days old; 0 forks when checked despite the star count, so treat adoption signals cautiously"
+  ],
+  "forks": 0,
+  "fullName": "farrashaykar/not-just-x",
+  "gettingStarted": "Add the skill to your coding agent per the README install steps, then ask it to check or rewrite a draft and review the slop score and flagged sentences.",
+  "githubUrl": "https://github.com/farrashaykar/not-just-x",
+  "id": "farrashaykar-not-just-x",
+  "installCommand": "Install as a Claude Code plugin / agent skill from the repo (Node.js 20+, zero dependencies; see README)",
+  "language": "JavaScript",
+  "languageColor": "#f1e05a",
+  "lastSyncedDate": "2026-12-29",
+  "lastUpdated": "2026-12-29",
+  "latestRelease": "0.6.0",
+  "launchDate": "2026-12-28",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT",
+  "name": "not-just-x",
+  "openSource": true,
+  "owner": "farrashaykar",
+  "releaseDate": "2026-12-28",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "farrashaykar-not-just-x",
+  "stars": 637,
+  "subcategory": "Anti-slop humanizer agent skill",
+  "tags": [
+    "Agent Skills",
+    "Humanizer",
+    "Writing",
+    "Claude Code",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "Clean AI-sounding copy in docs, READMEs and product pages before publishing",
+    "Check UI strings and code comments for machine-made phrasing inside an agent workflow",
+    "Rewrite in English, Indonesian or Mandarin while preserving the original facts"
+  ]
+},
+{
+  "alternatives": [
     "MCP Inspector",
     "mcporter"
   ],
