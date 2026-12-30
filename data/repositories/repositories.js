@@ -2,6 +2,290 @@
 export const repositoriesData = [
 {
   "alternatives": [
+    "Postman",
+    "Bruno",
+    "Insomnia"
+  ],
+  "category": "API Clients, Testing, Mocking & Documentation",
+  "dependencies": [
+    "macOS, Windows or Linux"
+  ],
+  "description": "A 1.7 MB API client for Mac, Windows and Linux that imports Postman and Bruno collections, with no account required.",
+  "documentation": "https://github.com/s-kris/transfuse",
+  "features": [
+    "Created 2026-12-29; 306 stars / 22 forks when checked 2026-12-30 via GitHub, Shell, MIT, v0.11.0",
+    "Imports Postman and Bruno collections; no account needed per the project description",
+    "Small 1.7 MB desktop client written in Blood per the project description",
+    "Caveats: days old and pre-1.0, with rapid releases; verify collection import fidelity before relying on it for critical requests"
+  ],
+  "forks": 22,
+  "fullName": "s-kris/transfuse",
+  "gettingStarted": "Download the release for your OS from GitHub, open Transfuse, and import a Postman or Bruno collection or create a new request.",
+  "githubUrl": "https://github.com/s-kris/transfuse",
+  "id": "s-kris-transfuse",
+  "installCommand": "Download the latest release for Mac, Windows or Linux from the GitHub releases page",
+  "language": "Shell",
+  "languageColor": "#89e051",
+  "lastSyncedDate": "2026-12-30",
+  "lastUpdated": "2026-12-30",
+  "latestRelease": "v0.11.0",
+  "launchDate": "2026-12-29",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT",
+  "name": "Transfuse",
+  "openSource": true,
+  "owner": "s-kris",
+  "releaseDate": "2026-12-29",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "s-kris-transfuse",
+  "stars": 306,
+  "subcategory": "Lightweight desktop API client",
+  "tags": [
+    "API Client",
+    "Postman Alternative",
+    "Bruno",
+    "Desktop",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "Send and organise API requests without a heavyweight client or account",
+    "Migrate existing Postman or Bruno collections to a lightweight desktop app",
+    "Test APIs locally on Mac, Windows or Linux"
+  ]
+},
+{
+  "alternatives": [
+    "Vale",
+    "textlint",
+    "Humanizer skills"
+  ],
+  "category": "AI Coding Agents",
+  "dependencies": [
+    "Claude Code, Codex or compatible coding agent"
+  ],
+  "description": "A skill for coding agents to write clearer button labels, dialogs, and error messages.",
+  "documentation": "https://github.com/rileycx/better-microcopy",
+  "features": [
+    "Created 2026-12-29; 267 stars / 5 forks when checked 2026-12-30 via GitHub, Python, 0BSD",
+    "Focuses agent output on clearer button labels, dialogs and error messages",
+    "Caveats: days old, no GitHub release yet when checked; review suggested copy against your product voice"
+  ],
+  "forks": 5,
+  "fullName": "rileycx/better-microcopy",
+  "gettingStarted": "Install the skill into your coding agent per the repo instructions, then ask the agent to review a screen's labels, dialogs and errors.",
+  "githubUrl": "https://github.com/rileycx/better-microcopy",
+  "id": "rileycx-better-microcopy",
+  "installCommand": "Add the skill to your coding agent following the instructions in the GitHub repo",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "lastSyncedDate": "2026-12-30",
+  "lastUpdated": "2026-12-29",
+  "latestRelease": null,
+  "launchDate": "2026-12-29",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "0BSD",
+  "name": "better-microcopy",
+  "openSource": true,
+  "owner": "rileycx",
+  "releaseDate": "2026-12-29",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "rileycx-better-microcopy",
+  "stars": 267,
+  "subcategory": "Microcopy skill for coding agents",
+  "tags": [
+    "Agent Skills",
+    "Microcopy",
+    "UX Writing",
+    "Coding Agents",
+    "0BSD"
+  ],
+  "trending": true,
+  "useCases": [
+    "Tighten UI copy in dialogs and error states during agent-assisted development",
+    "Review button labels for clarity before shipping a feature",
+    "Apply consistent microcopy rules across a codebase via your coding agent"
+  ]
+},
+{
+  "alternatives": [
+    "PlatformIO",
+    "Wokwi",
+    "Arduino IDE"
+  ],
+  "category": "AI Coding Agents",
+  "dependencies": [
+    "Local computer",
+    "AI coding agent",
+    "ESP32 / Arduino / Raspberry Pi Pico / STM32 board (or virtual board)"
+  ],
+  "description": "Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32: plans 3D wiring from the parts you own, writes and flashes firmware, tests on virtual or real boards, and generates printable cases.",
+  "documentation": "https://github.com/Keven-Crick/hardwire",
+  "features": [
+    "Created 2026-12-29; 136 stars / 13 forks when checked 2026-12-30 via GitHub, JavaScript, MIT, v1.1.11",
+    "Plans 3D wiring from parts you own, writes and flashes firmware, and tests on virtual or real boards per the project description",
+    "Generates printable cases for builds; local-first workbench",
+    "Caveats: days old with very rapid releases; verify wiring and firmware on virtual boards before flashing real hardware"
+  ],
+  "forks": 13,
+  "fullName": "Keven-Crick/hardwire",
+  "gettingStarted": "Install Hardwire locally per the repo instructions, tell your agent what you want to build and what parts you own, then review the 3D wiring plan before flashing.",
+  "githubUrl": "https://github.com/Keven-Crick/hardwire",
+  "id": "keven-crick-hardwire",
+  "installCommand": "Follow the install instructions in the GitHub repo (runs locally on your own computer)",
+  "language": "JavaScript",
+  "languageColor": "#f1e05a",
+  "lastSyncedDate": "2026-12-30",
+  "lastUpdated": "2026-12-30",
+  "latestRelease": "v1.1.11",
+  "launchDate": "2026-12-29",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT",
+  "name": "Hardwire",
+  "openSource": true,
+  "owner": "Keven-Crick",
+  "releaseDate": "2026-12-29",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "keven-crick-hardwire",
+  "stars": 136,
+  "subcategory": "AI agent workbench for embedded hardware",
+  "tags": [
+    "Embedded",
+    "ESP32",
+    "Arduino",
+    "Firmware",
+    "AI Agents",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "Prototype ESP32, Arduino, Pico or STM32 builds with an AI agent planning the wiring",
+    "Test firmware on a virtual board before connecting real hardware",
+    "Generate a printable case and build guide from the parts you already own"
+  ]
+},
+{
+  "alternatives": [
+    "Cloudflare Dashboard",
+    "FlareBar",
+    "Grafana"
+  ],
+  "category": "DevOps, Cloud Infra, Containers & Orchestration",
+  "dependencies": [
+    "Apple silicon Mac",
+    "macOS 15 or later",
+    "Cloudflare account"
+  ],
+  "description": "Lightweight open-source macOS menu bar app (567 KB) for monitoring Cloudflare Workers: requests, usage limits, CPU time, errors, builds, deployments and estimated costs with read-only API access.",
+  "documentation": "https://github.com/rezaularif/Cloudy",
+  "features": [
+    "Created 2026-12-28, launched on Product Hunt 2026-12-29; 35 stars / 1 fork when checked 2026-12-30 via GitHub, MIT, v0.0.9",
+    "Free and open source, read-only access to Cloudflare; token stored in macOS Keychain per the launch listing",
+    "Tracks requests left, error spikes, CPU time, builds/deployments and estimated Workers costs across accounts",
+    "Caveats: Apple silicon Macs on macOS 15+ only; pre-1.0 and days old"
+  ],
+  "forks": 1,
+  "fullName": "rezaularif/Cloudy",
+  "gettingStarted": "Download the Apple silicon build from GitHub releases, launch it, and connect a Cloudflare account with a read-only API token.",
+  "githubUrl": "https://github.com/rezaularif/Cloudy",
+  "id": "rezaularif-cloudy",
+  "installCommand": "Download Cloudy for Apple silicon from the GitHub releases page (macOS 15 or later)",
+  "language": "HTML",
+  "languageColor": "#e34c26",
+  "lastSyncedDate": "2026-12-30",
+  "lastUpdated": "2026-12-29",
+  "latestRelease": "v0.0.9",
+  "launchDate": "2026-12-29",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT",
+  "name": "Cloudy",
+  "openSource": true,
+  "owner": "rezaularif",
+  "releaseDate": "2026-12-28",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "rezaularif-cloudy",
+  "stars": 35,
+  "subcategory": "Cloudflare Workers monitor for macOS menu bar",
+  "tags": [
+    "Cloudflare Workers",
+    "macOS",
+    "Menu Bar",
+    "Monitoring",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "Check remaining Workers requests and error rates from the Mac menu bar",
+    "Confirm a deployment went live without opening the Cloudflare dashboard",
+    "Monitor multiple Cloudflare accounts together with read-only tokens"
+  ]
+},
+{
+  "alternatives": [
+    "Agent skill collections",
+    "Claude Code skills",
+    "Codex skills"
+  ],
+  "category": "AI Coding Agents",
+  "dependencies": [
+    "Claude Code or Codex"
+  ],
+  "description": "Three elemental agent skills - design-principles, project-goals, and empirical-research - forming one closed loop for autonomous agents; Claude Code and Codex compatible.",
+  "documentation": "https://github.com/frankchu91/elemental-agent-skills",
+  "features": [
+    "Created 2026-12-29; 133 stars / 25 forks when checked 2026-12-30 via GitHub, Python, MIT, v0.2.1",
+    "Three skills (design-principles, project-goals, empirical-research) designed as one closed loop for autonomous agents",
+    "Claude Code / Codex compatible per the project description",
+    "Caveats: days old and pre-1.0; skill quality depends on the underlying model and project context"
+  ],
+  "forks": 25,
+  "fullName": "frankchu91/elemental-agent-skills",
+  "gettingStarted": "Install the three skills into your agent per the repo instructions, then invoke them when planning or researching a project.",
+  "githubUrl": "https://github.com/frankchu91/elemental-agent-skills",
+  "id": "frankchu91-elemental-agent-skills",
+  "installCommand": "Add the skills to Claude Code or Codex following the instructions in the GitHub repo",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "lastSyncedDate": "2026-12-30",
+  "lastUpdated": "2026-12-30",
+  "latestRelease": "v0.2.1",
+  "launchDate": "2026-12-29",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT",
+  "name": "elemental-agent-skills",
+  "openSource": true,
+  "owner": "frankchu91",
+  "releaseDate": "2026-12-29",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "frankchu91-elemental-agent-skills",
+  "stars": 133,
+  "subcategory": "Design, goals and research skills for autonomous agents",
+  "tags": [
+    "Agent Skills",
+    "Claude Code",
+    "Codex",
+    "Autonomous Agents",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "Give an autonomous coding agent explicit design principles and project goals",
+    "Run empirical research loops inside an agent workflow",
+    "Standardise agent behaviour across Claude Code and Codex projects"
+  ]
+},
+{
+  "alternatives": [
     "PostHog",
     "Plausible",
     "Umami"
