@@ -2,6 +2,55 @@ export const masterToolsData = [
 {
   "alternatives": [
     "Cursor",
+    "Conductor",
+    "Claude Code"
+  ],
+  "category": "AI Coding Assistants & Agents",
+  "description": "Multiplayer desktop workspace for coding agents: co-edit a shared plan, run agents in parallel in separate Git worktrees, and review diffs and PRs beside the plan.",
+  "featured": false,
+  "features": [
+    "Show HN 2026-12-28; official site and terms checked 2026-12-29",
+    "Supports 25 coding agents per the launch page, six as native chat (including Claude Code and Codex) and the rest via their CLI in a built-in terminal; MCP servers configured once are written into each agent's config",
+    "Pricing checked 2026-12-29: Free for up to 5 seats, no card; Pro billed per seat monthly/yearly for 1-50 seats (exact price not stated on the launch page when checked), Custom above 50; every plan includes every feature, plans differ only in seats; agent model usage is billed by your providers separately",
+    "Caveats: brand new and still changing per its own terms; repositories and credentials stay on your machine while work items, documents, comments and sessions sync; a worktree separates files, not databases or credentials"
+  ],
+  "github": null,
+  "id": "chord",
+  "image": null,
+  "lastSyncedDate": "2026-12-29",
+  "lastVerified": "2026-12-29",
+  "launchDate": "2026-12-28",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "logo": "https://www.google.com/s2/favicons?domain=chord.xerus.ai&sz=128",
+  "name": "Chord",
+  "openSource": false,
+  "platform": [
+    "macOS (Apple silicon)",
+    "Windows x64",
+    "Linux x64"
+  ],
+  "pricing": "Freemium",
+  "slug": "chord",
+  "status": "verified",
+  "subcategory": "Multiplayer workspace for parallel coding agents",
+  "tags": [
+    "AI Coding Assistants & Agents",
+    "Coding Agents",
+    "Git Worktrees",
+    "Team Collaboration"
+  ],
+  "trending": true,
+  "useCases": [
+    "Plan work with your team and the agent in one shared, versioned document before any code is written",
+    "Run several coding agents in parallel, each in its own Git worktree and branch, without file collisions",
+    "Review diffs, checks and pull requests beside the plan, and fork or rewind a lane to try another approach"
+  ],
+  "website": "https://chord.xerus.ai"
+},
+{
+  "alternatives": [
+    "Cursor",
     "Claude Code",
     "Codex"
   ],
