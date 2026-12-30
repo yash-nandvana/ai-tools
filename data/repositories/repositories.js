@@ -2,6 +2,180 @@
 export const repositoriesData = [
 {
   "alternatives": [
+    "git bisect",
+    "Dependabot",
+    "Renovate"
+  ],
+  "category": "Code Quality Tools",
+  "dependencies": [
+    "Python 3.10+",
+    "pip/venv"
+  ],
+  "description": "Find which Python dependency-update combinations broke your tests: delta debugging over pinned snapshots in fresh isolated venvs, running your own test command.",
+  "documentation": "https://github.com/DoneitP1/DepBisect",
+  "features": [
+    "Created 2026-12-27; 252 stars / 16 forks when checked 2026-12-28 via GitHub, Python, MIT, v0.5.0 released 2026-12-27",
+    "Compares pinned dependency snapshots, builds an isolated venv per candidate, runs your test command (pytest or any documented exit-code command) and delta-debugs to a locally minimal failing combination, including interactions no single upgrade reproduces",
+    "Lockfile-aware: exact name==version pins and a restricted native uv.lock subset; JSON probe reports; install conflicts and timeouts are UNKNOWN, never counted as pass or regression",
+    "Caveats: Python only, needs complete pinned snapshots and a trusted offline wheelhouse; not a resolver, vulnerability scanner or security sandbox"
+  ],
+  "forks": 16,
+  "fullName": "DoneitP1/DepBisect",
+  "gettingStarted": "Install depbisect-cli from PyPI, export good/bad pinned snapshots, then run depbisect bisect good.txt bad.txt with your project, wheelhouse and test command.",
+  "githubUrl": "https://github.com/DoneitP1/DepBisect",
+  "id": "doneitp1-depbisect",
+  "installCommand": "python -m pip install depbisect-cli (Python 3.10+; 3.11+ for uv lockfiles)",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "lastSyncedDate": "2026-12-28",
+  "lastUpdated": "2026-12-27",
+  "latestRelease": "v0.5.0",
+  "launchDate": "2026-12-27",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT",
+  "name": "DepBisect",
+  "openSource": true,
+  "owner": "DoneitP1",
+  "releaseDate": "2026-12-27",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "doneitp1-depbisect",
+  "stars": 252,
+  "subcategory": "Dependency regression debugging for Python",
+  "tags": [
+    "Python",
+    "Dependencies",
+    "Delta Debugging",
+    "Testing",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "A grouped Dependabot/Renovate update breaks CI but each upgrade alone passes",
+    "Shrink a failing lockfile change to the smallest reproducible package set before filing an upstream bug",
+    "Verify a suspected dependency interaction in clean, repeatable environments"
+  ]
+},
+{
+  "alternatives": [
+    "Camelot",
+    "Tabula",
+    "AWS Textract"
+  ],
+  "category": "Data Utilities",
+  "dependencies": [
+    "Node.js or browser",
+    "pdfjs-dist (PDF only)"
+  ],
+  "description": "Turn messy HTML and text-based PDF tables into clean JSON with a 39 KB model, offline in Node.js and browsers, no API key required.",
+  "documentation": "https://github.com/context-dot-dev/tablextract",
+  "features": [
+    "Created 2026-12-27; 84 stars / 7 forks when checked 2026-12-28 via GitHub, TypeScript, MIT, no GitHub release yet",
+    "39 KB model runs offline in Node.js, browsers and edge workers; HTML extraction has no runtime dependencies; PDF via pdfjs-dist for selectable-text PDFs; nested headers become header paths like Week > Week 2 in JSON records",
+    "Maker-reported benchmark: 0.709 mean per-table record F1 on 195 tables from 179 real PDF pages at 0.04 median seconds/page (not independently verified)",
+    "Caveats: scanned PDFs need OCR first; browser use requires serving the model file from your own assets"
+  ],
+  "forks": 7,
+  "fullName": "context-dot-dev/tablextract",
+  "gettingStarted": "npm install @context-dot-dev/tablextract, call extract(html) for records, or run the CLI with npx on an HTML/PDF file.",
+  "githubUrl": "https://github.com/context-dot-dev/tablextract",
+  "id": "context-dot-dev-tablextract",
+  "installCommand": "npm install @context-dot-dev/tablextract (CLI: npx @context-dot-dev/tablextract json file.html)",
+  "language": "TypeScript",
+  "languageColor": "#3178c6",
+  "lastSyncedDate": "2026-12-28",
+  "lastUpdated": "2026-12-27",
+  "latestRelease": null,
+  "launchDate": "2026-12-27",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT",
+  "name": "tablextract",
+  "openSource": true,
+  "owner": "context-dot-dev",
+  "releaseDate": "2026-12-27",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "context-dot-dev-tablextract",
+  "stars": 84,
+  "subcategory": "Offline HTML/PDF table extraction to JSON",
+  "tags": [
+    "Table Extraction",
+    "PDF",
+    "HTML",
+    "JSON",
+    "Offline",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "Extract structured JSON records from HTML tables without an LLM API call",
+    "Parse tables out of text-based PDF reports locally, keeping data on-device",
+    "Feed clean table records into RAG or analytics pipelines from Node or the browser"
+  ]
+},
+{
+  "alternatives": [
+    "llama.cpp",
+    "vLLM",
+    "Ollama"
+  ],
+  "category": "Local AI, Model Weights, Quantization & Inference Engines",
+  "dependencies": [
+    "NVIDIA Ampere GPU (sm_86/sm_80)",
+    "CUDA 12.8",
+    "Python 3.10+"
+  ],
+  "description": "Ampere-first LLM inference engine: run GGUF models fast on RTX 30 series, A6000 or A100, with OpenAI/Anthropic-compatible API and multi-GPU tensor parallelism.",
+  "documentation": "https://github.com/alesha-pro/Tundra",
+  "features": [
+    "Created 2026-12-26; 166 stars / 12 forks when checked 2026-12-28 via GitHub, C++, MIT, v0.1.0 released 2026-12-27",
+    "CUDA 12.8 kernels tuned natively for Ampere (sm_86/sm_80); GGUF weights, built-in web chat, OpenAI- and Anthropic-compatible /v1 API, vision, prompt caching and tool calling for supported models",
+    "Run models larger than VRAM by streaming experts from RAM or NVMe; native tensor parallelism across 1, 2 or 4 cards; prebuilt Linux and Windows packages",
+    "Caveats: Ampere GPUs only (RTX 30/A6000/A100), v0.1.0 days old; headline tok/s figures are the maker's own benchmarks"
+  ],
+  "forks": 12,
+  "fullName": "alesha-pro/Tundra",
+  "gettingStarted": "Download the v0.1.0 release for Linux or Windows, set up a model profile with the included tools, then open the web chat or connect to the /v1 API.",
+  "githubUrl": "https://github.com/alesha-pro/Tundra",
+  "id": "alesha-pro-tundra",
+  "installCommand": "Download the v0.1.0 Linux/Windows release from GitHub (NVIDIA Ampere sm_86/sm_80, CUDA 12.8, Python 3.10+)",
+  "language": "C++",
+  "languageColor": "#f34b7d",
+  "lastSyncedDate": "2026-12-28",
+  "lastUpdated": "2026-12-28",
+  "latestRelease": "v0.1.0",
+  "launchDate": "2026-12-26",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT",
+  "name": "Tundra",
+  "openSource": true,
+  "owner": "alesha-pro",
+  "releaseDate": "2026-12-26",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "alesha-pro-tundra",
+  "stars": 166,
+  "subcategory": "Ampere-tuned GGUF inference engine",
+  "tags": [
+    "LLM Inference",
+    "Local AI",
+    "GGUF",
+    "CUDA",
+    "Ampere",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "Serve local GGUF models fast on an RTX 3090 you already own",
+    "Point OpenAI-compatible apps at a local Ampere inference server",
+    "Fit MoE models larger than VRAM via RAM/NVMe expert streaming"
+  ]
+},
+{
+  "alternatives": [
     "MCP Inspector",
     "mcporter"
   ],
