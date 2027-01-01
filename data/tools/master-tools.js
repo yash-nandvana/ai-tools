@@ -1,6 +1,55 @@
 export const masterToolsData = [
 {
   "alternatives": [
+    "GitHub Codespaces",
+    "Daytona",
+    "E2B"
+  ],
+  "category": "DevOps & Cloud Infrastructure",
+  "description": "A cloud Linux machine for every git worktree, so parallel coding agents run dev servers, tests and builds remotely while you keep editing locally.",
+  "featured": false,
+  "features": [
+    "Launched on Product Hunt 2026-12-30; official site tesser.sh checked 2026-12-31 (YC Winter 2027 batch per launch listing)",
+    "Each worktree gets its own Linux VM (Ubuntu 24.04, Node, Bun, Docker with Compose by default); changed files sync from your local checkout and the app still opens at localhost per the official site",
+    "Pricing checked 2026-12-31: Free plan with $5 credit, no card; machines billed by the second while awake ($0.045/hr small to $0.29/hr xlarge); Pro $20/mo with $20 usage included, Max $100/mo, Ultra $500/mo",
+    "Caveats: machines are disposable and removed after 16 hours asleep, so keep nothing important only there; own-AWS/hardware needs at least Pro, own hardware must be x86-64 with KVM"
+  ],
+  "github": null,
+  "id": "tesser",
+  "image": null,
+  "lastSyncedDate": "2026-12-31",
+  "lastVerified": "2026-12-31",
+  "launchDate": "2026-12-30",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "logo": "https://www.google.com/s2/favicons?domain=tesser.sh&sz=128",
+  "name": "Tesser",
+  "openSource": false,
+  "platform": [
+    "Web",
+    "CLI"
+  ],
+  "pricing": "Freemium",
+  "slug": "tesser",
+  "status": "verified",
+  "subcategory": "Cloud VM per git worktree for coding agents",
+  "tags": [
+    "DevOps & Cloud Infrastructure",
+    "Coding Agents",
+    "Git Worktrees",
+    "Cloud VMs",
+    "Dev Environments"
+  ],
+  "trending": true,
+  "useCases": [
+    "Run several coding agents in parallel worktrees without port collisions or melting your laptop",
+    "Offload dev servers, tests and builds to a disposable VM per branch while editing locally",
+    "Run machines in your own AWS account or on your own Linux hardware on paid plans"
+  ],
+  "website": "https://tesser.sh"
+},
+{
+  "alternatives": [
     "Cursor",
     "Conductor",
     "Claude Code"

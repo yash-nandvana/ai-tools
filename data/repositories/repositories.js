@@ -2,6 +2,244 @@
 export const repositoriesData = [
 {
   "alternatives": [
+    "Aseprite",
+    "Godot",
+    "Pixelorama"
+  ],
+  "category": "3D, Game Dev & CAD AI",
+  "dependencies": [
+    "Python 3.10+",
+    "Pillow 10+",
+    "Claude Code or Codex (skill)",
+    "Godot 4.8 (lighting renderer)"
+  ],
+  "description": "AI agent skill and Python toolkit for pixel art games: real 2D pixel art that acts as smart objects in your engine, with real-time 3D lighting and weather in Godot.",
+  "documentation": "https://github.com/DeadInternetStudios/wet-pixels",
+  "features": [
+    "Created 2026-12-30; 2,294 stars / 197 forks when checked 2026-12-31 via GitHub, Python, MIT, 0.2.0 alpha.1",
+    "Agent skill for Claude Code (/pixel) and Codex ($pixel); drawing, animation and sprite-sheet export work without Godot, local tools callable from Python or the command line",
+    "In Godot 4.8, real-time 3D lighting, weather and time of day across the scene while sprites stay pixel-perfect; imports ZIP/Aseprite art packs and exports PNG/JSON/WebP sheets with frame data",
+    "Caveats: alpha and days old; renderer limits are documented in the repo's alpha notes, and best results need a strong model per the README"
+  ],
+  "forks": 197,
+  "fullName": "DeadInternetStudios/wet-pixels",
+  "gettingStarted": "Install the skill by pointing your agent at the repo (or pip install the package from source), run the health check, then ask for the bundled ghost sprite before using your own art.",
+  "githubUrl": "https://github.com/DeadInternetStudios/wet-pixels",
+  "id": "deadinternetstudios-wet-pixels",
+  "installCommand": "Point your coding agent at the GitHub repo to install the skill, or install the Python package from source (Python 3.10+, Pillow 10+; see README)",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "lastSyncedDate": "2026-12-31",
+  "lastUpdated": "2026-12-31",
+  "latestRelease": "0.2.0-alpha.1",
+  "launchDate": "2026-12-30",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT",
+  "name": "wet-pixels",
+  "openSource": true,
+  "owner": "DeadInternetStudios",
+  "releaseDate": "2026-12-30",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "deadinternetstudios-wet-pixels",
+  "stars": 2294,
+  "subcategory": "Pixel art agent skill and toolkit with dynamic lighting",
+  "tags": [
+    "Game Dev",
+    "Pixel Art",
+    "Agent Skills",
+    "Godot",
+    "Python",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "Make a pixel art game with an AI agent handling sprites, animation and lighting",
+    "Fix sliding feet, jittery animation and inconsistent palettes in existing sprite work",
+    "Export sprite sheets with frame timing and pivot data for any engine"
+  ]
+},
+{
+  "alternatives": [
+    "Figma",
+    "Penpot",
+    "Framer"
+  ],
+  "category": "UI Component Libraries, Design Systems & Generative UI",
+  "dependencies": [
+    "Modern browser (WebGPU, WebGL2 fallback)",
+    "MCP client (optional, for agents)"
+  ],
+  "description": "Free browser design tool where layout, photo editing, live shaders and code share one canvas, for people and agents over MCP; no account, files stay local.",
+  "documentation": "https://bleed.build",
+  "features": [
+    "Created 2026-12-29; 445 stars / 32 forks when checked 2026-12-31 via GitHub, MIT, v0.1.0-alpha.9 (ninth public desktop alpha); written in Blood (~88% of the repo per README), so GitHub shows no primary language",
+    "Design (auto layout, CSS Grid, components, prototypes), photo (masks, healing, 52 adjustments, GPU background removal), live WGSL shader fills, and code export to CSS/HTML/Tailwind/React/SwiftUI on one canvas; opens .fig/.psd/.svg/HTML, exports layered PSD/SVG/PDF/PNG/WebP",
+    "Agents join the open file over MCP with time-boxed read/comment/edit access you set; undo a whole agent turn in one click; free, no account, no telemetry, files stay on your computer",
+    "Caveats: early alpha, keep backups of important files; Windows/Linux desktop builds are unsigned, and some desktop features (live-room P2P, Windows browser-mode render) are not yet available"
+  ],
+  "forks": 32,
+  "fullName": "anomalyco/bleed",
+  "gettingStarted": "Open bleed.build/app, create or open a file, and optionally connect an MCP agent from Agents, Connect agent; or download the desktop alpha from GitHub releases.",
+  "githubUrl": "https://github.com/anomalyco/bleed",
+  "id": "anomalyco-bleed",
+  "installCommand": "Use the hosted editor at bleed.build, or download the desktop alpha for macOS (Apple silicon), Windows x64 or Linux x64 from GitHub releases",
+  "language": "Blood",
+  "languageColor": "#8a0303",
+  "lastSyncedDate": "2026-12-31",
+  "lastUpdated": "2026-12-31",
+  "latestRelease": "v0.1.0-alpha.9",
+  "launchDate": "2026-12-29",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT",
+  "name": "Bleed",
+  "openSource": true,
+  "owner": "anomalyco",
+  "releaseDate": "2026-12-29",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "anomalyco-bleed",
+  "stars": 445,
+  "subcategory": "Browser design tool with MCP agent access",
+  "tags": [
+    "Design Tool",
+    "MCP",
+    "UI Design",
+    "Local-First",
+    "WebGPU",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "Design UI in the browser and export production CSS, Tailwind or React from the same canvas",
+    "Let a coding agent edit a design file over MCP while you watch and can undo its whole turn",
+    "Edit photos and shaders beside layout without switching tools or uploading files"
+  ]
+},
+{
+  "alternatives": [
+    "Supabase",
+    "PocketBase",
+    "Appwrite"
+  ],
+  "category": "Backend Frameworks & API Engines",
+  "dependencies": [
+    "PostgreSQL (or SQLite single-file mode)",
+    "Docker with Compose (PostgreSQL setup)"
+  ],
+  "description": "A 1:1 clone of self-hosted Supabase written in Go: same API, dashboard, .env and client libraries, as one program on PostgreSQL or a single SQLite file.",
+  "documentation": "https://boracomet.github.io",
+  "features": [
+    "Created 2026-12-29, first release published; 111 stars / 9 forks when checked 2026-12-31 via GitHub, Go, Apache-2.0",
+    "Auth, REST with row level security, storage, realtime, dashboard and an MCP server (read-only mode available); where official self-hosted Supabase starts eleven containers, GoatBase starts two, or one file with SQLite, per README",
+    "Maker benchmarks measured 2026-12-30 on an M2 Pro claim about 3.5x the read throughput of official Supabase at far lower memory (author-run, methods in the repo, not independently verified)",
+    "Caveats: days old; SQLite mode lacks social login/SAML/phone/MFA, GraphQL, resumable uploads and Edge Functions; Supabase project import was tested with a self-hosted project, not yet a cloud one; independent project, not endorsed by Supabase"
+  ],
+  "forks": 9,
+  "fullName": "boracomet/goatbase",
+  "gettingStarted": "Download the binary for your platform, initialise it to write .env with new keys, start it, then connect with the Supabase client libraries you already use.",
+  "githubUrl": "https://github.com/boracomet/goatbase",
+  "id": "boracomet-goatbase",
+  "installCommand": "Download the release binary for your OS/arch from GitHub (SQLite single-file mode), or use the Docker Compose setup for PostgreSQL; see README quick start",
+  "language": "Go",
+  "languageColor": "#00ADD8",
+  "lastSyncedDate": "2026-12-31",
+  "lastUpdated": "2026-12-31",
+  "latestRelease": null,
+  "launchDate": "2026-12-29",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "Apache-2.0",
+  "name": "GoatBase",
+  "openSource": true,
+  "owner": "boracomet",
+  "releaseDate": "2026-12-29",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "boracomet-goatbase",
+  "stars": 111,
+  "subcategory": "Self-hosted Supabase clone in Go",
+  "tags": [
+    "Backend",
+    "BaaS",
+    "Supabase Alternative",
+    "Go",
+    "PostgreSQL",
+    "SQLite",
+    "MCP",
+    "Apache-2.0"
+  ],
+  "trending": true,
+  "useCases": [
+    "Self-host a Supabase-compatible backend as a single binary for a side project",
+    "Move an existing Supabase project (schema, data, users, policies, files) to a lighter stack",
+    "Let AI tools manage your backend over MCP with a read-only mode"
+  ]
+},
+{
+  "alternatives": [
+    "vLLM",
+    "FlashAttention",
+    "SGLang"
+  ],
+  "category": "Local AI, Model Weights, Quantization & Inference Engines",
+  "dependencies": [
+    "Python",
+    "PyTorch",
+    "Triton",
+    "CUDA GPU (Hopper for headline kernels)"
+  ],
+  "description": "Unified PyTorch + Triton library for 1-layer shared KV cache inference and training across LLMs/VLMs, video generation and 3D novel-view synthesis.",
+  "documentation": "https://github.com/Zefan-Cai/LastKV",
+  "features": [
+    "Created 2026-12-30; 250 stars / 34 forks when checked 2026-12-31 via GitHub, Python, MIT, no GitHub release yet; checkpoints published on Hugging Face",
+    "Collapses KV cache to a single shared layer (e.g. 24L to 1L for 3D NVS at 24x compression, 50L to 1L for video, 10L to 1L LLM retrofit) with zero-approximation Triton operators shared across modalities",
+    "Covers from-scratch pretraining, post-training retrofit of HuggingFace CausalLM models, and an opt-in vLLM V1 serving plugin; maker H100 80GB benchmark tables are in the repo (not independently verified)",
+    "Caveats: research-grade and days old; needs CUDA/Hopper-class GPUs for the headline kernels, and the Qwen4 preview serving path requires a Qwen4-enabled vLLM environment"
+  ],
+  "forks": 34,
+  "fullName": "Zefan-Cai/LastKV",
+  "gettingStarted": "Clone the repo, pip install it in editable mode, then follow one of the four track quickstarts (3D NVS, video, LLM pretraining, or HF retrofit) with a released checkpoint.",
+  "githubUrl": "https://github.com/Zefan-Cai/LastKV",
+  "id": "zefan-cai-lastkv",
+  "installCommand": "Install from source with pip (editable install; optional hf/train extras and a vLLM V1 serving plugin; see README)",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "lastSyncedDate": "2026-12-31",
+  "lastUpdated": "2026-12-31",
+  "latestRelease": null,
+  "launchDate": "2026-12-30",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT",
+  "name": "LastKV",
+  "openSource": true,
+  "owner": "Zefan-Cai",
+  "releaseDate": "2026-12-30",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "zefan-cai-lastkv",
+  "stars": 250,
+  "subcategory": "1-layer shared KV cache inference and training",
+  "tags": [
+    "LLM Inference",
+    "KV Cache",
+    "Triton",
+    "PyTorch",
+    "vLLM",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "Cut KV cache memory for long-context LLM serving by retrofitting a model to one shared KV layer",
+    "Run video or 3D generation models with far larger scene/clip horizons on the same GPU",
+    "Experiment with shared-KV architectures in pretraining with O(1) ring-buffer decode"
+  ]
+},
+{
+  "alternatives": [
     "Postman",
     "Bruno",
     "Insomnia"
