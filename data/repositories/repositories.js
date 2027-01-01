@@ -2,6 +2,285 @@
 export const repositoriesData = [
 {
   "alternatives": [
+    "HyperFrames",
+    "Remotion"
+  ],
+  "category": "Developer Utilities, TUI, CLI & Productivity",
+  "dependencies": [
+    "ffmpeg",
+    "Linux, macOS (Apple silicon) or Windows"
+  ],
+  "description": "Open-source HTML-to-video renderer with its own HTML/CSS engine: renders HTML, CSS, SVG, canvas, WebGL and GSAP animations to MP4, WebM, MOV or GIF from the CLI, with no browser or GPU.",
+  "documentation": "https://github.com/bikinmotion/bloodmotion",
+  "features": [
+    "Created 2026-12-26; Product Hunt launch 2026-12-30; 479 stars / 48 forks when checked 2027-01-01 via GitHub, Apache-2.0; written in Blood (GitHub shows HTML as primary language)",
+    "Own HTML/CSS engine, so no Chrome, Puppeteer or GPU; README claims a 60s 1080p60 film renders in 16.1s on 8 cores",
+    "Incremental re-render draws only changed frames; `bloodmotion check` lists unsupported page features; JSON reports and an agent skill file",
+    "Caveats: days old, needs ffmpeg, macOS WebGL and some WebGPU paths unsupported per README"
+  ],
+  "forks": 48,
+  "fullName": "bikinmotion/bloodmotion",
+  "gettingStarted": "Install with the release installer, install ffmpeg, save an HTML page, and render it with the bloodmotion CLI; run `bloodmotion doctor` to check setup.",
+  "githubUrl": "https://github.com/bikinmotion/bloodmotion",
+  "id": "bikinmotion-bloodmotion",
+  "installCommand": "curl -fsSL https://github.com/bikinmotion/bloodmotion/releases/latest/download/install.sh | sh",
+  "language": "HTML",
+  "languageColor": "#e34c26",
+  "lastSyncedDate": "2027-01-01",
+  "lastUpdated": "2027-01-01",
+  "latestRelease": null,
+  "launchDate": "2026-12-30",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "Apache-2.0",
+  "name": "Bloodmotion",
+  "openSource": true,
+  "owner": "bikinmotion",
+  "releaseDate": "2026-12-26",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "bikinmotion-bloodmotion",
+  "stars": 479,
+  "subcategory": "HTML-to-video rendering",
+  "tags": [
+    "HTML to Video",
+    "Video Rendering",
+    "CLI",
+    "AI Agents",
+    "Apache-2.0"
+  ],
+  "trending": true,
+  "useCases": [
+    "Render programmatic HTML/CSS animations to video in CI or scripts",
+    "Generate launch/product videos with coding agents without a headless browser",
+    "Re-render video quickly after small page changes"
+  ]
+},
+{
+  "alternatives": [
+    "21st",
+    "v0"
+  ],
+  "category": "UI Component Libraries, Design Systems & Generative UI",
+  "dependencies": [
+    "Claude Code or Claude app"
+  ],
+  "description": "A Claude skill that redesigns AI-generated ('vibecoded') dashboards layer by layer — spacing, color, icons, type and charts — while keeping the underlying data unchanged.",
+  "documentation": "https://github.com/yasirnoori/unslop-dashboard",
+  "features": [
+    "Created 2026-12-31; 350 stars / 15 forks when checked 2027-01-01 via GitHub, CSS, MIT",
+    "Fixes one layer at a time: space, color, icons, type, then charts drawn from real data",
+    "Lists content first and checks it at the end so names, numbers and dates stay the same",
+    "Caveats: a skill/prompt pack, not a standalone app; output quality depends on the model and input screen"
+  ],
+  "forks": 15,
+  "fullName": "yasirnoori/unslop-dashboard",
+  "gettingStarted": "Clone the repo, copy the inner unslop-dashboard folder into ~/.claude/skills/, then ask Claude to 'Unslop this dashboard' with your code or screenshot.",
+  "githubUrl": "https://github.com/yasirnoori/unslop-dashboard",
+  "id": "yasirnoori-unslop-dashboard",
+  "installCommand": "git clone https://github.com/yasirnoori/unslop-dashboard.git && cp -r unslop-dashboard/unslop-dashboard ~/.claude/skills/",
+  "language": "CSS",
+  "languageColor": "#663399",
+  "lastSyncedDate": "2027-01-01",
+  "lastUpdated": "2027-01-01",
+  "latestRelease": null,
+  "launchDate": "2026-12-31",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT",
+  "name": "Unslop Dashboard",
+  "openSource": true,
+  "owner": "yasirnoori",
+  "releaseDate": "2026-12-31",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "yasirnoori-unslop-dashboard",
+  "stars": 350,
+  "subcategory": "Claude dashboard design skill",
+  "tags": [
+    "Claude Skill",
+    "Dashboard Design",
+    "UI Design",
+    "AI Agents",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "Make an AI-generated admin dashboard look designed",
+    "Apply consistent spacing, color and typography rules via Claude Code",
+    "Redesign a dashboard screenshot or Figma frame without changing its data"
+  ]
+},
+{
+  "alternatives": [
+    "ripgrep",
+    "CLIP"
+  ],
+  "category": "CLI Utilities",
+  "dependencies": [
+    "macOS, Linux or Windows"
+  ],
+  "description": "Ripgrep for local images in Rust: search image folders by objects, spatial layout, OCR text, exclusions, duplicates and CLIP similarity, built for terminals, CI and AI coding agents, fully local with zero telemetry.",
+  "documentation": "https://sunmodza.github.io/picgrep/",
+  "features": [
+    "Created 2026-12-29; Show HN 2026-12-31; 322 stars / 9 forks when checked 2027-01-01 via GitHub, Rust, MIT; MCP Registry listed per README",
+    "Query syntax for counts, layout and exclusions, e.g. picgrep -r \"cat{2} on sofa -dog\", plus OCR and CLIP search",
+    "100% local, offline-ready, read-only, zero telemetry; bundles ONNX Runtime and starter models",
+    "Caveats: days old; detection/OCR quality depends on bundled models and image type"
+  ],
+  "forks": 9,
+  "fullName": "sunmodza/picgrep",
+  "gettingStarted": "Install with the one-line installer (macOS/Linux/Windows), then run picgrep -r with an object/OCR/CLIP query against an image folder.",
+  "githubUrl": "https://github.com/sunmodza/picgrep",
+  "id": "sunmodza-picgrep",
+  "installCommand": "curl -fsSL https://sunmodza.github.io/picgrep/install.sh | sh",
+  "language": "Rust",
+  "languageColor": "#dea584",
+  "lastSyncedDate": "2027-01-01",
+  "lastUpdated": "2027-01-01",
+  "latestRelease": null,
+  "launchDate": "2026-12-31",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT",
+  "name": "Picgrep",
+  "openSource": true,
+  "owner": "sunmodza",
+  "releaseDate": "2026-12-29",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "sunmodza-picgrep",
+  "stars": 322,
+  "subcategory": "Local image search CLI",
+  "tags": [
+    "Image Search",
+    "CLI",
+    "Rust",
+    "OCR",
+    "CLIP",
+    "AI Agents",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "Find images by content in large local folders or repos",
+    "Let AI coding agents search screenshots and assets from the terminal",
+    "CI checks for duplicate or unwanted images"
+  ]
+},
+{
+  "alternatives": [
+    "SkyDive"
+  ],
+  "category": "AI Coding Assistants, CLI Agents & LLM Tools",
+  "dependencies": [
+    "macOS 26+ (Apple Silicon)",
+    "OpenRouter API key"
+  ],
+  "description": "Open-source voice control for Mac in ~2 MB of pure Swift: talk to drive apps and AI agents hands-free via OpenRouter, without a ChatGPT membership, with spoken replies and remembered taught words.",
+  "documentation": "https://github.com/KinGao294/voicedive",
+  "features": [
+    "Created 2026-12-31; 303 stars / 65 forks when checked 2027-01-01 via GitHub, Swift, PolyForm Noncommercial 1.0.0",
+    "Pure Swift, zero dependencies, ~2 MB; macOS 26+ on Apple Silicon per README badges",
+    "Uses OpenRouter instead of a ChatGPT Pro/Business membership; README estimates about 1.5 CNY per continuous hour",
+    "Caveats: noncommercial license (not OSI open source), Chinese-first docs, days old; voice control of a whole Mac needs care with permissions"
+  ],
+  "forks": 65,
+  "fullName": "KinGao294/voicedive",
+  "gettingStarted": "Download VoiceDive.zip from GitHub releases, add an OpenRouter key, then press Q+Space and speak your command.",
+  "githubUrl": "https://github.com/KinGao294/voicedive",
+  "id": "kingao294-voicedive",
+  "installCommand": "Download VoiceDive.zip from the GitHub releases page",
+  "language": "Swift",
+  "languageColor": "#F05138",
+  "lastSyncedDate": "2027-01-01",
+  "lastUpdated": "2027-01-01",
+  "latestRelease": null,
+  "launchDate": "2026-12-31",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "PolyForm Noncommercial 1.0.0",
+  "name": "VoiceDive",
+  "openSource": true,
+  "owner": "KinGao294",
+  "releaseDate": "2026-12-31",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "kingao294-voicedive",
+  "stars": 303,
+  "subcategory": "Voice control for Mac and AI agents",
+  "tags": [
+    "Voice Control",
+    "macOS",
+    "Swift",
+    "AI Agents",
+    "OpenRouter"
+  ],
+  "trending": true,
+  "useCases": [
+    "Drive Mac apps and coding agents by voice, hands-free",
+    "Voice-steer AI agents without a ChatGPT membership",
+    "Accessibility-style spoken control with remembered vocabulary"
+  ]
+},
+{
+  "alternatives": [
+    "PostHog",
+    "Plausible"
+  ],
+  "category": "Monitoring & Observability",
+  "dependencies": [
+    "macOS (Apple silicon, macOS 15) or Linux (glibc 2.34+)"
+  ],
+  "description": "Self-hosted PostHog alternative as one 2 MB program written in Blood: product analytics, session replay, feature flags, experiments, surveys, error tracking and SQL charts, keeping your PostHog SDK with a 2-line change.",
+  "documentation": "https://github.com/ogentoai/bloodstat",
+  "features": [
+    "Created 2026-12-31, version 0.4.0 released 2026-12-31; 214 stars / 9 forks when checked 2027-01-01 via GitHub, MIT; written in Blood (GitHub shows JavaScript)",
+    "One program and one folder on your own machine; optional copy in your own Postgres; Docker image available",
+    "PostHog SDK/API compatible per README (tested posthog-js/node/python versions listed); agent connection docs included",
+    "Caveats: README itself warns it is new, Blood is early, and security is not yet externally checked; run beside existing analytics first"
+  ],
+  "forks": 9,
+  "fullName": "ogentoai/bloodstat",
+  "gettingStarted": "Run the install script, try ./bloodstat demo with sample data, then point your PostHog SDK token/host at your Bloodstat server.",
+  "githubUrl": "https://github.com/ogentoai/bloodstat",
+  "id": "ogentoai-bloodstat",
+  "installCommand": "curl -fsSL https://raw.githubusercontent.com/ogentoai/bloodstat/main/install.sh | sh",
+  "language": "JavaScript",
+  "languageColor": "#f1e05a",
+  "lastSyncedDate": "2027-01-01",
+  "lastUpdated": "2027-01-01",
+  "latestRelease": "0.4.0",
+  "launchDate": "2026-12-31",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "MIT",
+  "name": "Bloodstat",
+  "openSource": true,
+  "owner": "ogentoai",
+  "releaseDate": "2026-12-31",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "ogentoai-bloodstat",
+  "stars": 214,
+  "subcategory": "Self-hosted product analytics",
+  "tags": [
+    "Product Analytics",
+    "PostHog Alternative",
+    "Self-Hosted",
+    "Session Replay",
+    "Feature Flags",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "Self-host product analytics without PostHog's container stack",
+    "Migrate from PostHog by changing token and host only",
+    "Ask analytics/error questions via a connected AI agent"
+  ]
+},
+{
+  "alternatives": [
     "Postman",
     "Bruno",
     "Insomnia"
