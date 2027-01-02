@@ -2,6 +2,284 @@
 export const repositoriesData = [
 {
   "alternatives": [
+    "Vector databases",
+    "Codebase grep"
+  ],
+  "category": "Vector Databases, Semantic Search & AI Memory",
+  "dependencies": [
+    "uv"
+  ],
+  "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph: a /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI with local deterministic AST parsing, every edge explained, and no vector store.",
+  "documentation": "https://docs.graphify.com",
+  "features": [
+    "Created 2026-04-03; Product Hunt launch 2027-01-01; 168,188 stars / 16,226 forks when checked 2027-01-02 via GitHub, Python, Apache-2.0, latest release v0.9.140",
+    "Local deterministic AST parsing over code, docs, SQL schemas, configs and PDFs, with every graph edge explained",
+    "Ships as a /graphify skill for Claude Code, Cursor, Codex and Gemini CLI, with no vector store to run",
+    "Caveats: repo predates the Product Hunt launch by months; graph quality on very large or mixed-language codebases is unproven here"
+  ],
+  "forks": 16226,
+  "fullName": "Graphify-Labs/graphify",
+  "gettingStarted": "Install with uv, run graphify install, then use the /graphify skill in your coding agent to build and query the knowledge graph for a codebase.",
+  "githubUrl": "https://github.com/Graphify-Labs/graphify",
+  "id": "graphify-labs-graphify",
+  "installCommand": "uv tool install graphifyy && graphify install",
+  "language": "Python",
+  "languageColor": "#3572A5",
+  "lastSyncedDate": "2027-01-02",
+  "lastUpdated": "2027-01-02",
+  "latestRelease": "v0.9.140",
+  "launchDate": "2027-01-01",
+  "launchMonth": "2027-01",
+  "launchYear": "2027",
+  "license": "Apache-2.0",
+  "name": "Graphify",
+  "openSource": true,
+  "owner": "Graphify-Labs",
+  "releaseDate": "2026-04-03",
+  "releaseMonth": "2026-04",
+  "releaseYear": "2026",
+  "slug": "graphify-labs-graphify",
+  "stars": 168188,
+  "subcategory": "Codebase knowledge graph for AI agents",
+  "tags": [
+    "Knowledge Graph",
+    "Codebase Indexing",
+    "AI Agents",
+    "Python",
+    "Apache-2.0"
+  ],
+  "trending": true,
+  "useCases": [
+    "Give coding agents a queryable map of a codebase plus its docs and schemas",
+    "Answer architecture questions without a vector database",
+    "Trace how code, configs and PDFs connect across a repo"
+  ]
+},
+{
+  "alternatives": [
+    "Termius",
+    "Royal TSX"
+  ],
+  "category": "Developer Utilities, TUI, CLI & Productivity",
+  "dependencies": [
+    "macOS (Homebrew cask) or Docker"
+  ],
+  "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window: a Go desktop app with no webview that also runs in a browser via Docker.",
+  "documentation": "https://motty.page/en/docs",
+  "features": [
+    "Created 2026-10-22; entered GitHub Trending 2027-01-02, v0.5.24 released 2027-01-01; 7,028 stars / 636 forks when checked 2027-01-02 via GitHub, Go, Apache-2.0",
+    "SSH, SFTP, port forwarding and VNC/RDP remote access in one native window, no webview",
+    "Built-in AI assistant and MCP support, plus a Docker build that runs in the browser",
+    "Caveats: young project moving fast (v0.5.x); storing SSH credentials in any client needs care"
+  ],
+  "forks": 636,
+  "fullName": "t8y2/motty",
+  "gettingStarted": "Install the Homebrew cask (or run the Docker build), add your SSH hosts, and connect with SFTP, port forwarding or VNC/RDP from the same window.",
+  "githubUrl": "https://github.com/t8y2/motty",
+  "id": "t8y2-motty",
+  "installCommand": "brew install --cask motty",
+  "language": "Go",
+  "languageColor": "#00ADD8",
+  "lastSyncedDate": "2027-01-02",
+  "lastUpdated": "2027-01-02",
+  "latestRelease": "v0.5.24",
+  "launchDate": "2027-01-02",
+  "launchMonth": "2027-01",
+  "launchYear": "2027",
+  "license": "Apache-2.0",
+  "name": "Motty",
+  "openSource": true,
+  "owner": "t8y2",
+  "releaseDate": "2026-10-22",
+  "releaseMonth": "2026-10",
+  "releaseYear": "2026",
+  "slug": "t8y2-motty",
+  "stars": 7028,
+  "subcategory": "SSH and remote access desktop app",
+  "tags": [
+    "SSH",
+    "SFTP",
+    "Remote Desktop",
+    "MCP",
+    "Go",
+    "Apache-2.0"
+  ],
+  "trending": true,
+  "useCases": [
+    "Manage SSH, SFTP and port forwarding for servers in one app",
+    "Open VNC/RDP sessions alongside terminal connections",
+    "Let an AI assistant or MCP client help with remote sessions"
+  ]
+},
+{
+  "alternatives": [
+    "Ollama",
+    "LM Studio"
+  ],
+  "category": "Local AI, Model Weights, Quantization & Inference Engines",
+  "dependencies": [
+    "macOS, Linux or Windows"
+  ],
+  "description": "Hundreds of models and providers, one command to find what runs on your hardware: llmfit checks which open-source LLMs and quantizations fit your machine or GPU cluster.",
+  "documentation": "https://github.com/AlexsJones/llmfit",
+  "features": [
+    "Created 2026-02-15; entered GitHub Trending 2027-01-02; 42,538 stars / 2,816 forks when checked 2027-01-02 via GitHub, Rust, MIT, latest release v1.1.28",
+    "One command to match open-source LLMs and quantizations against your hardware or GPU cluster",
+    "Covers hundreds of models and providers per the repo description",
+    "Caveats: fit estimates depend on its model/hardware data; actual speed varies by runtime and quantization"
+  ],
+  "forks": 2816,
+  "fullName": "AlexsJones/llmfit",
+  "gettingStarted": "Install with Homebrew, then run llmfit to see which local LLMs and quantizations fit your hardware.",
+  "githubUrl": "https://github.com/AlexsJones/llmfit",
+  "id": "alexsjones-llmfit",
+  "installCommand": "brew install AlexsJones/llmfit/llmfit",
+  "language": "Rust",
+  "languageColor": "#dea584",
+  "lastSyncedDate": "2027-01-02",
+  "lastUpdated": "2027-01-02",
+  "latestRelease": "v1.1.28",
+  "launchDate": "2027-01-02",
+  "launchMonth": "2027-01",
+  "launchYear": "2027",
+  "license": "MIT",
+  "name": "llmfit",
+  "openSource": true,
+  "owner": "AlexsJones",
+  "releaseDate": "2026-02-15",
+  "releaseMonth": "2026-02",
+  "releaseYear": "2026",
+  "slug": "alexsjones-llmfit",
+  "stars": 42538,
+  "subcategory": "Local LLM hardware fit checker",
+  "tags": [
+    "Local LLM",
+    "Quantization",
+    "CLI",
+    "Rust",
+    "MIT"
+  ],
+  "trending": true,
+  "useCases": [
+    "Check which open-source LLMs fit your GPU or laptop before downloading weights",
+    "Pick a quantization that fits available VRAM/RAM",
+    "Plan model choices for a small GPU cluster"
+  ]
+},
+{
+  "alternatives": [
+    "LangGraph",
+    "CrewAI"
+  ],
+  "category": "AI Agent Frameworks, Orchestration & RAG",
+  "dependencies": [
+    "See docs for server and SDK setup"
+  ],
+  "description": "Open-source platform for building self-improving, always-on agents at scale, each agent with its own sandbox, memory and git history.",
+  "documentation": "https://docs.paddockai.dev",
+  "features": [
+    "Created 2027-01-01; 193 stars / 21 forks when checked 2027-01-02 via GitHub, Go, AGPL-3.0 server + Apache-2.0 SDKs, latest release v0.3.3",
+    "Always-on, self-improving agents, each with its own sandbox, memory and git history",
+    "One-line install script and separate SDKs under Apache-2.0",
+    "Caveats: brand new (created 2027-01-01); AGPL-3.0 server license matters for hosted/commercial use"
+  ],
+  "forks": 21,
+  "fullName": "wenfengwang/paddock",
+  "gettingStarted": "Run the install script, then follow the docs to create an always-on agent with its own sandbox and memory.",
+  "githubUrl": "https://github.com/wenfengwang/paddock",
+  "id": "wenfengwang-paddock",
+  "installCommand": "curl -fsSL https://paddockai.dev/install | sh",
+  "language": "Go",
+  "languageColor": "#00ADD8",
+  "lastSyncedDate": "2027-01-02",
+  "lastUpdated": "2027-01-02",
+  "latestRelease": "v0.3.3",
+  "launchDate": "2027-01-01",
+  "launchMonth": "2027-01",
+  "launchYear": "2027",
+  "license": "AGPL-3.0 (server) + Apache-2.0 (SDKs)",
+  "name": "Paddock",
+  "openSource": true,
+  "owner": "wenfengwang",
+  "releaseDate": "2027-01-01",
+  "releaseMonth": "2027-01",
+  "releaseYear": "2027",
+  "slug": "wenfengwang-paddock",
+  "stars": 193,
+  "subcategory": "Self-improving always-on agents",
+  "tags": [
+    "AI Agents",
+    "Agent Platform",
+    "Sandbox",
+    "Go",
+    "AGPL-3.0"
+  ],
+  "trending": true,
+  "useCases": [
+    "Run always-on agents that keep memory and git history per agent",
+    "Give each agent an isolated sandbox",
+    "Build self-improving agent workflows on an open-source platform"
+  ]
+},
+{
+  "alternatives": [
+    "Firecracker",
+    "Lima"
+  ],
+  "category": "DevOps, Cloud Infra, Containers & Orchestration",
+  "dependencies": [
+    "macOS on Apple Silicon",
+    "Hypervisor.framework"
+  ],
+  "description": "Firecracker as a native macOS process on Apple Silicon, for development: Firecracker 1.19.0 running via Hypervisor.framework for local microVM work.",
+  "documentation": "https://github.com/exoharness/firecracker-macos",
+  "features": [
+    "Created 2026-12-31; 168 stars / 10 forks when checked 2027-01-02 via GitHub, Rust, Apache-2.0, latest release v1.19.0-3",
+    "Firecracker 1.19.0 as a native Apple Silicon process via Hypervisor.framework",
+    "Built for local development of Firecracker-based workloads on a Mac",
+    "Caveats: dev only per README (no jailer/seccomp), days old, Apple Silicon only"
+  ],
+  "forks": 10,
+  "fullName": "exoharness/firecracker-macos",
+  "gettingStarted": "See the GitHub repository README for build and install steps, then run Firecracker locally on Apple Silicon for development.",
+  "githubUrl": "https://github.com/exoharness/firecracker-macos",
+  "id": "exoharness-firecracker-macos",
+  "installCommand": "See the GitHub repository README for build/install steps",
+  "language": "Rust",
+  "languageColor": "#dea584",
+  "lastSyncedDate": "2027-01-02",
+  "lastUpdated": "2027-01-02",
+  "latestRelease": "v1.19.0-3",
+  "launchDate": "2026-12-31",
+  "launchMonth": "2026-12",
+  "launchYear": "2026",
+  "license": "Apache-2.0",
+  "name": "Firecracker for macOS",
+  "openSource": true,
+  "owner": "exoharness",
+  "releaseDate": "2026-12-31",
+  "releaseMonth": "2026-12",
+  "releaseYear": "2026",
+  "slug": "exoharness-firecracker-macos",
+  "stars": 168,
+  "subcategory": "Firecracker microVMs on Apple Silicon",
+  "tags": [
+    "Firecracker",
+    "microVM",
+    "macOS",
+    "Apple Silicon",
+    "Rust",
+    "Apache-2.0"
+  ],
+  "trending": true,
+  "useCases": [
+    "Develop Firecracker microVM workloads locally on a Mac",
+    "Test sandbox/agent infrastructure without a Linux host",
+    "Experiment with Hypervisor.framework-based virtualization"
+  ]
+},
+{
+  "alternatives": [
     "HyperFrames",
     "Remotion"
   ],
